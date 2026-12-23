@@ -84,3 +84,4 @@ class TestSetCityProductionVerification:
         gs.conn = _ThrowingConn()
         result = asyncio.run(gs.set_city_production(65536, "UNIT", "UNIT_WARRIOR"))
         assert result.startswith("UNKNOWN|UNIT_WARRIOR|requested=true|queue_confirmed=unknown")
+        assert "readback_error=RuntimeError" in result

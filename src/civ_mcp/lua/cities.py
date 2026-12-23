@@ -558,7 +558,12 @@ if pCity == nil then print("NOT_FOUND"); print("{SENTINEL}"); return end
 local bq = pCity:GetBuildQueue()
 local cur = bq:CurrentlyBuilding()
 if cur == "{item_name}" then
-    print("CONFIRMED|" .. bq:GetTurnsLeft() .. " turns")
+    local ok_t, turns = pcall(function() return bq:GetTurnsLeft() end)
+    if ok_t and turns ~= nil then
+        print("CONFIRMED|" .. tostring(turns) .. " turns")
+    else
+        print("CONFIRMED|queued")
+    end
 else
     print("NOT_SET|current=" .. tostring(cur) .. "|expected={item_name}")
 end

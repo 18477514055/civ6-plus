@@ -541,14 +541,17 @@ class GameState:
                 await asyncio.sleep(delay)
             try:
                 rows = await self.conn.execute_read(verify)
-            except Exception:
+            except Exception as exc:
                 log.debug("Production readback failed", exc_info=True)
+                last = f"readback_error={type(exc).__name__}"
                 break
             for row in rows:
                 if row.startswith("CONFIRMED|"):
                     return f"{result}|queue_confirmed=true|{row.split('|', 1)[1]}"
                 if row.startswith(("NOT_SET|", "NOT_FOUND")):
                     last = row
+            if last == "no_readback" and rows:
+                last = f"unparsed={rows[0][:80]}"
         return (f"UNKNOWN|{item_name}|requested=true|queue_confirmed=unknown|{last}"
                 "|Check get_cities before any further order; do not resend.")
 

@@ -753,9 +753,19 @@ def _game_running() -> bool:
 
 
 def _game_pids():
-    import csv
-    proc = subprocess.run(['tasklist','/FO','CSV','/NH'],
-                          capture_output=True, text=True, errors='replace', check=True,timeout=10)
+    import csv, time
+    last_exc = None
+    for attempt in range(3):
+        try:
+            proc = subprocess.run(['tasklist','/FO','CSV','/NH'],
+                                  capture_output=True, text=True, errors='replace', check=True,timeout=10)
+            break
+        except (subprocess.CalledProcessError, subprocess.TimeoutExpired) as exc:
+            last_exc = exc
+            if attempt < 2:
+                time.sleep(0.15)
+    else:
+        raise last_exc
     rows = list(csv.reader(proc.stdout.splitlines()))
     if not any(len(r)>1 and r[1].isdigit() for r in rows):
         raise RuntimeError('无法核验游戏进程')

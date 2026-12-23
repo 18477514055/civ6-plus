@@ -203,13 +203,13 @@ def build_set_policies(assignments: dict[int, str]) -> str:
             f'local pType_{slot_idx} = pe_{slot_idx}.GovernmentSlotType or "unknown"; '
             f"local st_{slot_idx} = pCulture:GetSlotType({slot_idx}); "
             f'local sName_{slot_idx} = slotNames[st_{slot_idx}] or ("type_" .. st_{slot_idx}); '
-            f"{_bail_lua(f''' "ERR:CANNOT_SLOT|{policy_type} (" .. pType_{slot_idx} .. ") rejected for slot {slot_idx} (" .. sName_{slot_idx} .. ")" ''')} end; "
+            f"{_bail_lua(f''' "ERR:CANNOT_SLOT|{policy_type} (" .. pType_{slot_idx} .. ") rejected for slot {slot_idx} (" .. sName_{slot_idx} .. ")" ''')} end"
         )
         add_entries.append(f"addList[{slot_idx}] = pe_{slot_idx}.Hash")
 
-    pre_lua = "; ".join(pre_checks)
-    add_lua = "; ".join(add_entries)
-    clear_lua = "; ".join(clear_entries)
+    pre_lua = "\n".join(pre_checks)
+    add_lua = "\n".join(add_entries)
+    clear_lua = "\n".join(clear_entries)
 
     return f"""
 local me = Game.GetLocalPlayer()

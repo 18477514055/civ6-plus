@@ -48,6 +48,16 @@ def test_pids():
     with patch.object(m.subprocess,'run',return_value=Mock(stdout='"CivilizationVI.exe","8"\n"CivilizationVI_DX12.exe","9"\n"Other.exe","3"')):
         assert m._game_pids()==[8,9]
 
+def test_pids_retries_transient_tasklist_error():
+    err=m.subprocess.CalledProcessError(1,['tasklist','/FO','CSV','/NH'])
+    ok=Mock(stdout='"CivilizationVI_DX12.exe","28296"\n"Other.exe","3"')
+    with patch.object(m.subprocess,'run',side_effect=[err,ok]) as run_mock, patch('time.sleep'):
+        assert m._game_pids()==[28296]
+    assert run_mock.call_count==2
+    with patch.object(m.subprocess,'run',side_effect=[err,err,err]), patch('time.sleep'):
+        with pytest.raises(m.subprocess.CalledProcessError):
+            m._game_pids()
+
 def test_disk_failure_and_mixed(config):
     mixed=RAW.replace(b'Menu 1',b'Menu 0')
     config.write_bytes(mixed)

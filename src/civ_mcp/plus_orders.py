@@ -568,7 +568,12 @@ class UnitOrders:
                     if terminal: finish_terminal(terminal)
                     return result
                 action=order['action']
-                delays=(0,.18,.3,.5) if action in ATTACKS or action=='activate' else (0,.18,.18)
+                if action in ATTACKS:
+                    delays=(0,.18,.3,.5,.7,.85)
+                elif action=='activate':
+                    delays=(0,.18,.3,.5)
+                else:
+                    delays=(0,.18,.18)
                 for delay in delays:
                     if delay: await asyncio.sleep(delay)
                     try:
