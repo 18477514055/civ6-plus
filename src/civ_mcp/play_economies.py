@@ -56,6 +56,15 @@ do
         if ok and type(n) == 'number' then return n end
         return #s
     end
+    local function hasControl(s)
+        -- Check ASCII control bytes explicitly: Lua's '%c' class is
+        -- locale-dependent and can misclassify UTF-8 bytes on some systems.
+        for i = 1, #s do
+            local b = string.byte(s, i)
+            if b < 32 or b == 127 then return true end
+        end
+        return false
+    end
 
     if action == 'name_corporation' then
         -- ===== Corporation naming (CreateCorporationPopup.lua) =====
@@ -119,7 +128,7 @@ do
         check(type(length) == 'number' and length >= 1, 'EMPTY_NAME')
         -- CreateCorporationPopup.xml:14 EditBox MaxLength="40" (characters).
         check(length <= 40, 'NAME_TOO_LONG')
-        check(a.name:find('[%c]') == nil, 'INVALID_NAME_CHARACTERS')
+        check(not hasControl(a.name), 'INVALID_NAME_CHARACTERS')
         local ops = safe(function() return PlayerOperations end)
         check(type(ops) == 'table' and ops.NAME_CORPORATION ~= nil and ops.PARAM_PLAYER_ONE ~= nil
             and ops.PARAM_RESOURCE_TYPE ~= nil and ops.PARAM_CORPORATION_CUSTOM_NAME ~= nil,
