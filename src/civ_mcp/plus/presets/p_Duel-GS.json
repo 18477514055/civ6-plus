@@ -1,0 +1,6 @@
+{
+  "gameSeed": 13005, "mapSeed": 46281,
+  "map": {"Map":"Pangaea.lua", "MapSize":"MAPSIZE_DUEL"},
+  "game": {"Ruleset":"RULESET_EXPANSION_2","GameStartEra":"ERA_ANCIENT","GameSpeeds":"GAMESPEED_ONLINE"},
+  "players":[{"slot":0,"leader":"LEADER_TRAJAN","human":true},{"slot":1,"leader":"LEADER_CLEOPATRA","human":false}]
+}

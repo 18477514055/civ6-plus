@@ -1,0 +1,1235 @@
+{
+  "sources": {
+    "s1": {
+      "title": "Steam Community :: Guide :: Zigzagzigal's Guides - India (GS)",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1984819134&l=english",
+      "lang": "en"
+    },
+    "s2": {
+      "title": "Steam Community :: Guide :: Zigzagzigal's Guides - Korea (GS)",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1928634264&l=english",
+      "lang": "en"
+    },
+    "s3": {
+      "title": "莫汉达斯·卡拉姆昌德·甘地 - 文明VI",
+      "url": "https://civilopedia.net/zh-CN/gathering-storm/civilizations/leader_gandhi",
+      "lang": "zh"
+    },
+    "s4": {
+      "title": "特丽布瓦娜 - 文明VI",
+      "url": "https://civilopedia.net/zh-CN/gathering-storm/civilizations/leader_gitarja",
+      "lang": "zh"
+    },
+    "s5": {
+      "title": "北条时宗 - 文明VI",
+      "url": "https://civilopedia.net/zh-CN/gathering-storm/civilizations/leader_hojo",
+      "lang": "zh"
+    },
+    "s6": {
+      "title": "德川家康 - 文明VI",
+      "url": "https://civilopedia.net/zh-CN/gathering-storm/civilizations/leader_tokugawa",
+      "lang": "zh"
+    },
+    "s7": {
+      "title": "阇耶跋摩七世 - 文明VI",
+      "url": "https://civilopedia.net/zh-CN/gathering-storm/civilizations/leader_jayavarman",
+      "lang": "zh"
+    },
+    "s8": {
+      "title": "姆本巴·恩津加 - 文明VI",
+      "url": "https://civilopedia.net/zh-CN/gathering-storm/civilizations/leader_mvemba",
+      "lang": "zh"
+    },
+    "s9": {
+      "title": "恩津加·姆班德 - 文明VI",
+      "url": "https://civilopedia.net/zh-CN/gathering-storm/civilizations/leader_nzinga_mbande",
+      "lang": "zh"
+    },
+    "s10": {
+      "title": "世宗大王 - 文明VI",
+      "url": "https://civilopedia.net/zh-CN/gathering-storm/civilizations/leader_sejong",
+      "lang": "zh"
+    },
+    "s11": {
+      "title": "善德女王 - 文明VI",
+      "url": "https://civilopedia.net/zh-CN/gathering-storm/civilizations/leader_seondeok",
+      "lang": "zh"
+    },
+    "s12": {
+      "title": "亚历山大 - 文明VI",
+      "url": "https://civilopedia.net/zh-CN/gathering-storm/civilizations/leader_alexander",
+      "lang": "zh"
+    },
+    "s13": {
+      "title": "曼沙·穆萨 - 文明VI",
+      "url": "https://civilopedia.net/zh-CN/gathering-storm/civilizations/leader_mansa_musa",
+      "lang": "zh"
+    },
+    "s14": {
+      "title": "松迪亚塔·凯塔 - 文明VI",
+      "url": "https://civilopedia.net/zh-CN/gathering-storm/civilizations/leader_sundiata_keita",
+      "lang": "zh"
+    },
+    "s15": {
+      "title": "库佩 - 文明VI",
+      "url": "https://civilopedia.net/zh-CN/gathering-storm/civilizations/leader_kupe",
+      "lang": "zh"
+    },
+    "s16": {
+      "title": "莱夫扎茹 - 文明VI",
+      "url": "https://civilopedia.net/zh-CN/gathering-storm/civilizations/leader_lautaro",
+      "lang": "zh"
+    },
+    "s17": {
+      "title": "六日夫人 - 文明VI",
+      "url": "https://civilopedia.net/zh-CN/gathering-storm/civilizations/leader_lady_six_sky",
+      "lang": "zh"
+    },
+    "s18": {
+      "title": "成吉思汗 - 文明VI",
+      "url": "https://civilopedia.net/zh-CN/gathering-storm/civilizations/leader_genghis_khan",
+      "lang": "zh"
+    },
+    "s19": {
+      "title": "忽必烈（蒙古） - 文明VI",
+      "url": "https://civilopedia.net/zh-CN/gathering-storm/civilizations/leader_kublai_khan_mongolia",
+      "lang": "zh"
+    },
+    "s20": {
+      "title": "威廉明娜 - 文明VI",
+      "url": "https://civilopedia.net/zh-CN/gathering-storm/civilizations/leader_wilhelmina",
+      "lang": "zh"
+    },
+    "s21": {
+      "title": "哈拉尔德·哈德拉达（瓦良格） - 文明VI",
+      "url": "https://civilopedia.net/zh-CN/gathering-storm/civilizations/leader_harald_alt",
+      "lang": "zh"
+    },
+    "s22": {
+      "title": "哈拉尔德·哈德拉达 - 文明VI",
+      "url": "https://civilopedia.net/zh-CN/gathering-storm/civilizations/leader_hardrada",
+      "lang": "zh"
+    },
+    "s23": {
+      "title": "阿曼妮托尔 - 文明VI",
+      "url": "https://civilopedia.net/zh-CN/gathering-storm/civilizations/leader_amanitore",
+      "lang": "zh"
+    },
+    "s24": {
+      "title": "苏莱曼大帝 - 文明VI",
+      "url": "https://civilopedia.net/zh-CN/gathering-storm/civilizations/leader_suleiman",
+      "lang": "zh"
+    },
+    "s25": {
+      "title": "苏莱曼一世（大帝） - 文明VI",
+      "url": "https://civilopedia.net/zh-CN/gathering-storm/civilizations/leader_suleiman_alt",
+      "lang": "zh"
+    },
+    "s26": {
+      "title": "居鲁士 - 文明VI",
+      "url": "https://civilopedia.net/zh-CN/gathering-storm/civilizations/leader_cyrus",
+      "lang": "zh"
+    },
+    "s27": {
+      "title": "纳迪尔沙阿 - 文明VI",
+      "url": "https://civilopedia.net/zh-CN/gathering-storm/civilizations/leader_nader_shah",
+      "lang": "zh"
+    },
+    "s28": {
+      "title": "迦太基的狄多 - 文明VI",
+      "url": "https://civilopedia.net/zh-CN/gathering-storm/civilizations/leader_dido",
+      "lang": "zh"
+    },
+    "s29": {
+      "title": "雅德维加 - 文明VI",
+      "url": "https://civilopedia.net/zh-CN/gathering-storm/civilizations/leader_jadwiga",
+      "lang": "zh"
+    },
+    "s30": {
+      "title": "若昂三世 - 文明VI",
+      "url": "https://civilopedia.net/zh-CN/gathering-storm/civilizations/leader_joao_iii",
+      "lang": "zh"
+    },
+    "s31": {
+      "title": "尤里乌斯·凯撒 - 文明VI",
+      "url": "https://civilopedia.net/zh-CN/gathering-storm/civilizations/leader_julius_caesar",
+      "lang": "zh"
+    },
+    "s32": {
+      "title": "图拉真 - 文明VI",
+      "url": "https://civilopedia.net/zh-CN/gathering-storm/civilizations/leader_trajan",
+      "lang": "zh"
+    },
+    "s33": {
+      "title": "彼得一世 - 文明VI",
+      "url": "https://civilopedia.net/zh-CN/gathering-storm/civilizations/leader_peter_great",
+      "lang": "zh"
+    },
+    "s34": {
+      "title": "罗伯特一世 - 文明VI",
+      "url": "https://civilopedia.net/zh-CN/gathering-storm/civilizations/leader_robert_the_bruce",
+      "lang": "zh"
+    },
+    "s35": {
+      "title": "托米丽司 - 文明VI",
+      "url": "https://civilopedia.net/zh-CN/gathering-storm/civilizations/leader_tomyris",
+      "lang": "zh"
+    },
+    "s36": {
+      "title": "菲利普二世 - 文明VI",
+      "url": "https://civilopedia.net/zh-CN/gathering-storm/civilizations/leader_philip_ii",
+      "lang": "zh"
+    },
+    "s37": {
+      "title": "吉尔伽美什 - 文明VI",
+      "url": "https://civilopedia.net/zh-CN/gathering-storm/civilizations/leader_gilgamesh",
+      "lang": "zh"
+    },
+    "s38": {
+      "title": "克里斯蒂娜 - 文明VI",
+      "url": "https://civilopedia.net/zh-CN/gathering-storm/civilizations/leader_kristina",
+      "lang": "zh"
+    },
+    "s39": {
+      "title": "赵夫人 - 文明VI",
+      "url": "https://civilopedia.net/zh-CN/gathering-storm/civilizations/leader_lady_trieu",
+      "lang": "zh"
+    },
+    "s40": {
+      "title": "恰卡 - 文明VI",
+      "url": "https://civilopedia.net/zh-CN/gathering-storm/civilizations/leader_shaka",
+      "lang": "zh"
+    },
+    "s41": {
+      "title": "齐格扎格齐格尔的指南 - 西班牙（GS） - 席德·梅尔的文明®VI - 233乐园",
+      "url": "https://233leyuan.com/post-detail/2030117880707125248",
+      "lang": "zh"
+    },
+    "s42": {
+      "title": "齐格扎格齐格尔的指南 - 波兰（GS） - 席德·梅尔的文明®VI - 233乐园",
+      "url": "https://233leyuan.com/post-detail/2024469446390251520",
+      "lang": "zh"
+    },
+    "s43": {
+      "title": "齐格扎格齐格尔的指南 - 腓尼基（GS） - 席德·梅尔的文明®VI - 233乐园",
+      "url": "https://233leyuan.com/post-detail/2028955571722940416",
+      "lang": "zh"
+    }
+  },
+  "cards": [
+    {
+      "id": "lb-gandhi-peace-faith-spread",
+      "title": "甘地：以和平红利养信仰，靠额外传教次数铺开宗教",
+      "topic": "heritage",
+      "signals": [
+        "CIVILIZATION_INDIA",
+        "LEADER_GANDHI",
+        "早期与邻国和平相处，准备以宗教胜利为主"
+      ],
+      "advice": "先尽早建圣地并创立宗教：甘地在和平且已相遇的文明（包括自己）创立宗教时获得信仰，早期和平既是发展环境也是信仰来源。印度的传教士多两次传播次数，配合寺庙、使徒和信仰购买，把有限产能转为更广的宗教覆盖；沿河或灌溉解锁后铺阶梯井，补住房和粮食，让人口增长反过来支撑圣地建筑与伟人。多宗教城市还能借 Dharma 使用各宗教的信徒信条、按宗教种类得宜居，不必把别教视为纯负担。",
+      "stop": "和平带来的信仰是滚雪球而非保证：若邻国已准备宣战或传教竞争压制住自家信仰，就暂停继续投资传教士，保留守军并用瓦鲁/远程稳住边境，宗教胜利受阻时把信仰转文化后备。",
+      "tools": [
+        "get_civ_heritage",
+        "get_religion_spread",
+        "get_religion_beliefs",
+        "get_city_production",
+        "get_district_advisor",
+        "get_cities"
+      ],
+      "refs": [
+        "s1",
+        "s3"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "lb-gandhi-dharma-backup-culture",
+      "title": "甘地：宗教受挫时把多宗教城市与大城信仰转成文化后备",
+      "topic": "heritage",
+      "signals": [
+        "CIVILIZATION_INDIA",
+        "LEADER_GANDHI",
+        "宗教圈已形成但难以达成宗教胜利，城市人口与信仰充足"
+      ],
+      "advice": "把阶梯井和 Dharma 带来的宜居、信徒信条看作长期人口与建设底盘，而不是只追传教士。信仰可经自然学家建国家公园、购买摇滚乐队，或由殉教使徒留下遗物来转成旅游；信仰购买耶稣会教育建筑也能补科技文化。大城市同时更容易承担奇观，因此宗教受挫时可从纯传播转为旅游文化，或保留宗教防守后向科技收束。",
+      "stop": "若核心城市既没有可工作的魅力地块、也没有巨作槽或旅游奇观，就不要把大量信仰空耗在旅游上；先检查胜利面板的真实游客差距，若对手文化游客已形成压倒性领先，转为守城与科技更实际。",
+      "tools": [
+        "get_victory_progress",
+        "get_cities",
+        "get_religion_spread",
+        "get_culture_victory",
+        "get_trade_routes"
+      ],
+      "refs": [
+        "s1",
+        "s3"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "lb-sejong-hangul-science-burst",
+      "title": "世宗：书院与矿山堆科研，卡新时代首项科技换文化冲刺",
+      "topic": "heritage",
+      "signals": [
+        "CIVILIZATION_KOREA",
+        "LEADER_SEJONG",
+        "准备进入新时代或书院已开始产出科技，需要补文化"
+      ],
+      "advice": "优先写作并多铺丘陵城，书院固定高额基础科技且造价低，矿场贴书院加科技、农场贴书院加食物；书院旁尽量别再放区域，避免每相邻一区扣科技。世宗不靠总督叠百分比，而是每次研究新时代的第一项科技时，一次性获得相当于每回合科技两倍的文化。把书院、相邻矿场与人口先养起来，让首项科技在科研高点完成；卡点时先研究难拿鼓舞的市政，减少溢出文化浪费，再以高科研支撑理性主义等政策。",
+      "stop": "别把一次性文化当成稳定琴产：市政落后、区域解锁慢时仍要适当补纪念碑或文化来源。若前线已被压近，先补能撑住城墙的守备，而不是为卡首项科技强行拖延时代推进。",
+      "tools": [
+        "get_civ_heritage",
+        "get_tech_civics",
+        "get_research_choices",
+        "get_cities",
+        "get_city_production",
+        "get_district_advisor"
+      ],
+      "refs": [
+        "s2",
+        "s10"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "lb-seondeok-governor-science-culture",
+      "title": "善德：总督常驻养科文，集中与分驻按头衔数取舍",
+      "topic": "heritage",
+      "signals": [
+        "CIVILIZATION_KOREA",
+        "LEADER_SEONDEOK",
+        "总督头衔已有多枚，需要安排书院城的科研与文化放大"
+      ],
+      "advice": "善德让有已就任总督的城市按总督晋升档位获得递增的科技与文化百分比，因此先看当前头衔总量和城市质量再分配：头衔足够且某城书院周围矿多、人口高，可把晋升集中给平伽拉等核心总督，放大单城与相邻增益；头衔分散且多城产出接近，则让更多城至少有一位总督生效。移动总督期间目标城会少掉加成，尽量早定常驻城，并借文化尽快拿更多总督头衔。",
+      "stop": "不要为了人人分到总督而铺出超出头衔承受力的城市，也不要在前线吃紧时把防守总督一迁再迁。若敌谍已可频繁 Neutralize Governor，先补反间谍与防守再继续堆百分比。",
+      "tools": [
+        "get_civ_heritage",
+        "get_governors",
+        "assign_governor",
+        "promote_governor",
+        "inspect_city",
+        "get_cities"
+      ],
+      "refs": [
+        "s2",
+        "s11"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "lb-gitarja-coast-faith-navy",
+      "title": "特丽布瓦娜（吉塔贾）：环海圣地与信仰买舰，把海岸线变成信仰—海军循环",
+      "topic": "heritage",
+      "signals": [
+        "CIVILIZATION_INDONESIA",
+        "LEADER_GITARJA",
+        "准备在群岛、海岸或湖区开局，宗教或海权路线待定"
+      ],
+      "advice": "尽量把城市落在临海或临湖格，让市中心凭水岸相邻直接产信仰，圣地、学院、剧场和工业区也能从相邻水域获得相邻；造船术解锁后让建造者优先铺甘榜高跷屋，用其住房和产出减轻对农田的依赖。信仰不要只囤着：可在神权政体等折扣下用信仰直接购买海军，把信仰转成保护海岸线的戎克船舰队；若打算宗教胜利，也要用信仰维持传教士与使徒。",
+      "stop": "内陆城吃不到市中心水域信仰，水域相邻区域也难成形，不应为抢一个无海岸的沙地城透支。若周边没有海岸或湖泊，就降低信仰—海军投资，改打常规陆权与科技。",
+      "tools": [
+        "get_civ_heritage",
+        "get_cities",
+        "get_map_area",
+        "get_religion_spread",
+        "purchase_item",
+        "get_city_production"
+      ],
+      "refs": [
+        "s4"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "lb-gitarja-kampung-culture",
+      "title": "特丽布瓦娜（吉塔贾）：甘榜稳住人口后，用高相邻港区与剧场转文化",
+      "topic": "heritage",
+      "signals": [
+        "CIVILIZATION_INDONESIA",
+        "LEADER_GITARJA",
+        "海岛城市已有甘榜与圣地，宗教胜利被对手压制或想改走文化"
+      ],
+      "advice": "把沿海城市当作密集区域群来规划：甘榜先解决住房和粮锤，区域再沿海岸与湖泊成簇取得相邻，剧院广场和圣地可共享水域相邻布局。信仰买出的戎克船除了护航，也能在守势中抵消对手海军；若有足够宜居和巨作来源，可逐步把产能转向剧场、港口和文化旅游，让群岛人口成为长期底盘。",
+      "stop": "若城市全被山地挤压、缺少可相邻水域且甘榜位置有限，文化邻接和住房都难兑现，应缩减文化投入，留住信仰买海军作防守，别硬追文化胜利。",
+      "tools": [
+        "get_civ_heritage",
+        "get_district_advisor",
+        "get_cities",
+        "get_culture_victory",
+        "get_city_production"
+      ],
+      "refs": [
+        "s4"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "lb-hojo-district-clusters",
+      "title": "北条时宗：区域成簇吃加倍相邻，半价圣地/军营/剧场按缺口选",
+      "topic": "heritage",
+      "signals": [
+        "CIVILIZATION_JAPAN",
+        "LEADER_HOJO",
+        "准备紧凑铺城，需要决定先造哪些区域及如何摆放"
+      ],
+      "advice": "明治维新让区域从邻接其他区域得到更高效的标准相邻，日本不必只依赖山脉：把市中心、圣地、学院、港口与其它专业区域排成紧凑三角或蜂窝，并保留后续区域落位。北条的圣地、军营与剧场广场生产花费减半，早期按缺口选其一优先落成：缺宗教/信仰先圣地，沿岸受威胁先军营并吃近海战力，想补文化先剧场，不要每城同时铺满。",
+      "stop": "区域拥挤到必须互相抢位，或为凑邻接把区域放到无产能低地时，应停铺并向外找新海岸城，而非把首都塞满。离开海岸后北条的作战加力会失去，内陆战不宜照搬沿海布阵。",
+      "tools": [
+        "get_civ_heritage",
+        "get_district_advisor",
+        "get_city_production",
+        "set_city_production",
+        "get_cities"
+      ],
+      "refs": [
+        "s5"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "lb-tokugawa-domestic-trade-core",
+      "title": "德川家康：围绕首都六格做内商枢纽，以专业区域换科技文化",
+      "topic": "heritage",
+      "signals": [
+        "CIVILIZATION_JAPAN",
+        "LEADER_TOKUGAWA",
+        "准备选择贸易方向，已有首都周边城市或需要稳定核心忠诚"
+      ],
+      "advice": "德川的外贸收益被削，强项在国内商路：目的地城市每有一个专业区域，就为这条路增加金币、科技和文化。选首都六格内且能堆多个专业区域的城作商路终点，先补港口/商业中心取得商队，再把各城商路导向它；六格内城市还享满忠诚，后期飞行解锁后区域带旅游。继续用日本的区域簇相邻支撑高相邻港区、学院与剧场，电子厂补文化和区域产能。",
+      "stop": "不要把早期有限商队送去外国换旅游，也不要为遥远飞地牺牲内商终点质量；超过首都六格的前哨吃不到忠诚保险，若目的地没有几个区域，国内商路增益很薄，先补区域或调整终点。",
+      "tools": [
+        "get_civ_heritage",
+        "get_trade_routes",
+        "get_trade_destinations",
+        "get_cities",
+        "get_diplomacy",
+        "get_city_production"
+      ],
+      "refs": [
+        "s6"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "lb-jayavarman-river-faith-culture",
+      "title": "阇耶跋摩七世：沿河圣地圈地养人口，水渠农田滚信仰与文化",
+      "topic": "heritage",
+      "signals": [
+        "CIVILIZATION_KHMER",
+        "LEADER_JAYAVARMAN",
+        "河流沿岸准备铺城，目标是宗教文化或高人口发展"
+      ],
+      "advice": "优先在河流格旁安排圣地，利用高棉领袖能力取得邻近土地并补食物、住房，让沿河城市快速长大。水渠与圣地相邻的农田提供额外食物和信仰，水渠本身也改善宜居与信仰，因此区域落位时把水渠、圣地、农田当一组规划；高棉庙堂的遗物槽可进一步配圣物匣、殉教使徒等把信仰转成旅游。需要武力保地时再用高棉战象顶前排，别为战争停下人口与圣地建设。",
+      "stop": "圣地离开河流就少了的关键圈地与食物住房收益，别在无河无水系的干燥地硬复制。若邻国宗教已占绝对优势、使徒难以存活，先守信仰区转文化或综合，不要无止境买会被清除的传教单位。",
+      "tools": [
+        "get_civ_heritage",
+        "get_district_advisor",
+        "get_cities",
+        "get_religion_spread",
+        "get_culture_victory",
+        "get_city_production"
+      ],
+      "refs": [
+        "s7"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "lb-mvemba-borrowed-faith-culture",
+      "title": "姆本巴·恩津加：不创教，借邻国宗教信条与姆班赞堆巨作文化",
+      "topic": "heritage",
+      "signals": [
+        "CIVILIZATION_KONGO",
+        "LEADER_MVEMBA",
+        "开局邻国有宗教，或正考虑走文化胜利与宗教借力"
+      ],
+      "advice": "不要自建圣地或抢大预言家，姆本巴的路线是让已有宗教传入城市，从而使用其创立者、信徒等信条并靠刚果的伟人加速滚文化。优先在雨林与树林的高魅力格铺姆班赞，兼顾住房、食物与金币；剧院广场及宫殿的巨作槽尽早填满，伟人产出与巨作带来的额外粮食、产能、金币、信仰会相互放大。若外部传入的宗教能提供信仰，可再用于赞助伟人继续扩张文化机器。",
+      "stop": "没有宗教传入时相关信条收益就落空，别把希望全押在买使徒上。若对手宗教始终不进来，先保经济与剧院基础，等待合适邻国传教；不要花产能去造本来不能建的圣地。",
+      "tools": [
+        "get_civ_heritage",
+        "get_religion_spread",
+        "get_cities",
+        "get_culture_victory",
+        "get_great_people",
+        "get_city_production"
+      ],
+      "refs": [
+        "s8"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "lb-nzinga-home-continent-relics",
+      "title": "恩津加·姆班德：回母大陆发展，以宗教与遗物填巨作旅游",
+      "topic": "heritage",
+      "signals": [
+        "CIVILIZATION_KONGO",
+        "LEADER_NZINGA_MBANDE",
+        "准备选择新大陆或新宗教路线，文化胜利需要更多旅游来源"
+      ],
+      "advice": "优先在首都同一大陆建城与扩张，那里能吃到领袖能力的额外产出并避开异大陆惩罚，同时用高魅力姆班赞撑住房、金币与伟人增长。她可以建圣地、创教，后期补圣地与神殿并使用使徒，选圣物匣、殉教类信条搜集遗物，让遗物和雕塑、艺术、音乐一起进巨作槽；用高信仰购买后续使徒、自然学家或摇滚乐队。",
+      "stop": "异大陆新城的产出被明显压低，除非是必要资源或跳板，否则不要到处越洋铺城。若敌对使徒密集、宗教难保，先靠巨作与考古旅游，不要把全部信仰押在必然被清除的使徒上。",
+      "tools": [
+        "get_civ_heritage",
+        "get_religion_spread",
+        "get_cities",
+        "get_religion_beliefs",
+        "get_culture_victory",
+        "get_great_works"
+      ],
+      "refs": [
+        "s9"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "lb-alexander-school-conquest",
+      "title": "亚历山大：皇家学堂把练兵变科研，用伙友骑兵与持盾卫队滚动征服",
+      "topic": "heritage",
+      "signals": [
+        "CIVILIZATION_MACEDON",
+        "LEADER_ALEXANDER",
+        "准备早期战争，想用征服反哺科技或担心战费拖累"
+      ],
+      "advice": "尽早解锁军营与炼铁等高价值节点，建皇家学堂并在其中训练非平民单位，让每一批兵直接带来科技；先练伙友骑兵还能靠击杀gera伟人点养大将军，再升级勇士成持盾卫队一起上前排。优先攻打带学院、军营、圣地或剧院的重要城：首次占据可换尤里卡与鼓舞，攻下有奇观的城市可全体回血；无厌战让连续用兵更自由，但宣战与外交代价仍要权衡。",
+      "stop": "无厌战不等于免费，部队维护与升级会吞掉经济；若金币与产能已撑不起下一编队，就停战消化占领区、补商业港口与忠诚。别为一座无区域价值的城墙城硬耗，也不要让没有前排和攻城支援的骑兵单独撞墙。",
+      "tools": [
+        "get_civ_heritage",
+        "get_units",
+        "get_unit_targets",
+        "get_cities",
+        "get_city_production",
+        "get_tech_civics"
+      ],
+      "refs": [
+        "s12"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "lb-mansa-musa-desert-trade",
+      "title": "曼萨·穆萨：沙漠金流与信仰购买补产能，国际商路靠沙地放大",
+      "topic": "heritage",
+      "signals": [
+        "CIVILIZATION_MALI",
+        "LEADER_MANSA_MUSA",
+        "准备在沙漠边缘或河泛区建城，需要取舍商业、圣地与生产"
+      ],
+      "advice": "马里产能吃亏但金币与信仰可购买建设，首城别一头扎进毫无可工作地块的深处；沿河泛滥平原或有树林、丘陵的边缘既能吃沙漠中心加成又保粮锤。建曼丁哥市场及高相邻圣地，曼萨的国际商路从富含平地沙漠或沙漠泛滥平原的起源城获额外金币，配合沙漠民俗与职业道德等把信仰转产能；缺的兵、建筑用购买补，优先保商路与城防。",
+      "stop": "无粮锤的纯沙城连基础设施都难起，不应为每格都吃沙漠加成而牺牲城市可工作质量。早期产能与军力最脆弱，若商路被劫或邻国已成威胁，先买守军和城墙，不要同时透支金币抢奇观。",
+      "tools": [
+        "get_civ_heritage",
+        "get_trade_routes",
+        "get_cities",
+        "get_city_production",
+        "get_district_advisor",
+        "get_purchasable_tiles",
+        "purchase_item"
+      ],
+      "refs": [
+        "s13"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "lb-sundiata-writings-market-culture",
+      "title": "松迪亚塔·凯塔：黄金赞助大作家，把市场书槽变成产金产锤的文化引擎",
+      "topic": "heritage",
+      "signals": [
+        "CIVILIZATION_MALI",
+        "LEADER_SUNDIATA_KEITA",
+        "准备走文化胜利或已开始抢作家，金币较多但产能偏低"
+      ],
+      "advice": "延续马里沙漠边缘、商业与信仰基建的底盘，利用苏戈隆压低黄金赞助伟人的花费，把金币优先投向大作家。马里建立的市场可放两部文学巨作，每部又给所在城金币与产能，正好补马里短板；先把槽位建好再买作家，让文化巨作收益落地。曼德卡鲁骑兵击杀还能产金，守势中用他们赚军费，文化胜利是这路的核心。",
+      "stop": "市场书槽未成形、没有可买的大作家时，现金继续囤着或转投商路基建，不要为刷伟人点数耗尽国库。若邻国大军压境，先保城市和商路，文化赞助延后；产能赤字靠购买而非盲目多加单位维护。",
+      "tools": [
+        "get_civ_heritage",
+        "get_great_people",
+        "patronize_great_person",
+        "get_great_works",
+        "get_culture_victory",
+        "get_cities"
+      ],
+      "refs": [
+        "s14"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "lb-kupe-ocean-start-settle",
+      "title": "库佩：海上迁徙先找宜居岸，再用初始工匠把渔业转成开局人口",
+      "topic": "heritage",
+      "signals": [
+        "CIVILIZATION_MAORI",
+        "LEADER_KUPE",
+        "开局单位在海上寻找落脚点，需决定首城与早期改良"
+      ],
+      "advice": "先随库佩的初始航行探海，优先找有海产、可修鱼船、附近还有可耕或可建特色建筑地块的岸线落脚；建都后利用额外人口与起始建造者，先修鱼船等改良，让首都早出住房、粮锤并补齐工艺尤里卡。不要为了让城看起来整洁就砍林清雨林，毛利的产出和特色建筑都依附保留的自然地貌；首城可早建圣地或剧院抢宗教、文化与伟人。",
+      "stop": "若落脚地只有石头荒漠、没有海产且缺淡水，别因开局节奏焦虑永远漂着；比较下一处可用岸线后落城。首都没有可工作的自然产出时，加快发展前哨或守军，别把起始建造者浪费在会破坏毛利优势的清场。",
+      "tools": [
+        "get_civ_heritage",
+        "get_units",
+        "get_unit_reach",
+        "get_settle_advisor",
+        "get_global_settle_advisor",
+        "get_city_production"
+      ],
+      "refs": [
+        "s15"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "lb-kupe-marae-pa-culture-defense",
+      "title": "库佩：保留森林雨林铺毛利会堂，用堡垒与托阿勇士守岛转文化",
+      "topic": "heritage",
+      "signals": [
+        "CIVILIZATION_MAORI",
+        "LEADER_KUPE",
+        "岛上文化建筑已起步，或沿海城市需要防御反击"
+      ],
+      "advice": "把未砍伐的森林、雨林和海岸资源当作长期资产：毛利会堂依赖这些自然特征提供文化、信仰与产出，可将相邻魅力与旅游潜质转成文化胜利；不要为短期锤子毁掉它们。面对登陆威胁，托阿勇士建立堡垒并利用海岸机动守点，海军骚扰敌方运输和沿海设施；和平期则用自然学家、国家公园和摇滚乐队把保护完好的地貌变现。",
+      "stop": "文化建筑与森林被改写后收益下降，战事若迫使你砍伐或掠夺自己的自然资产，应重新评估这块地是否值得硬守；守岛过度堆堡垒而不发展产业，也会拖慢旅游，应保留核心产能给剧院和改良。",
+      "tools": [
+        "get_civ_heritage",
+        "get_culture_victory",
+        "get_cities",
+        "get_builder_tasks",
+        "get_units",
+        "get_unit_targets"
+      ],
+      "refs": [
+        "s15"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "lb-lautaro-loyalty-counterattack",
+      "title": "莱夫扎茹（劳塔罗）：守土吃反击加成，杀敌削忠诚，把黄金时代强邻拖成自由城",
+      "topic": "heritage",
+      "signals": [
+        "CIVILIZATION_MAPUCHE",
+        "LEADER_LAUTARO",
+        "邻国进入黄金时代或边境受压，准备防守反击以忠诚施压"
+      ],
+      "advice": "先用总督与驻军稳住自己边境，把树林丘陵当主战场；马普切对黄金时代或英雄时代对手有特别战力，击溃敌军又会借快捷之鹰削弱敌城忠诚，因此最好让对手先深入你的地形，再集中机动兵力成建制击杀，促成忠诚崩溃或叛军。马普切木人按相邻魅力产文化，能养市政和后期旅游；防守有把握后再补攻城与突袭骑兵，瞄准已因忠诚下降而虚弱的城。",
+      "stop": "远离本土远征吃不到守土加成，也不要为追击杀敌让骑兵孤军深入密集远程和长枪阵。若对手未处黄金/英雄时代且城防高、忠诚稳，就别硬套削忠诚快攻，回防转文化更稳。",
+      "tools": [
+        "get_civ_heritage",
+        "get_units",
+        "get_unit_targets",
+        "get_cities",
+        "get_dramatic_ages_status",
+        "get_culture_victory"
+      ],
+      "refs": [
+        "s16"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "lb-lady-six-sky-capital-ring",
+      "title": "六日夫人：首都六格内紧凑成环，农场住房养天文台科研",
+      "topic": "heritage",
+      "signals": [
+        "CIVILIZATION_MAYA",
+        "LEADER_LADY_SIX_SKY",
+        "准备铺城或规划天文台，需要定城市间距与区域相邻"
+      ],
+      "advice": "以首都为中心在领袖能力有效半径内紧凑铺城，让新城尽量吃近都产出，不要像宽铺文明那样到处撒远城。玛雅靠农场等来源补住房，沿淡水建城可少碰住房上限；天文台吃相邻农场与种植园的科技，故规划市中心时把农场和奢侈品种植园留给天文台周围，并用哈奇投枪手补早期防御。人口、住房与科研相邻同时满足后，再用学院线和区域产出去追科技胜利。",
+      "stop": "远离首都到半径外的新城收益被削，不要为抢一奢侈或边角地无限远铺。若首都周围全是无法耕种的荒漠或山脉，农场相邻难兑现，就先评估图是否适合玛雅，别盲目照搬六城环。",
+      "tools": [
+        "get_civ_heritage",
+        "get_settle_advisor",
+        "get_global_settle_advisor",
+        "get_district_advisor",
+        "get_cities",
+        "get_tech_civics"
+      ],
+      "refs": [
+        "s17"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "lb-genghis-trade-intel-cavalry",
+      "title": "成吉思汗：先通商养马建斡耳朵，再用情报优势与怯薛骑兵集群破局",
+      "topic": "heritage",
+      "signals": [
+        "CIVILIZATION_MONGOLIA",
+        "LEADER_GENGHIS_KHAN",
+        "准备草原骑兵扩张，需要判定早期通商、马匹与进攻时机"
+      ],
+      "advice": "开局同时做两件事：派商队与邻国接触建立贸易站，获得外交可见度与路线收益，并尽快改良马资源、用军营与斡耳朵体系训练骑兵。蒙古的机动力量强在可见度差带来的压制与集群收割，主力可用怯薛远程骑射先行削弱、骑手完成击杀；经济上靠贸易与掠夺维持维护费，先把最弱小或城防薄的目标打成练兵场。",
+      "stop": "缺马或商路被持续掠夺时不要空转骑兵计划，先保马匹来源与国库；对手城防太厚就补攻城或改打野战收割，别用轻骑换城墙。后期若贸易网络全断，停战恢复路线比继续扩张更迫切。",
+      "tools": [
+        "get_civ_heritage",
+        "get_trade_routes",
+        "get_diplomacy",
+        "get_empire_resources",
+        "get_units",
+        "get_unit_targets"
+      ],
+      "refs": [
+        "s18"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "lb-kublai-mongolia-economic-slot",
+      "title": "忽必烈（蒙古）：额外经济槽与首站奖励养贸易，慎战再出怯薛",
+      "topic": "heritage",
+      "signals": [
+        "CIVILIZATION_MONGOLIA",
+        "LEADER_KUBLAI_KHAN_MONGOLIA",
+        "想走骑兵路线但更重视经济、科技或文化，或担心远征断商路"
+      ],
+      "advice": "先利用额外的经济政策槽灵活补产能、金币或城市发展，派商队到不同外国文明建立首个贸易站，每个首次对象给一次随机尤里卡与鼓舞。与成吉思汗相比，忽必烈更像有贸易后台的骑兵领袖：可稍晚发动怯薛战役，但战前要保商路、积攒升级军费；若选择和平发展，也可凭经济槽和首站奖励追科技、文化或外交。",
+      "stop": "对每个文明的首站奖励只一次，反复刷同一条外国路线不再给新鼓舞时，应把商队转向国内或关键路线，别为刷奖励无限追加商队。战争会断贸易，没把握迅速了结时宁可不出兵；盟友少或全图贸易对象稀缺时，领袖收益会打折。",
+      "tools": [
+        "get_civ_heritage",
+        "get_policies",
+        "get_trade_routes",
+        "get_trade_destinations",
+        "get_diplomacy",
+        "get_tech_civics"
+      ],
+      "refs": [
+        "s19",
+        "s18"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "lb-wilhelmina-river-delta-commerce",
+      "title": "威廉明娜：河口三角洲铺城，沿河专业区域与圩田、港口互撑",
+      "topic": "heritage",
+      "signals": [
+        "CIVILIZATION_NETHERLANDS",
+        "LEADER_WILHELMINA",
+        "准备在河岸或海岸铺城，或想以贸易和科研稳健发展"
+      ],
+      "advice": "优先找河岸与天然海湾交汇的落点：学院、剧场、工业区紧邻河流即可得较高相邻，不必像别国那样等山脉；港口造好会文化炸弹扩地，圩田则把海岸、湖泊或湿地变成高粮产锤地块，尤其可连片规划。多个区域沿河聚拢后，补商业中心与港口扩大商队，利用外贸或国内路线的金币、文化和忠诚支持维持边境城，主推科技或综合发展。",
+      "stop": "不靠河的内陆城拿不到核心相邻，不临水也难以铺圩田，不要把它当普通平原文明无脑广铺。圩田需要可改良水域/低地，若地块干燥或不能通航就先算清收益；外贸路线若遭封锁，及时用国内路线保经济与忠诚。",
+      "tools": [
+        "get_civ_heritage",
+        "get_cities",
+        "get_map_area",
+        "get_district_advisor",
+        "get_trade_routes",
+        "get_city_production"
+      ],
+      "refs": [
+        "s20"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "lb-harald-alt-levy-support",
+      "title": "哈拉尔德（瓦良格）：城邦征兵打辅助收益，用击杀换科技、文化、信仰",
+      "topic": "heritage",
+      "signals": [
+        "CIVILIZATION_NORWAY",
+        "LEADER_HARALD_ALT",
+        "想走军事或混合发展，城邦可征召且国库能负担佣兵"
+      ],
+      "advice": "先与城邦维持关系，及早当上宗主，借北欧卫队让征集费用降低；用城邦佣兵与自家北伐军协同，让征集单位完成击杀，可转化为科技、文化、信仰，补贴研究与市政。本国主力仍应自训并掌握击杀节奏，城邦兵可先在蛮族或敌人身上开刀；配合挪威的龙骨船远征、木板教堂补信仰并选择能买单位的政体。",
+      "stop": "征集兵会过期、宗主可能易手，升级与补充也不稳定，别把全部进攻押在他们身上，更别当成匈牙利的廉价主力。若城邦被抢、征召费超过财政承载，就停止依赖佣兵，保留自家精锐并以击杀收益为锦上添花。",
+      "tools": [
+        "get_civ_heritage",
+        "get_city_states",
+        "get_levy_options",
+        "get_units",
+        "get_diplomacy"
+      ],
+      "refs": [
+        "s21"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "lb-hardrada-coastal-pillage-window",
+      "title": "哈拉尔德·哈德拉达：北欧长船与狂战士抢早期窗口，沿海掠夺后登城",
+      "topic": "heritage",
+      "signals": [
+        "CIVILIZATION_NORWAY",
+        "LEADER_HARDRADA",
+        "沿海或群岛开局，邻国海军薄弱或海岸设施缺少守备"
+      ],
+      "advice": "利用挪威早期能造远洋单位、上船损失小与长船沿岸压力的优势，尽早出长船与近战，骚扰敌方港口、渔船、商路和沿岸改良，靠掠夺黄金、信仰等补贴本土。中世纪配上狂战士的水陆两栖能力，可优先吃海岸城市，选择海军弱且城墙薄的邻居；船队封锁配合登陆，迫使对方回防。",
+      "stop": "长船与狂战士的黄金窗口会过去，对手海岸城防、海军或野战主力变强后就别用木船撞墙。瑞典式纯掠夺若无法转化占领或外交成果，收益会递减；补给跟不上、目标在内陆深处时停手整补。",
+      "tools": [
+        "get_civ_heritage",
+        "get_units",
+        "get_unit_targets",
+        "get_cities",
+        "get_city_production",
+        "get_diplomacy"
+      ],
+      "refs": [
+        "s22"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "lb-amanitore-pitati-pyramids",
+      "title": "阿曼妮托尔：皮塔提弓箭手早压，努比亚金字塔贴区域加速产能",
+      "topic": "heritage",
+      "signals": [
+        "CIVILIZATION_NUBIA",
+        "LEADER_AMANITORE",
+        "准备早期远程进攻，或沙漠边缘新城需要补产出与产能"
+      ],
+      "advice": "利用努比亚对远程单位的训练速度和经验优势，早期批量出皮塔提弓箭手，以远程齐射削弱近邻、配合盾兵占城，同时保后方发展。沿河和沙漠泛滥平原边缘选址，平地沙漠、沙漠丘陵或泛滥平原可建努比亚金字塔，让区域贴金字塔取得产出/建造加成；先占能工作的高粮锤格再补金字塔，不要只看每格最大信仰。",
+      "stop": "皮塔提是早期强势窗口，对手出更强前排或城防提高后应升级并转混合兵种，不要一直堆过时弓箭手。沙漠选址若没有可工作粮锤或金字塔位置，就不值得深入纯沙；征服与产能投资若拖累科研科技，应及时收手转和平发展。",
+      "tools": [
+        "get_civ_heritage",
+        "get_cities",
+        "get_map_area",
+        "get_city_production",
+        "get_district_advisor",
+        "get_units"
+      ],
+      "refs": [
+        "s23"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "lb-kanuni-suleiman-bombard-janissary",
+      "title": "苏莱曼（卡努尼）：易卜拉欣督战，攻城炮与耶尼切里连续下城",
+      "topic": "heritage",
+      "signals": [
+        "CIVILIZATION_OTTOMAN",
+        "LEADER_SULEIMAN",
+        "准备中期攻城，已有火药/军营基础或需要占领区稳定"
+      ],
+      "advice": "早期用大巴扎补金币、宜居和战略储备，优先建立并培养易卜拉欣总督，把他放在前线生产或征服核心，叠加攻城单位的火力与生产优势。达达尼尔射石炮成形后集中数门配耶尼切里近战占领，优先拆有高价值区域的城墙；占领后靠奥斯曼民政与总督快速恢复秩序，把新城纳入巴扎与区域网络再图下一城。",
+      "stop": "攻城编队成形成本高，若硝石、生产力或维护费不足，不要只造一两门炮就宣强邻。前线拿到条约或目标城防过厚时先停战整补；征服若导致多线树敌或忠诚压力失控，先保已有城而非盲目推进。",
+      "tools": [
+        "get_civ_heritage",
+        "get_units",
+        "get_unit_targets",
+        "get_cities",
+        "get_city_production",
+        "get_diplomacy"
+      ],
+      "refs": [
+        "s24"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "lb-muhtesem-suleiman-golden-age",
+      "title": "苏莱曼（大帝）：黄金时代冲科技文化，非黄金时代用攻城与战力窗口扩张",
+      "topic": "heritage",
+      "signals": [
+        "CIVILIZATION_OTTOMAN",
+        "LEADER_SULEIMAN_ALT",
+        "当前时代接近转折或黑暗/普通/黄金时代将改变胜利路线"
+      ],
+      "advice": "把时代分数当作路线开关：处于黄金或英雄时代时，奥斯曼享科技文化增益，应优先铺区域、养人口、抢奇观与推进研究，能把优势转成科技胜利；没有这些增益时，领袖给予对非黄金时代文明的战斗加成，可结合射石炮、耶尼切里与巴巴里海盗发动有限征服。大巴扎在和平期提供宜居、金币和战略资源，两段路线都要维护，以便下一时代再争黄金。",
+      "stop": "别在黄金时代为一场收益有限的战争浪费科研文化增益，也别在无时代战力加成时硬攻强邻。若连续多时代只能停留普通或黑暗，多数情况走征服更合适；时代分数储备不足时，不要同时设定太空竞赛与全图征服两个目标。",
+      "tools": [
+        "get_civ_heritage",
+        "get_dramatic_ages_status",
+        "get_victory_progress",
+        "get_cities",
+        "get_city_production",
+        "get_units"
+      ],
+      "refs": [
+        "s25"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "lb-cyrus-domestic-culture-surprise",
+      "title": "居鲁士：内商与波斯庭院养文化，突袭战争窗口一到就抬头发力",
+      "topic": "heritage",
+      "signals": [
+        "CIVILIZATION_PERSIA",
+        "LEADER_CYRUS",
+        "和平发育已有道路、内商与文化基础，邻国暴露防卫空档"
+      ],
+      "advice": "先修路、连国内商路并铺波斯庭院，借波斯国内路线和庭院的产出稳步积累金币、文化；长生军近战/远程两用，平时守路守边足够，不必全程备战。等邻国主力远征、刚停战或城防空虚时突然宣战，领袖的突袭战争加成在开战初期提供机动与战力，抓住时间差抢关键城或拆防线，而文化底子仍可兜底。",
+      "stop": "突袭加成是短窗口，拖成长战就失去相对优势；若对方已有盟友、要塞严或国库撑不住战费，打完目标即停战修路恢复。被多国制裁或内商被断时不要继续扩张，先回内政与外交，文化胜利仍是合理退路。",
+      "tools": [
+        "get_civ_heritage",
+        "get_trade_routes",
+        "get_trade_destinations",
+        "get_diplomacy",
+        "get_units",
+        "get_unit_targets"
+      ],
+      "refs": [
+        "s26"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "lb-nader-shah-immortals-full-health",
+      "title": "纳迪尔沙阿：铁器与政治哲学抢节奏，长生军先手打满血目标滚征服收益",
+      "topic": "heritage",
+      "signals": [
+        "CIVILIZATION_PERSIA",
+        "LEADER_NADER_SHAH",
+        "准备古典早期进攻，或想用征服所得反哺波斯内商与文化"
+      ],
+      "advice": "开局围绕炼铁术与政治哲学排研究和市政，尽早用长生军成军，并借对外贸易/帝国初期开商路、解锁波斯庭院增加金币和文化。纳迪尔对满血目标有额外战力，开战时让长生军及投射火力先手打未受伤敌军，再让近战或帝国主力完成收割；攻下城市后迅速用国内商路连接，把新城产出与信仰、金币回流到核心和下一编队。",
+      "stop": "额外战力只对满血目标明显，面对已站稳的高防阵地或强化近战不要误判伤害交换；当敌方开始据城固守且战损升高，转为外交或内政整顿。国库与维护费见底时停战，别把征服当永久财源。",
+      "tools": [
+        "get_civ_heritage",
+        "get_tech_civics",
+        "get_cities",
+        "get_units",
+        "get_unit_targets",
+        "get_trade_routes"
+      ],
+      "refs": [
+        "s27"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "lb-dido-coastal-cothon-network",
+      "title": "狄多：沿海铺开科松港网络，用双列桨与可上船移民抢航道，按需迁都稳殖民圈",
+      "topic": "heritage",
+      "signals": [
+        "CIVILIZATION_PHOENICIA",
+        "LEADER_DIDO",
+        "准备沿海扩张，或跨大陆城忠诚压力高、需要重组首都位置"
+      ],
+      "advice": "优先在海岸或湖泊边直接建城，尽早研航海相关科技、造科松港（U型港）与可上船开拓者/双列桨战船，利用特色港口对移民和海军的生产加成铺开海上网络。新城尽量连港口吃金币相邻与商路，前期由近海海军护住移民和海岸。若城市分布到另一大陆，狄多可借U型港项目迁都，让新大陆城享受首都地位、旧城仍按殖民地机制受惠，缓解跨洋忠诚与前哨产出问题。",
+      "stop": "腓尼基的整套优势都要海岸/湖泊格，不要往内陆硬挤城市。开拓者或航路防护不足时别远航，尤其进入海上私掠活跃期要有护航；迁都并非无代价，若新版图未站稳或旧核心受威胁，先守原首都与航道，不能为迁都丢老家。",
+      "tools": [
+        "get_civ_heritage",
+        "get_cities",
+        "get_map_area",
+        "get_city_production",
+        "get_trade_routes",
+        "get_units"
+      ],
+      "refs": [
+        "s28",
+        "s43"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "lb-jadwiga-faith-relic-culture",
+      "title": "雅德维加：抢先发教，用圣物匣遗物与翼骑兵把信仰转文化和扩张",
+      "topic": "heritage",
+      "signals": [
+        "CIVILIZATION_POLAND",
+        "LEADER_JADWIGA",
+        "准备宗教文化路线，或邻国边界与文化炸弹可争取其城市皈依"
+      ],
+      "advice": "利用波兰多出的通配符槽位尽早抢大预言家并创教，圣地贴市中心或其他区域获取信仰相邻，同时以圣地邻近地块的信仰加成放大产出。优先选择圣物匣等强化遗物的信条，让殉教使徒或相关遗物来源的旅游大幅增加，成批铺剧院和市场建筑承接文化。军营和堡垒建成时的文化炸弹可把边境敌对城市皈依波兰宗教，翼骑兵经重商主义市政线较早成形并受益于中世纪/文艺复兴时期伟大将军，把领土压力变成文化或征服优势。",
+      "stop": "没有宗教时，文化和文化炸弹皈依的关键部分失效，先保教或把目标改成纯内政。遗物数量依赖来源随机性，没拿到合适信条和来源时别把全部胜利押在遗物旅游；开战则要确保有伟大将军、前排和铁资源支援翼骑兵。",
+      "tools": [
+        "get_civ_heritage",
+        "get_religion_spread",
+        "get_religion_beliefs",
+        "get_cities",
+        "get_culture_victory",
+        "get_units"
+      ],
+      "refs": [
+        "s29",
+        "s42"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "lb-joao-water-trade-science",
+      "title": "若昂三世：沿海布港、远洋通商，用商站和航海学校把贸易收益转成科技外交",
+      "topic": "heritage",
+      "signals": [
+        "CIVILIZATION_PORTUGAL",
+        "LEADER_JOAO_III",
+        "沿海开局，准备走国际贸易、科技或外交，需选择首片海岸与航路"
+      ],
+      "advice": "尽量把城市放在海岸，以便建造航海学校并扩大可用航路；早期探索海洋、联系远方文明，用葡萄牙特色帆船在合作或开放水域沿岸建立商站，持续享受远距离国际贸易的高收益。港口、灯塔等航海基建与商路叠加金币、科技、信仰或文化，再把钱投入学院、城邦和外交；对友好文明保持航线安全，少树敌，让海上贸易长期复利。",
+      "stop": "葡萄牙的国际路线吃水路与伙伴，发动无谓陆战或让港口开放度恶化会伤根本；若目标为内陆封闭、海路不通，投资远洋航线回报很低。被海盗或敌方海军骚扰时先护航、建海军和守港，再谈扩张，不宜以打仗代替贸易。",
+      "tools": [
+        "get_civ_heritage",
+        "get_trade_routes",
+        "get_trade_destinations",
+        "get_diplomacy",
+        "get_cities",
+        "get_city_production"
+      ],
+      "refs": [
+        "s30"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "lb-julius-caesar-legion-loot",
+      "title": "凯撒：军团清营破城滚战利金，征服同时用浴场稳住后方宜居",
+      "topic": "heritage",
+      "signals": [
+        "CIVILIZATION_ROME",
+        "LEADER_JULIUS_CAESAR",
+        "准备早期用军团扩张，或战费高、占领后城市宜居紧张"
+      ],
+      "advice": "尽早取得炼铁术解锁军团，先拿蛮族营地练级与赚金币，再挑城墙薄、守卫少的邻城进攻；凯撒从征服与战利品获得额外金币，可回流成新军团、道路和城市基建，形成以战养战。罗马道路让部队和工人更快到前线，浴场则给扩张后的城市补宜居与住房，稳住人口与生产，胜利路线仍以统治为主。",
+      "stop": "军团强势窗口有限，若对手前排和城防已升级、或占城带来的金币不够覆盖战损与维护，就停战补升级并发展。不要为了战利品碰远离补给的重城；城市宜居持续下降时先建浴场与开发奢侈，而非继续拉长战线。",
+      "tools": [
+        "get_civ_heritage",
+        "get_tech_civics",
+        "get_units",
+        "get_unit_targets",
+        "get_cities",
+        "get_city_production"
+      ],
+      "refs": [
+        "s31"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "lb-trajan-free-monuments-wide",
+      "title": "图拉真：免费纪念碑加速文化开局，沿道路宽铺后用浴场养人口",
+      "topic": "heritage",
+      "signals": [
+        "CIVILIZATION_ROME",
+        "LEADER_TRAJAN",
+        "准备快速扩张或综合得分路线，新城缺文化与早期基础设施"
+      ],
+      "advice": "图拉真每建一城即送纪念碑，早期文化来得快，优先沿河与有粮锤处铺新城，再用罗马道路把首都、资源和边境连起来，降低移动成本并提高贸易与支援速度。新城用浴场补住房宜居，随后按地形专精学院、商业或剧场，军团只作守边和机会扩张；这套基建扩张适合用人口与产出取得科技、文化或综合领先，不必强行走凯撒式掠夺。",
+      "stop": "免费纪念碑不等于免费城市，若新城缺淡水、粮锤差或宜居承压，会变成长期负担；宜居和防守没跟上就停铺。 legion只适合护边和抓暴露目标，别把整个发展计划改成长线征服。",
+      "tools": [
+        "get_civ_heritage",
+        "get_cities",
+        "get_settle_advisor",
+        "get_global_settle_advisor",
+        "get_city_production",
+        "get_city_recovery"
+      ],
+      "refs": [
+        "s32"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "lb-peter-lavra-tundra-great-people",
+      "title": "彼得一世：冻土广铺拉夫拉，先信仰与伟人，再用外国商路追科技文化",
+      "topic": "heritage",
+      "signals": [
+        "CIVILIZATION_RUSSIA",
+        "LEADER_PETER_GREAT",
+        "冻土或大片北境开局，准备宗教科技文化多线发展"
+      ],
+      "advice": "沿河与冻土边缘广铺城，借俄罗斯城域扩张特性围住资源，早期在冻土旁建廉价拉夫拉拿先知与创教资格，再把信仰用于传教、买建筑或补贴伟人。拉夫拉配套建筑还会产大作家、艺术家、音乐家点数，消耗伟人又能扩地；同时向科技或文化领先的邻国开通国际商路，彼得的领袖能力把对方优势转为自身科技文化，形成追赶到反超。",
+      "stop": "冻土格本身产粮锤有限，不要在缺食物、没工作地块的雪原深处滥铺；先确保每城能养人口并守住拉夫拉。若周边全是远远落后的文明，大使馆吸科技文化收益很低，应更多依靠本国学院/剧场，而非为路线收益硬拖外交。",
+      "tools": [
+        "get_civ_heritage",
+        "get_cities",
+        "get_district_advisor",
+        "get_religion_spread",
+        "get_trade_routes",
+        "get_great_people"
+      ],
+      "refs": [
+        "s33"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "lb-robert-bruce-ecstatic-liberation",
+      "title": "罗伯特一世：宜居拉满吃科文，解放战争的名义可作防守发展窗口",
+      "topic": "heritage",
+      "signals": [
+        "CIVILIZATION_SCOTLAND",
+        "LEADER_ROBERT_THE_BRUCE",
+        "准备科技路线，城市宜居度中等或面临邻国入侵、失去城市"
+      ],
+      "advice": "先保住商业中心、娱乐设施与奢侈品，让核心城市尽量快乐乃至狂喜，因为苏格兰的科技文化加成随宜居提升而放大。沿城市规划高尔夫球场，优先放市中心周围并能与娱乐设施相邻，补宜居和旅游；平时以学院、工业区养科技，防守时用高地人守要地。若自己城市被夺或存在合法解放战争理由，进入该状态可把移动与生产加成转成恢复失地、补区域和太空项目的动力。",
+      "stop": "城市不开心时路线红利缩水，先修宜居与粮锤，不要盲目扩城或养过多单位压垮心情。解放战争加成有时限且久战会积累厌战，别为了吃生产加成而故意让战争拖长；没有合法理由时按正常守势与科技路线走。",
+      "tools": [
+        "get_civ_heritage",
+        "get_cities",
+        "inspect_city",
+        "get_city_production",
+        "get_units",
+        "get_victory_progress"
+      ],
+      "refs": [
+        "s34"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "lb-tomyris-double-cavalry-heal",
+      "title": "托米丽司：双倍骑射量产，先射伤再由近战收割回血滚雪球",
+      "topic": "heritage",
+      "signals": [
+        "CIVILIZATION_SCYTHIA",
+        "LEADER_TOMYRIS",
+        "草原马源充足，准备早期压制或想以战养宗教"
+      ],
+      "advice": "优先在草地马匹附近开局，研究牧马后大量训练萨卡弓骑手与骑手：斯基泰训练这类骑乘单位会一次得到两份，成军极快；托米丽司让攻击受伤单位的军事与宗教单位得额外战力，并击杀回血，所以先用弓骑手削血，再让受伤或骑兵完成击杀续航。坟墩补信仰，战利品和蛮族营地补贴早期，征服打开局面后可转宗教胜利。",
+      "stop": "骑射集群怕长枪、密集远程和高效城防，不要只按数量无脑冲；当敌人已有坚固反骑阵或你的补员跟不上，就先撤伤兵回血、升级后再战。若早期邻居不是软目标或无马资源，别硬套双倍爆兵，转宗教文化发展更稳。",
+      "tools": [
+        "get_civ_heritage",
+        "get_empire_resources",
+        "get_cities",
+        "get_city_production",
+        "get_units",
+        "get_unit_targets"
+      ],
+      "refs": [
+        "s35"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "lb-philip-conquistador-missionary",
+      "title": "腓力二世：先发教再跨海布局，征服者随军传教，金银与信仰反哺科技",
+      "topic": "heritage",
+      "signals": [
+        "CIVILIZATION_SPAIN",
+        "LEADER_PHILIP_II",
+        "准备宗教征服或跨大陆扩张，已有或想抢宗教、需要处理异教对手"
+      ],
+      "advice": "尽早建圣地抢宗教，早期先把本土防守和信仰产出稳住，再带传教士/使徒随征服者远征。西班牙的征服者紧邻宗教单位时战斗力大增，且占领城市会转为己方多数宗教，适合优先攻击异教徒城市；领袖对异宗教对手的军事与宗教战力加成进一步放大窗口。跨大陆城市和商路配传教团能补信仰、金币与科技，早期多铺城、把多余信仰投传教与征服，再转科技或统治。",
+      "stop": "若邻国与自己同教，领袖的异教战斗加成失效，不要照搬圣战进攻；自家多数宗教未稳或没有宗教单位护航时，征服者也少掉关键战力。多线树敌会让小王国被围，挑一个方向推进，本土空虚或城防未补时先停战。",
+      "tools": [
+        "get_civ_heritage",
+        "get_religion_spread",
+        "get_cities",
+        "get_units",
+        "get_unit_targets",
+        "get_city_production"
+      ],
+      "refs": [
+        "s36",
+        "s41"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "lb-gilgamesh-warcart-friends",
+      "title": "吉尔伽美什：远古战车清蛮营滚早期优势，拉盟友联合战争但别把邻居全打光",
+      "topic": "heritage",
+      "signals": [
+        "CIVILIZATION_SUMERIA",
+        "LEADER_GILGAMESH",
+        "远古开局，邻近蛮族营地或城邦，准备早期用战车与盟友收益"
+      ],
+      "advice": "开局尽早训练苏美尔战车，优先清蛮族营地：清营按部落村庄给奖励，还能做城邦任务赚使者与友好。沿河或合适地形铺金字形神塔补早期科技，一边用战车护边、练兵、抓机会拆邻军，一边主动接触文明结盟，选择共同敌人打联合战争，利用恩奇都奇遇的共享战利品与经验并减外交负担。早期军事与科研双线滚起来后，再按图转征服、科技或综合。",
+      "stop": "战车终会被长枪和更强单位压过，不要用远古车海撞后期城墙；若附近没有可合作文明或盟友太远，联合作战收益落空，别为等助攻耽误发展。把邻居全得罪光会失去外交路线，通常应留至少一个稳定朋友。",
+      "tools": [
+        "get_civ_heritage",
+        "get_units",
+        "get_unit_targets",
+        "get_diplomacy",
+        "get_cities",
+        "get_city_production"
+      ],
+      "refs": [
+        "s37"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "lb-kristina-themed-tourism-diplomacy",
+      "title": "克里斯蒂娜：广收伟人与巨作，自动主题化建筑和露天博物馆撑文化外交",
+      "topic": "heritage",
+      "signals": [
+        "CIVILIZATION_SWEDEN",
+        "LEADER_KRISTINA",
+        "准备通过文化或外交胜利，已能稳定获得伟人与巨作、需要安排槽位"
+      ],
+      "advice": "先建足够剧院、博物馆和特色女王图书馆，给大作家、艺术家、音乐家作品留槽，并积极抢伟人：瑞典诺贝尔奖机制让伟人提供外交支持，大学、工厂等还能额外产大科学家、大工程师点数。克里斯蒂娜擅长把有足够槽位的建筑与奇观主题化，减少手动凑套组压力，优先让巨作填满有收益的槽；用高魅力树林或山丘上生态博物馆补旅游，再把诺贝尔奖与外交支持投向有利计票，文化与外交可互为后备。",
+      "stop": "只抢伟人却不给槽位，旅游仍难兑现；美术馆、博物馆或女王图书馆未就绪时，先补槽再追专家点数。若敌国文化防御强、主题化旅游增长慢，可把外交支持当第二胜利线而非继续囤无用巨作；早期军力空虚时补防守，别为抢伟人被推平。",
+      "tools": [
+        "get_civ_heritage",
+        "get_great_people",
+        "get_great_works",
+        "get_theming_helper",
+        "get_culture_victory",
+        "get_diplomacy"
+      ],
+      "refs": [
+        "s38"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "lb-trieu-terrain-defense-culture",
+      "title": "赵夫人：不砍林雨林，靠沼泽林地机动与特色防御区守势转文化或征服",
+      "topic": "heritage",
+      "signals": [
+        "CIVILIZATION_VIETNAM",
+        "LEADER_LADY_TRIEU",
+        "树林、雨林、沼泽较多，或边境受压需要利用地形防御"
+      ],
+      "advice": "尽量保留树林、雨林和沼泽，越南许多区域可以落在这些地貌上而不移除它们，特色防御区/军营线也能更早发挥作用并提供额外文化。赵夫人的军事单位在这些崎岖地形得到移动和防御优势，敌人进来既慢又耗血；先把防御区布置在要道与边境，平民用早造林和特色建筑滚文化与旅游。若要反打，可把精锐从林区推出配合攻城支援，或凭文化防御和旅游赢文化胜利。",
+      "stop": "离开林地进入开阔平原，赵夫人的地形优势大减，不要不带攻城和道路就全线冲入平原。若开局全是无树平原，她的防御机动和文化收益受限，应按普通守势文明打，不硬为造林拖垮早期产能。",
+      "tools": [
+        "get_civ_heritage",
+        "get_cities",
+        "get_map_area",
+        "get_units",
+        "get_unit_targets",
+        "get_culture_victory"
+      ],
+      "refs": [
+        "s39"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "lb-shaka-corps-impis-timing",
+      "title": "恰卡：早补文化冲雇佣军与民族主义，用廉价班图武士合成军团滚雪球",
+      "topic": "heritage",
+      "signals": [
+        "CIVILIZATION_ZULU",
+        "LEADER_SHAKA",
+        "准备近战征服，已有军营并想把精锐编成军团或军队"
+      ],
+      "advice": "恰卡的窗口从中古市政开始：先铺城、建纪念碑和剧院等保文化，尽早到雇佣军和民族主义，以更早成军团的军团制压过对手；用军营特色建筑与蛮族战斗把近战练出晋升，量产维护较便宜、升级早的班图武士整编，优先拆关键城防和野战歼灭。扩张后保持城市忠诚、以总督和驻军守住新占领区，战力与评分都会滚起来。",
+      "stop": "文化慢导致军团解锁迟，或精锐损伤后没有补充，就别继续强攻；先停战回血、补市政与军营。恰卡强在精锐成团而非无脑低阶兵海，若无法维持忠诚与军费，扩张会反噬本土。",
+      "tools": [
+        "get_civ_heritage",
+        "get_tech_civics",
+        "get_cities",
+        "get_units",
+        "get_unit_targets",
+        "get_city_production"
+      ],
+      "refs": [
+        "s40"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "lb-jadwiga-winged-hussar-domination",
+      "title": "雅德维加：宗教文化底盘转翼骑兵，伟大将军与击退滚出军事路线",
+      "topic": "heritage",
+      "signals": [
+        "CIVILIZATION_POLAND",
+        "LEADER_JADWIGA",
+        "政教基础已成，但更大的扩张收益在征服或需要打断邻国发育"
+      ],
+      "advice": "走军事支线时仍要保留早期宗教与信仰底盘，利用军营、圣地、商业中心补文化与金币支撑翼骑兵。翼骑兵由文艺复兴时代重商主义市政解锁，能比常规胸甲骑兵更早成军，并受益于中世纪或文艺复兴时期的伟大将军；提前备铁与将军，集群冲击时利用击退效果拆散敌军阵形、逼其离开有利地形，再由后排收割。若文化炸弹能使敌城皈依，宗教旅游也随之扩张。",
+      "stop": "没有铁、伟大将军或攻城支援时翼骑兵冲城会吃亏，别只靠单一骑兵撞枪阵。正面第二排留空反而可能被击退连锁破坏，应排稳阵形；战争若拖累宗教建筑与文化伟人，及时停战，回到宗教文化主线仍是稳妥备选。",
+      "tools": [
+        "get_civ_heritage",
+        "get_units",
+        "get_unit_targets",
+        "get_great_people",
+        "get_tech_civics",
+        "get_cities"
+      ],
+      "refs": [
+        "s42",
+        "s29"
+      ],
+      "rules": "GS"
+    }
+  ]
+}

@@ -1,0 +1,1801 @@
+{
+  "sources": {
+    "s1": {
+      "title": "District (Civ6)",
+      "url": "https://civilization.fandom.com/wiki/District_(Civ6)",
+      "lang": "en"
+    },
+    "s2": {
+      "title": "Holy Site (Civ6)",
+      "url": "https://civilization.fandom.com/wiki/Holy_Site_(Civ6)",
+      "lang": "en"
+    },
+    "s3": {
+      "title": "Campus (Civ6)",
+      "url": "https://civilization.fandom.com/wiki/Campus_(Civ6)",
+      "lang": "en"
+    },
+    "s4": {
+      "title": "Commercial Hub (Civ6)",
+      "url": "https://civilization.fandom.com/wiki/Commercial_Hub_(Civ6)",
+      "lang": "en"
+    },
+    "s5": {
+      "title": "Harbor (Civ6)",
+      "url": "https://civilization.fandom.com/wiki/Harbor_(Civ6)",
+      "lang": "en"
+    },
+    "s6": {
+      "title": "Industrial Zone (Civ6)",
+      "url": "https://civilization.fandom.com/wiki/Industrial_Zone_(Civ6)",
+      "lang": "en"
+    },
+    "s7": {
+      "title": "Aqueduct (Civ6)",
+      "url": "https://civilization.fandom.com/wiki/Aqueduct_(Civ6)",
+      "lang": "en"
+    },
+    "s8": {
+      "title": "Dam (Civ6)",
+      "url": "https://civilization.fandom.com/wiki/Dam_(Civ6)",
+      "lang": "en"
+    },
+    "s9": {
+      "title": "Canal (Civ6)",
+      "url": "https://civilization.fandom.com/wiki/Canal_(Civ6)",
+      "lang": "en"
+    },
+    "s10": {
+      "title": "Adjacency bonus (Civ6)",
+      "url": "https://civilization.fandom.com/wiki/Adjacency_bonus_(Civ6)",
+      "lang": "en"
+    },
+    "s11": {
+      "title": "Theater Square (Civ6)",
+      "url": "https://civilization.fandom.com/wiki/Theater_Square_(Civ6)",
+      "lang": "en"
+    },
+    "s12": {
+      "title": "Government Plaza (Civ6)",
+      "url": "https://civilization.fandom.com/wiki/Government_Plaza_(Civ6)",
+      "lang": "en"
+    },
+    "s13": {
+      "title": "Housing (Civ6)",
+      "url": "https://civilization.fandom.com/wiki/Housing_(Civ6)",
+      "lang": "en"
+    },
+    "s14": {
+      "title": "Lighthouse (Civ6)",
+      "url": "https://civilization.fandom.com/wiki/Lighthouse_(Civ6)",
+      "lang": "en"
+    },
+    "s15": {
+      "title": "Factory (Civ6)",
+      "url": "https://civilization.fandom.com/wiki/Factory_(Civ6)",
+      "lang": "en"
+    },
+    "s16": {
+      "title": "Coal Power Plant (Civ6)",
+      "url": "https://civilization.fandom.com/wiki/Coal_Power_Plant_(Civ6)",
+      "lang": "en"
+    },
+    "s17": {
+      "title": "Zoo (Civ6)",
+      "url": "https://civilization.fandom.com/wiki/Zoo_(Civ6)",
+      "lang": "en"
+    },
+    "s18": {
+      "title": "Aquarium (Civ6)",
+      "url": "https://civilization.fandom.com/wiki/Aquarium_(Civ6)",
+      "lang": "en"
+    },
+    "s19": {
+      "title": "How District Adjacency Works | Civilization 6 Planner",
+      "url": "https://civilization6planner.com/en/guides/district-adjacency-fundamentals",
+      "lang": "en"
+    },
+    "s20": {
+      "title": "Industrial Zones and Production Planning: Adjacency, Regional Reach, Power, and Chops | Civilization 6 Planner",
+      "url": "https://civilization6planner.com/en/guides/industrial-zone-and-production",
+      "lang": "en"
+    },
+    "s21": {
+      "title": "Housing and Amenities: Keeping Cities Growing | Civilization 6 Planner",
+      "url": "https://civilization6planner.com/en/guides/housing-and-amenities-planning",
+      "lang": "en"
+    },
+    "s22": {
+      "title": "Early District Planning: The First 100 Turns | Civilization 6 Planner",
+      "url": "https://civilization6planner.com/en/guides/early-district-planning",
+      "lang": "en"
+    },
+    "s23": {
+      "title": "Wonder Priorities by Era: When to Contest, When to Let Go | Civilization 6 Planner",
+      "url": "https://civilization6planner.com/en/guides/wonder-priorities-by-era",
+      "lang": "en"
+    },
+    "s24": {
+      "title": "Commercial Hub or Harbor: Trade Routes and Which District to Build | Civilization 6 Planner",
+      "url": "https://civilization6planner.com/en/guides/commercial-hub-vs-harbor",
+      "lang": "en"
+    },
+    "s25": {
+      "title": "《文明6》新手教程：怎样造区域最划算？六折区的逻辑",
+      "url": "https://www.bilibili.com/opus/907536691440386067",
+      "lang": "zh"
+    },
+    "s26": {
+      "title": "文明6机制汇总——区域与伟人",
+      "url": "https://www.bilibili.com/opus/893804362449551379",
+      "lang": "zh"
+    },
+    "s27": {
+      "title": "文明6哪些奇观是萌新必抢_925G手游网",
+      "url": "https://www.925g.com/jxgl/299890.html",
+      "lang": "zh"
+    },
+    "s28": {
+      "title": "文明6全奇观分析 文明6最强奇观是那一个_3DM单机",
+      "url": "https://www.3dmgame.com/gl/3602691_21.html",
+      "lang": "zh"
+    },
+    "s29": {
+      "title": "Civilization VI: Adjacency Bonuses, Explained",
+      "url": "https://gamerant.com/civilization-vi-adjacency-bonuses-civ-6-adjacencies-district-bonuses-explained/",
+      "lang": "en"
+    },
+    "s30": {
+      "title": "The Best World Wonders To Prioritize In Civilization VI",
+      "url": "https://www.thegamer.com/civilization-6-10-best-world-wonders-to-build-first/",
+      "lang": "en"
+    },
+    "s61": {
+      "title": "Diplomatic Quarter (Civ6)",
+      "url": "https://civilization.fandom.com/wiki/Diplomatic_Quarter_(Civ6)",
+      "lang": "en"
+    },
+    "s62": {
+      "title": "Entertainment Complex (Civ6)",
+      "url": "https://civilization.fandom.com/wiki/Entertainment_Complex_(Civ6)",
+      "lang": "en"
+    },
+    "s63": {
+      "title": "Water Park (Civ6)",
+      "url": "https://civilization.fandom.com/wiki/Water_Park_(Civ6)",
+      "lang": "en"
+    },
+    "s64": {
+      "title": "Preserve (Civ6)",
+      "url": "https://civilization.fandom.com/wiki/Preserve_(Civ6)",
+      "lang": "en"
+    },
+    "s31": {
+      "title": "Pyramids (Civ6)",
+      "url": "https://civilization.fandom.com/wiki/Pyramids_(Civ6)",
+      "lang": "en"
+    },
+    "s32": {
+      "title": "Temple of Artemis (Civ6)",
+      "url": "https://civilization.fandom.com/wiki/Temple_of_Artemis_(Civ6)",
+      "lang": "en"
+    },
+    "s33": {
+      "title": "Hanging Gardens (Civ6)",
+      "url": "https://civilization.fandom.com/wiki/Hanging_Gardens_(Civ6)",
+      "lang": "en"
+    },
+    "s34": {
+      "title": "Great Bath (Civ6)",
+      "url": "https://civilization.fandom.com/wiki/Great_Bath_(Civ6)",
+      "lang": "en"
+    },
+    "s35": {
+      "title": "Etemenanki (Civ6)",
+      "url": "https://civilization.fandom.com/wiki/Etemenanki_(Civ6)",
+      "lang": "en"
+    },
+    "s36": {
+      "title": "Oracle (Civ6)",
+      "url": "https://civilization.fandom.com/wiki/Oracle_(Civ6)",
+      "lang": "en"
+    },
+    "s37": {
+      "title": "Apadana (Civ6)",
+      "url": "https://civilization.fandom.com/wiki/Apadana_(Civ6)",
+      "lang": "en"
+    },
+    "s38": {
+      "title": "Colosseum (Civ6)",
+      "url": "https://civilization.fandom.com/wiki/Colosseum_(Civ6)",
+      "lang": "en"
+    },
+    "s39": {
+      "title": "Forbidden City (Civ6)",
+      "url": "https://civilization.fandom.com/wiki/Forbidden_City_(Civ6)",
+      "lang": "en"
+    },
+    "s40": {
+      "title": "Kilwa Kisiwani (Civ6)",
+      "url": "https://civilization.fandom.com/wiki/Kilwa_Kisiwani_(Civ6)",
+      "lang": "en"
+    },
+    "s41": {
+      "title": "Mausoleum at Halicarnassus (Civ6)",
+      "url": "https://civilization.fandom.com/wiki/Mausoleum_at_Halicarnassus_(Civ6)",
+      "lang": "en"
+    },
+    "s42": {
+      "title": "Ruhr Valley (Civ6)",
+      "url": "https://civilization.fandom.com/wiki/Ruhr_Valley_(Civ6)",
+      "lang": "en"
+    },
+    "s43": {
+      "title": "Big Ben (Civ6)",
+      "url": "https://civilization.fandom.com/wiki/Big_Ben_(Civ6)",
+      "lang": "en"
+    },
+    "s44": {
+      "title": "Venetian Arsenal (Civ6)",
+      "url": "https://civilization.fandom.com/wiki/Venetian_Arsenal_(Civ6)",
+      "lang": "en"
+    },
+    "s45": {
+      "title": "Taj Mahal (Civ6)",
+      "url": "https://civilization.fandom.com/wiki/Taj_Mahal_(Civ6)",
+      "lang": "en"
+    },
+    "s46": {
+      "title": "Chichen Itza (Civ6)",
+      "url": "https://civilization.fandom.com/wiki/Chichen_Itza_(Civ6)",
+      "lang": "en"
+    },
+    "s47": {
+      "title": "Petra (Civ6)",
+      "url": "https://civilization.fandom.com/wiki/Petra_(Civ6)",
+      "lang": "en"
+    },
+    "s48": {
+      "title": "Machu Picchu (Civ6)",
+      "url": "https://civilization.fandom.com/wiki/Machu_Picchu_(Civ6)",
+      "lang": "en"
+    },
+    "s49": {
+      "title": "Statue of Liberty (Civ6)",
+      "url": "https://civilization.fandom.com/wiki/Statue_of_Liberty_(Civ6)",
+      "lang": "en"
+    },
+    "s50": {
+      "title": "Eiffel Tower (Civ6)",
+      "url": "https://civilization.fandom.com/wiki/Eiffel_Tower_(Civ6)",
+      "lang": "en"
+    },
+    "s51": {
+      "title": "Golden Gate Bridge (Civ6)",
+      "url": "https://civilization.fandom.com/wiki/Golden_Gate_Bridge_(Civ6)",
+      "lang": "en"
+    },
+    "s52": {
+      "title": "Cristo Redentor (Civ6)",
+      "url": "https://civilization.fandom.com/wiki/Cristo_Redentor_(Civ6)",
+      "lang": "en"
+    },
+    "s53": {
+      "title": "Panama Canal (Civ6)",
+      "url": "https://civilization.fandom.com/wiki/Panama_Canal_(Civ6)",
+      "lang": "en"
+    },
+    "s54": {
+      "title": "Oxford University (Civ6)",
+      "url": "https://civilization.fandom.com/wiki/Oxford_University_(Civ6)",
+      "lang": "en"
+    },
+    "s55": {
+      "title": "Broadway (Civ6)",
+      "url": "https://civilization.fandom.com/wiki/Broadway_(Civ6)",
+      "lang": "en"
+    },
+    "s56": {
+      "title": "University of Sankore (Civ6)",
+      "url": "https://civilization.fandom.com/wiki/University_of_Sankore_(Civ6)",
+      "lang": "en"
+    },
+    "s57": {
+      "title": "Great Library (Civ6)",
+      "url": "https://civilization.fandom.com/wiki/Great_Library_(Civ6)",
+      "lang": "en"
+    },
+    "s58": {
+      "title": "Colossus (Civ6)",
+      "url": "https://civilization.fandom.com/wiki/Colossus_(Civ6)",
+      "lang": "en"
+    },
+    "s59": {
+      "title": "St. Basil's Cathedral (Civ6)",
+      "url": "https://civilization.fandom.com/wiki/St._Basil's_Cathedral_(Civ6)",
+      "lang": "en"
+    },
+    "s60": {
+      "title": "Amundsen-Scott Research Station (Civ6)",
+      "url": "https://civilization.fandom.com/wiki/Amundsen-Scott_Research_Station_(Civ6)",
+      "lang": "en"
+    }
+  },
+  "cards": [
+    {
+      "id": "build-district-lock-cost-early",
+      "title": "关键区域早落位：造价在拍下时锁定",
+      "topic": "districts",
+      "signals": [
+        "新城刚建立但暂时没有产能",
+        "目标区域已解锁且人口名额够",
+        "后期区域报价明显高于早期"
+      ],
+      "advice": "区域报价随已完成的科技与市政进度上涨，公式为（1+9×科技树或市政树完成比例较高者）×基础锤。决定要造的学院、商业中心或工业区，应尽早在合法地块上开始建造：造价在落位那一刻锁定，之后再研究科技也不会补涨。先看城市生产列表、人口与合法地块，再用区域顾问确认落位；不要等到新城把人口和基建补完才想起来锁价。",
+      "stop": "如果人口还不足以支持该区域、地块会挡住更关键的相邻位，或你根本不需要这个区域，就不要为了锁价空开工程；低价值区域占掉名额会挤压真正核心的区域。",
+      "tools": [
+        "get_city_production",
+        "inspect_city",
+        "advisor_districts",
+        "get_district_advisor",
+        "set_city_production"
+      ],
+      "refs": [
+        "s1",
+        "s10"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "build-district-discount-ratio",
+      "title": "区域六折：先补完已解锁类型，再铺稀缺类型",
+      "topic": "districts",
+      "signals": [
+        "想连续铺同一类专业区域",
+        "新解锁区域报价很高",
+        "规划多城同时补学院或商业中心"
+      ],
+      "advice": "专业区域折扣看的是本帝国的相对数量：A 为已解锁专业区域类型数，B 为已建成的专业区域总数，C(T) 为该类已建成或已落位的数量；只有 B≥A 且 C(T)<B/A 时才打折。多数专业区域折扣为四折减免（付六成），政府广场与外交区为二五折减免。想给某类区域拿折扣，先把已解锁的各类区域至少补齐到平均数，再在下一项科技或市政完成时检查报价并落位稀缺类型；落位后 C(T) 立即增加，所以同一类能吃到折扣的个数有限。",
+      "stop": "只解锁一种专业区域时不可能打折；不要为了凑 B 去造完全无用的区域。折扣资格只在完成科技、市政或获得城市时刷新，别在两次刷新之间反复重排期望价格立刻变化；已有工程按落位时价格锁定，也不会因后来失去折扣而涨价。",
+      "tools": [
+        "get_tech_civics",
+        "get_cities",
+        "inspect_city",
+        "get_city_production",
+        "advisor_districts"
+      ],
+      "refs": [
+        "s1"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "build-adjacency-half-round-per-source",
+      "title": "半加成分源向下取整，别把零散相邻硬凑成整点",
+      "topic": "districts",
+      "signals": [
+        "区域说明里同时有 +1 与 +½",
+        "只相邻一个雨林、一个矿山或一个区域",
+        "两个候选格总加成看起来相同"
+      ],
+      "advice": "相邻加成分主加成 +2、标准 +1、次加 +0.5 三档。次加要按来源类别分别向下取整：学院单邻一片雨林或一个区域都是 0；工业区单邻一座矿山、一个伐木场或一个区域也各自为 0，必须同一类凑到 2 个才进 1 点。规划时把同类来源成对摆：学院周围集中两块雨林或两个区域，工业区周围集中两座矿山/伐木场，或者直接用标准加成的山脉、战略资源、采石场补整点。用区域顾问看各候选格的来源拆分，而不是只看总提示。",
+      "stop": "如果为了凑第二个同类来源要拆掉高粮锤改良、牺牲关键奇观位或把城市未来区域堵死，就接受当前较低的相邻，别为半点到一点的边际收益扭曲整座城。",
+      "tools": [
+        "advisor_districts",
+        "get_district_advisor",
+        "get_map_area",
+        "inspect_tile"
+      ],
+      "refs": [
+        "s10",
+        "s3",
+        "s6",
+        "s29"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "build-adjacency-ownership-cluster",
+      "title": "相邻只看地块上有什么，边界内外都能借力",
+      "topic": "districts",
+      "signals": [
+        "高加成山脉、自然奇观或资源贴近国界",
+        "城市中心与目标区域之间地形受限",
+        "想规划跨城区域集群"
+      ],
+      "advice": "相邻加成读取的是目标周围六格实际存在的地形、地貌、改良与区域，不要求这些来源归你所有；邻国或城邦境内的山脉、自然奇观同样能给你的区域供加成。选城和落位时可以把边界贴着的山、海礁、地热裂缝算进去，但你的区域本身必须建在自己的合法地块上，而且不能贴着另一座城市的市中心。先查地块所有权与城市归属，再用区域顾问验证可建位置。",
+      "stop": "如果唯一的高加成来源意味着把区域暴露在敌方城墙射程内、无法守备，或你为了吃到它把城市中心放得毫无粮食产能，就放弃这格；不要把借景当成可以越过国界建区域。",
+      "tools": [
+        "advisor_districts",
+        "get_map_area",
+        "inspect_tile",
+        "get_district_advisor"
+      ],
+      "refs": [
+        "s10",
+        "s1"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "build-campus-mountain-reef",
+      "title": "学院：山脉保底一点，地热与海礁给两点",
+      "topic": "districts",
+      "signals": [
+        "准备建学院并寻找高相邻格",
+        "城旁有山脉、地热裂缝、海礁或大堡礁",
+        "学院候选格同时靠山和雨林"
+      ],
+      "advice": "学院每邻一座山脉 +1 科技；每邻一个地热裂缝、海礁或帕穆卡莱 +2，每邻一格大堡礁也 +2。雨林与任意区域各按每两个 +1 科技计算，两类分开取整。优先找能同时吃到山脉标准加成和地热/海礁主加成的格；没有主加成时，再考虑靠山并用区域集群补次加。学院建成后图书馆、大学与实验室才是中后期科技的大头，别为了把相邻从 +2 拉到 +3 牺牲整座城唯一的河谷平原。",
+      "stop": "若候选格只靠一个雨林或一个区域、实际科技加成为零，先等能形成集群的第二格，或把学院放到另一座真正靠山的城市；不要为学院砍掉仅有的高粮雨林却只换来零点几的边际。",
+      "tools": [
+        "advisor_districts",
+        "get_district_advisor",
+        "inspect_tile",
+        "set_city_production"
+      ],
+      "refs": [
+        "s3",
+        "s10"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "build-holy-site-natural-wonder",
+      "title": "圣地：自然奇观每个两点，山脉与树林是替补",
+      "topic": "districts",
+      "signals": [
+        "想发教或买信仰单位",
+        "城旁有自然奇观、山脉或成片树林",
+        "圣地候选格多但不知道哪格收益高"
+      ],
+      "advice": "圣地每邻一格自然奇观 +2 信仰，每邻一座山脉 +1；每两个相邻树林或每两个相邻区域各 +1，两类分别向下取整。发教竞速时优先在自然奇观旁落圣地，没有奇观就找山脉旁的格；树林流要保证同一圣地贴够两片以上才有第一点。圣地还提供大预言家点数与宗教单位治疗，位置要兼顾安全与后续圣地建筑，而不是只看相邻。",
+      "stop": "没有发教、买宗教单位或信仰转科技计划时，不要每城都铺圣地；若圣地只能吃到单个树林且无山脉/奇观，先保留地块给学院或工业区，等有第二个树林或区域邻居再建。",
+      "tools": [
+        "advisor_districts",
+        "get_district_advisor",
+        "inspect_city",
+        "set_city_production"
+      ],
+      "refs": [
+        "s2",
+        "s10"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "build-commercial-hub-river-harbor",
+      "title": "商业中心：沿河只加一次两点，贴港口再加两点",
+      "topic": "districts",
+      "signals": [
+        "准备造商业中心",
+        "城市沿河且可建港口",
+        "商业中心旁边有多个沿河地块"
+      ],
+      "advice": "商业中心只要与一条河流相邻就 +2 金币，再邻一条河不会重复加；若旁边是港口则再 +2，帕穆卡莱也 +2；每个相邻区域按半个金币计，两个才进一点。沿河城可把市中心、商业中心、港口摆成三角：商业中心吃河流与港口两个主加成，港口吃市中心 +2 与相邻区域次加，两区还各自给对方向邻接计数。没有海岸时，沿河仍是商业中心最稳的主加成来源。",
+      "stop": "如果商业中心既不能沿河也没有港口位，只剩半个一个的区域次加，就不要为它挤掉学院或工业区；没有港口计划时也别把商业中心放到远离河流的港口候选旁空等。",
+      "tools": [
+        "advisor_districts",
+        "get_district_advisor",
+        "get_map_area",
+        "set_city_production"
+      ],
+      "refs": [
+        "s4",
+        "s5",
+        "s10"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "build-harbor-city-center-resources",
+      "title": "港口：贴市中心两点，海产每条一点，离岸前先看岸格",
+      "topic": "districts",
+      "signals": [
+        "沿海或湖边城市要补金币与商路",
+        "市中心外有海岸/湖泊格",
+        "近海有鱼、蟹、鲸等海产资源"
+      ],
+      "advice": "港口必须建在与陆地相邻的海岸或湖泊格，贴市中心 +2 金币，每邻一个海产资源（沉船除外）+1，每两个相邻区域再 +1。选格时同时看：是否仍能贴市中心拿两点、能否贴到海产、是否给后续商业中心留出相邻位、是否挡住水渠或奇观岸线。港口给一条商路容量（与商业中心二选一计），也是内陆城获得造船能力的关键。",
+      "stop": "如果城市没有可建港的岸格、或唯一岸格要留给更关键的水上奇观且你不需要海军/商路，就不要为港口而港口；港口本身不产锤，纯内陆城别绕远路硬凑。",
+      "tools": [
+        "advisor_districts",
+        "get_district_advisor",
+        "inspect_tile",
+        "get_city_production"
+      ],
+      "refs": [
+        "s5",
+        "s10"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "build-industrial-aqueduct-core",
+      "title": "工业区水渠核心：一渠一区再补一邻，保底三点锤",
+      "topic": "districts",
+      "signals": [
+        "准备建工业区",
+        "城市可建水渠或水坝",
+        "工业区候选格紧邻水渠但周边改良一般"
+      ],
+      "advice": "工业区每邻一座水渠、水坝或运河 +2 锤，这三种本身也算相邻区域，各贡献半个锤；只要工业区同时贴住水渠和任意另一个区域，两个区域次加就凑成 +1，保底共 +3。落位顺序：先定水渠——它必须同时贴市中心和水源——再在它另一侧放工业区，并让第三个区域或水坝/运河补足第二票区域次加。水渠还让无水城从 2 住房升到 6、有淡水城从 5 升到 7，不只是工业区挂件。",
+      "stop": "如果水渠只能贴市中心却贴不到工业区，别指望它加工业区锤；若为了凑第三格区域要把唯一高相邻学院挤走，就按区域顾问比较两套布局的总产出。水渠不占人口名额，但仍占一地块。",
+      "tools": [
+        "advisor_districts",
+        "get_district_advisor",
+        "inspect_city",
+        "set_city_production"
+      ],
+      "refs": [
+        "s6",
+        "s7",
+        "s10"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "build-industrial-mines-strategic",
+      "title": "工业区改良：战略资源与采石场算整点，矿山要成对",
+      "topic": "districts",
+      "signals": [
+        "工业区周边有矿山、伐木场、采石场",
+        "相邻地块有煤、铁、铝等战略资源",
+        "想靠工人改良把工业区相邻拉高"
+      ],
+      "advice": "工业区每邻一格战略资源或一座采石场 +1 锤；每两个相邻矿山或伐木场合计 +1，矿山与伐木场分开取整，区域次加也单独取整。规划时优先让工业区贴到战略资源与采石场这类整点来源，再用同一类两座矿山或两座伐木场补点；不要以为一座矿山加一座伐木场能凑一点。还要注意矿山和工业区都会压魅力，别把高魅力旅游海岸改成矿区。",
+      "stop": "如果为了给工业区凑两座矿山而要毁掉高粮小麦或高魅力树林，先算矿山与工业区自身产出是否值得；当城市已缺粮或走文化胜利时，不要继续用改良堆工业相邻。",
+      "tools": [
+        "advisor_districts",
+        "get_map_area",
+        "inspect_tile",
+        "get_district_advisor"
+      ],
+      "refs": [
+        "s6",
+        "s10"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "build-dam-iz-floodplain",
+      "title": "水坝：泛滥平原上的工业区两点，同时要接受削洪收益",
+      "topic": "districts",
+      "signals": [
+        "城市沿泛滥平原河流",
+        "计划在河边造工业区",
+        "河段洪水威胁或干旱损粮"
+      ],
+      "advice": "水坝只能建在泛滥平原，且同一格至少有两条边被同一条河经过；一条河只能保留第一座建成的水坝，但一座城可在领地内不同河流上各建水坝。它提供 +3 住房、+1 宜居、防该河洪水毁坏并防本城干旱失粮，同时让相邻工业区 +2 锤。沿河泛滥平原城可先查河流走向，把水坝放在工业区与市中心之间能贴到的一侧，再让工业区吃这 +2。水坝不减人口名额，军事工程师可充能补 20% 造价。",
+      "stop": "水坝会把洪水带来的额外粮食与产能增益减半；若你正靠周期性洪水高产、且工业区也不需要这两点，别为习惯性防洪硬建。水坝会被劫掠，战时至少要留守备；没有合格泛滥平原就别空等。",
+      "tools": [
+        "advisor_districts",
+        "get_map_area",
+        "inspect_tile",
+        "get_district_advisor"
+      ],
+      "refs": [
+        "s8",
+        "s6"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "build-canal-iz-situational",
+      "title": "运河：只在打通水陆与贴工业区同时成立时才值",
+      "topic": "districts",
+      "signals": [
+        "沿海城市想把船开进市中心或另一片水域",
+        "工业区旁有可建运河的平地",
+        "城市靠海但港口与市中心不连通"
+      ],
+      "advice": "运河需平坦陆地，一格必须邻海岸或湖泊，另一侧邻市中心或另一片水域；只能直行或弯 60 度，不能三叉。它不占人口名额、不加住房，基础造价高，但能让海军与商人通过，并给相邻工业区 +2 锤。若市中心到内海之间正好有可用运河格，优先把它放在工业区旁边，一份投入同时拿通航与相邻；若只差 +2 锤而没有通航需求，通常不值。",
+      "stop": "如果找不到合法的一头水域一头市中心/水域连线、或运河无法贴到工业区，就放弃；别为了给运河凑三叉或直线而改城址。运河没有住房与产出，纯为工业区时先和矿山/水坝方案比成本。",
+      "tools": [
+        "advisor_districts",
+        "get_map_area",
+        "inspect_tile",
+        "get_district_advisor"
+      ],
+      "refs": [
+        "s9",
+        "s6"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "build-theater-square-wonder-amenity",
+      "title": "剧院广场：贴奇观与娱乐区各值两点文化",
+      "topic": "districts",
+      "signals": [
+        "准备建剧院广场并补文化",
+        "城市有可造奇观或已规划娱乐区、水上乐园",
+        "剧院广场候选格只贴普通区域"
+      ],
+      "advice": "剧院广场在 GS 中每邻一格奇观 +2 文化，每邻一个娱乐中心或水上乐园 +2，帕穆卡莱也 +2；每两个相邻区域再 +1。最佳落位是同时贴住一座奇观和一座娱乐中心/水上乐园，或者把剧院夹在奇观群中。剧院本身给大作家、大艺术家、大音乐家点数与巨作槽位，是文化胜利的槽位与伟人来源；如果没有奇观/娱乐区可贴，就把它放进区域集群吃每两格 +1，并优先保证博物馆/艺术博物馆的槽位。",
+      "stop": "若城市既没有可贴奇观、也不打算建娱乐中心/水上乐园，且你又不走文化胜利，就不要为区区区域次加早造剧院；更不要为了给剧院凑 +2 而单独建一座你不需要的娱乐中心。",
+      "tools": [
+        "advisor_districts",
+        "get_district_advisor",
+        "get_wonder_advisor",
+        "get_city_production",
+        "set_city_production"
+      ],
+      "refs": [
+        "s11",
+        "s10",
+        "s19"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "build-government-plaza-cluster",
+      "title": "市政广场：放在区域群中心，一格给相邻区域合计 1.5",
+      "topic": "districts",
+      "signals": [
+        "准备规划核心城的区域集群",
+        "已解锁国劳或即将解锁市政广场",
+        "城市有足够环形空地放多个专业区域"
+      ],
+      "advice": "市政广场每帝国限一座，给所有相邻区域额外 +1 相邻加成；它自身又算一个相邻区域，贡献半个次加，所以相邻专业区域合计可吃 +1.5 的主产出。把市政广场放在核心城区域群的中心格，让四周尽量排学院、商业中心、工业区、剧院等吃相邻的区域；它还提供 +8 忠诚、一个总督头衔与三级政府建筑。因为只能建一座，优先放在高人口、能围绕它铺四五个区域的核心城，而不是边陲小城。",
+      "stop": "不要为了等市政广场把第一座学院或保命单位一直往后拖；如果核心城环形地块已被高价值改良占满，先比较拆改良/换城选址的成本。市政广场不可金币购买，也不要在没有相邻专业区域的城市为它而建。",
+      "tools": [
+        "advisor_districts",
+        "get_district_advisor",
+        "inspect_city",
+        "get_city_production",
+        "get_governors"
+      ],
+      "refs": [
+        "s12",
+        "s10",
+        "s26"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "build-diplomatic-quarter-spy-cover",
+      "title": "外交区：贴市中心拿使者，靠反间谍保护关键区域",
+      "topic": "districts",
+      "signals": [
+        "想补使者或外交支持",
+        "对手间谍活跃，核心学院/工业区/太空中心被威胁",
+        "城市中心旁有可放外交区的区域位"
+      ],
+      "advice": "外交区每帝国限一座，基础造价 30 锤并享 25% 折扣档。建在市中心旁可立即 +1 使者；GS 中每个外国代表团/使馆还给本城 +1 外交支持。敌方间谍以外交区或其相邻区域为目标时行动等级降低两级，所以最佳位置是贴市中心、同时邻接你最怕被偷/破坏的学院、工业区、太空中心或剧院广场。它本身不产出科技/文化，价值在于使者、外交支持与反间谍覆盖。",
+      "stop": "如果不走外交胜利、没有关键区域需要护，且使者也不缺，外交区可以后置；不要把它放在没有高价值相邻区域的角落，也不要指望它直接产金币或科技。若反间谍压力已消失，别继续为它投入建筑。",
+      "tools": [
+        "advisor_districts",
+        "get_district_advisor",
+        "get_spies",
+        "get_diplomacy",
+        "get_city_production"
+      ],
+      "refs": [
+        "s61",
+        "s10",
+        "s26"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "build-entertainment-water-park-radius",
+      "title": "娱乐中心与水上乐园：做少数区域枢纽，覆盖六到九格",
+      "topic": "districts",
+      "signals": [
+        "帝国中后期多个城市宜居度下降",
+        "准备建动物园、水族馆或体育场",
+        "沿海城市在娱乐中心与水上乐园之间选择"
+      ],
+      "advice": "娱乐中心给本城 +1 宜居，其动物园、体育场的宜居加成可辐射到市中心六格内城市；水上乐园同样给本城 +1 宜居，但水族馆与水上运动中心的辐射半径是九格。每座城只能在娱乐中心与水上乐园中二选一，但两种区域的区域级宜居可以叠加。做法是选两三个位置居中的城市做娱乐枢纽，把六格/九格内的多个城市一起罩住；水边城优先水上乐园，内陆城用娱乐中心。同一建筑对同一城市只生效一次，多建同一建筑不会重复叠加。",
+      "stop": "如果范围内只有一两座城受益、或各城宜居已绿，就不值得为覆盖而建；不要把每个城都各造一个娱乐中心/水上乐园，它们的区域级建筑加成不会对同一城市重复叠加。文化胜利时优先把水上乐园放在不占高价值陆地的海岸格。",
+      "tools": [
+        "advisor_districts",
+        "get_district_advisor",
+        "inspect_city",
+        "get_city_production"
+      ],
+      "refs": [
+        "s62",
+        "s63",
+        "s17",
+        "s18"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "build-preserve-appeal-late",
+      "title": "保护区：等有高魅力未改良地块和人口再建",
+      "topic": "districts",
+      "signals": [
+        "城市有高魅力海岸、山脉或树林未改良地块",
+        "想给相邻无改良地块加粮锤科文鸽",
+        "准备早期就铺保护区"
+      ],
+      "advice": "保护区本身不加区域相邻产出，作用是对周围无改良地块施加文化炸弹、+1 魅力，并让古树林/圣所把相邻无改良地块的高魅力转成粮、锤、科技、信仰等产出；区域本身按魅力最多提供 +3 住房。它不能贴市中心，可以放在离城三格处服务另一座城的边界地块。真正开始产出要靠建筑与人口工作那些格，所以别把保护区当第二个学院早造；等城市有高魅力、连片未改良地块且人口足以工作时再建。",
+      "stop": "若周围地块已经改良、魅力低，或城市人口/粮食不足，就不要建；早期锤子紧张时保护区几乎不产生即时收益。不要为了凑保护区拆掉高价值改良或树林，也不要在你正需要住房而该格本身魅力不高时指望它当主要住房来源。",
+      "tools": [
+        "advisor_districts",
+        "get_district_advisor",
+        "inspect_city",
+        "get_map_area"
+      ],
+      "refs": [
+        "s64",
+        "s19",
+        "s22"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "build-harbor-hub-trade-capacity",
+      "title": "港口与商业中心：商路容量每城只算一条，但相邻可双向受益",
+      "topic": "districts",
+      "signals": [
+        "沿海城在港口与商业中心之间选择",
+        "想堆商路容量",
+        "城市同时有河流与海岸"
+      ],
+      "advice": "商业中心贴河 +2 金、贴港口再 +2 金；港口贴市中心 +2 金、贴海产每条 +1 金。商路容量方面，商业中心在城内有市场且无港口时 +1，港口在城内有灯塔且无商业中心时 +1，所以同一座城两者都建通常不会从区域本身拿第二条容量，别为了双商路而硬造两个。港口真正的不可替代性在于海运目的地、海军造船与灯塔/海港建筑；商业中心则是陆路城的金币引擎。沿海且沿河的城可以两者都造，用三角布局吃商业中心的 +2 港口相邻，并让港口吃市中心与区域次加。",
+      "stop": "纯内陆无河城造商业中心只剩很少相邻与建筑金币，优先补学院/工业区；沿海城若没有可通商的海外目的地，港口的贸易优势也有限。不要同时造两者却期待区域给两条商路容量，容量主要看市场/灯塔与其它来源。",
+      "tools": [
+        "advisor_districts",
+        "get_district_advisor",
+        "get_trade_routes",
+        "get_trade_destinations",
+        "get_city_production"
+      ],
+      "refs": [
+        "s4",
+        "s5",
+        "s24"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "build-coastal-settle-water-tradeoff",
+      "title": "海岸选址：先看淡水住房，再看港口与商路",
+      "topic": "districts",
+      "signals": [
+        "开拓者准备在海岸或河边落城",
+        "候选格一个靠海但无淡水，一个靠河/湖",
+        "想走海军或海上贸易"
+      ],
+      "advice": "市中心的水源直接决定起步住房：河流、湖泊、绿洲等淡水为 5 住房，无淡水海岸为 3，完全无水内陆只有 2；住房越低，人口增长越早被拖慢。最理想是“靠海又靠河/湖”的格；若只能二选一，通常优先淡水与粮锤，除非你需要港口/海上商路或该海岸有高价值海产。无淡水海岸后期可用水渠把水住房设到 6（相当于 +3），有淡水城造水渠则从 5 升到 7（+2）；灯塔在市中心靠海时还额外 +2 住房，所以纯海岸城不是不能救，但要预留下水渠、灯塔与港口的位置。",
+      "stop": "如果海岸城只有 3 住房、周围缺粮缺锤，又没有水渠/灯塔计划，而附近有淡水好城位，就不要为了“能造港口”硬坐；港口只需城市领土内有靠陆地的海岸/湖泊格，不一定非要牺牲淡水市中心。不要为了海岸而把市中心放到没有任何可工作产出或无法防守的孤岛。",
+      "tools": [
+        "get_global_settle_advisor",
+        "get_settle_advisor",
+        "advisor_districts",
+        "get_map_area",
+        "inspect_city"
+      ],
+      "refs": [
+        "s13",
+        "s5",
+        "s7",
+        "s21"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "build-lighthouse-harbor-growth",
+      "title": "灯塔：海岸城的早期粮住房引擎",
+      "topic": "districts",
+      "signals": [
+        "已经建成港口",
+        "沿海城人口增长被住房卡住",
+        "海岸与湖泊地块尚未开发"
+      ],
+      "advice": "灯塔是港口的一级建筑，基础给本城 +1 食物、+1 金币、+1 住房，并让本城控制的每个海岸与湖泊地块 +1 食物；GS 下若市中心本身靠海岸，再额外 +2 住房，所以靠海市中心配灯塔合计可拿 +3 住房。它还加快海军经验、给海军统帅点数，并在城内无市场时提供 +1 商路容量。海岸城早期先落港口再补灯塔，通常比急着造二级建筑更能同时解决粮食、住房与金币。",
+      "stop": "如果城市不是沿海/靠湖、没有港口，或该城已有市场拿商路容量，就不要为了商路容量硬造灯塔；若城市粮食已过剩且住房充足，灯塔优先级可低于学院/商业中心建筑。",
+      "tools": [
+        "advisor_districts",
+        "get_city_production",
+        "inspect_city",
+        "get_district_advisor"
+      ],
+      "refs": [
+        "s14",
+        "s5",
+        "s13"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "build-industrial-factory-power-regional",
+      "title": "工厂与发电厂：一个工业枢纽罩六格，但同类建筑不叠加",
+      "topic": "districts",
+      "signals": [
+        "准备建工厂或发电厂",
+        "核心城市群彼此相距六格内",
+        "多个工业区都造了工厂"
+      ],
+      "advice": "工厂给工厂所在工业区六格内的所有市中心 +3 锤；GS 中工厂通电后再给这些市中心额外 +3 锤。煤炭发电厂把煤转成电力并覆盖六格内城市，同时按所在工业区当前相邻加成给本城额外锤。做法是把工业区放在三四个核心城市的几何中心，让一座工厂与一座发电厂罩住整个集群，而不是每城各造一套重复覆盖。注意同类建筑的区域加成对同一城市只生效一次：多座工厂覆盖同一城市不会把 +3 叠成 +6。",
+      "stop": "如果城市群彼此超过六格，或你的城市本来就没有供电需求，就别硬把工业区塞在中间；若一座工厂已覆盖目标城市，不要为同一覆盖圈再补第二座工厂期待叠加。也不要为了发电烧煤而忽视宜居/外交与后期清洁能源。",
+      "tools": [
+        "advisor_districts",
+        "get_district_advisor",
+        "get_city_production",
+        "inspect_city",
+        "get_city_recovery"
+      ],
+      "refs": [
+        "s15",
+        "s16",
+        "s6",
+        "s20"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "build-industrial-aqueduct-dam-five",
+      "title": "水渠加水坝夹工业区：两项基础设施就值五点锤",
+      "topic": "districts",
+      "signals": [
+        "城市沿河且可建水坝与水渠",
+        "准备在河边建工业区",
+        "泛滥平原上有足够平地放三件套"
+      ],
+      "advice": "水渠和水坝各自给相邻工业区 +2 锤，并且各自身为区域再贡献半个次加。把工业区放在能同时贴住水渠与水坝的格，两个区域的次加合成 +1，光这两件就提供 +5 锤，再叠加战略资源、采石场或成对矿山就更高。布局顺序：先确认水渠能同时贴市中心和水源，水坝放在同河泛滥平原并贴工业区，工业区落在两者之间或共同邻格；水坝还提供住房、宜居、防洪与防旱。",
+      "stop": "如果没有合格泛滥平原或河段走向让水坝贴不到工业区，就不要强凑三件套；水坝会削减洪水带来的额外粮锤，靠洪水收益的城要权衡。水渠/水坝占地且水坝会被劫掠，前线城需留守备。",
+      "tools": [
+        "advisor_districts",
+        "get_district_advisor",
+        "get_map_area",
+        "inspect_tile",
+        "set_city_production"
+      ],
+      "refs": [
+        "s7",
+        "s8",
+        "s6",
+        "s20"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "build-district-slot-population",
+      "title": "区域名额：人口决定能铺几个，别让新城背太多区域",
+      "topic": "districts",
+      "signals": [
+        "新城想同时排学院、商业中心、工业区",
+        "城市人口长期上不去",
+        "区域列表提示人口不足"
+      ],
+      "advice": "专业区域受城市人口名额限制：人口 1 可建第一个，之后大致每 3 人口多一格（1、4、7、10……），具体以城市生产面板为准；水渠、水坝、运河、社区、太空中心等不占这个专业区域名额。新城先按分工只选一两个核心区域，把粮食、住房与改良补上让人口增长；高人口核心城再承担四五个专业区域与市政广场周边集群。别把工业区、学院、剧院、商业中心全塞进一个缺粮小城，结果一个都长不出来。",
+      "stop": "若人口长期停滞，先查粮食、住房与宜居，不要继续在计划里加区域；若城市人口刚好只够一格，就把最核心的区域放进去，其余改由附近高人口城承担。",
+      "tools": [
+        "inspect_city",
+        "get_city_production",
+        "advisor_districts",
+        "get_district_advisor"
+      ],
+      "refs": [
+        "s1",
+        "s26"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "build-district-tile-opportunity-cost",
+      "title": "区域占格先算机会成本：别把唯一高粮锤格盖掉",
+      "topic": "districts",
+      "signals": [
+        "候选区域格是四产出丘陵或高粮冲积平原",
+        "城市粮食或锤子本来就紧",
+        "为了凑相邻想覆盖高价值地块"
+      ],
+      "advice": "区域一旦建成便永久占格，原来地块上的粮锤金科文与改良会被替换（区域自身另有产出与相邻）。规划时先用区域顾问看相邻收益，再对照该格当前产出与未来改良潜力：优先把低产出平地、沙漠、雪地或无法改良的垃圾格拿来做区域；只有相邻提升足以弥补失去的地块产出时，才占高粮锤格或资源格。市中心一环的珍贵高产出格尽量留给市民工作，区域往二环、三环的平地铺。",
+      "stop": "如果某格是城市唯一的四粮/四锤工作格，或上面有高价值奢侈品/战略资源，别为了把区域从 +2 拉到 +3 就覆盖它；若候选格全是好地，考虑换城或先发展人口，而不是硬拆。",
+      "tools": [
+        "advisor_districts",
+        "get_district_advisor",
+        "inspect_tile",
+        "get_map_area",
+        "inspect_city"
+      ],
+      "refs": [
+        "s1",
+        "s22",
+        "s19"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "build-district-discount-unlock-tempo",
+      "title": "区域折扣节奏：别让新区域类型过早稀释平均值",
+      "topic": "districts",
+      "signals": [
+        "准备研究会解锁新专业区域的科技或市政",
+        "当前已建区域数量刚好够折扣",
+        "想连续铺同一类区域"
+      ],
+      "advice": "折扣分母 A 是已解锁专业区域类型数，解锁一个新类型会把 A 调大，使 B/A 变小，原本够格的折扣可能暂时消失。若你近期计划大量补当前已解锁的区域，可以先完成这些区域、拿到折扣后再去解锁低优先级的新区域类型；同时保持各类区域数量相对均衡，让最缺的那一类落在平均值以下。已经解锁的类型越多，想触发折扣就越需要足够的总建成数 B。",
+      "stop": "不要为了卡折扣而拖延关键科技/市政（例如工业区、学院建筑或保命单位所需的解锁）；如果新类型本身是你急需的核心区域，优先拿即时收益，不要为省几十锤拖慢整条胜利路线。",
+      "tools": [
+        "get_tech_civics",
+        "get_cities",
+        "inspect_city",
+        "get_city_production"
+      ],
+      "refs": [
+        "s25",
+        "s26",
+        "s1"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "build-district-discount-placement-race",
+      "title": "折扣名额有限：先拍稀缺区域，再拍原价区域",
+      "topic": "districts",
+      "signals": [
+        "多座城市同时准备造同一类专业区域",
+        "当前该类区域数量低于平均值",
+        "同一回合想连续落位多个区域"
+      ],
+      "advice": "某类区域可享受折扣的个数由 B/A−C(T) 决定，落位后 C(T) 立即增加，因此一个折扣名额可能只够第一座。计划多城同时铺学院或商业中心时，先检查当前报价，把最需要省锤的那一座先落位锁折扣价；若同时拍下两座而只剩一个名额，通常只有一座吃到折扣。折扣资格只在完成科技/市政或获得新城市时刷新，刚建完区域不会立刻让面板变价，先触发一次刷新再拍下一座。",
+      "stop": "如果所有城市都急需同一区域且只剩一个折扣名额，不要为分配名额反复读档或拖延落城；按哪座城抢关键奇观/胜利项目最紧来定。若面板报价尚未刷新，不要误以为永远没有折扣。",
+      "tools": [
+        "get_city_production",
+        "get_tech_civics",
+        "get_cities",
+        "inspect_city"
+      ],
+      "refs": [
+        "s25",
+        "s26",
+        "s1"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "build-holy-site-hildegard-science",
+      "title": "圣地高相邻的二次变现：希尔德加德把信仰相邻变科技",
+      "topic": "districts",
+      "signals": [
+        "已建高相邻圣地",
+        "伟人面板出现希尔德加德",
+        "走科技路线但信仰产出闲置"
+      ],
+      "advice": "圣地的相邻信仰越高，大科学家希尔德加德激活后该圣地按相邻值额外产等量科技。她让自然奇观/山脉旁的高相邻圣地同时成为科技来源，因此发教或买伟人时可把圣地放在能拿 +3 以上信仰的格，并预留伟人点数/信仰买断。注意这只在拿到并激活希尔德加德后生效，圣地本身仍主要产信仰与大预言家点数。",
+      "stop": "如果伟人已被对手抢走、或圣地相邻很低，就不要为这条联动继续投资更多圣地；没有宗教需求时也别为了她提前铺圣地，先保证学院与工业核心。",
+      "tools": [
+        "get_great_people",
+        "get_gp_advisor",
+        "get_district_advisor",
+        "advisor_districts",
+        "inspect_city"
+      ],
+      "refs": [
+        "s2",
+        "s3"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "build-district-reserve-future-cluster",
+      "title": "先钉区域集群蓝图，用保留格防自己堵死相邻位",
+      "topic": "districts",
+      "signals": [
+        "准备在核心城连续铺多个区域",
+        "某个高相邻格可能被低价值区域或奇观先占",
+        "需要与后续城市规划对齐"
+      ],
+      "advice": "在落第一块区域前，先给核心城画一张六格集群蓝图：市政广场/市中心做中心，学院贴山或地热，商业中心贴河与港口，工业区贴水渠/水坝，剧院贴奇观或娱乐区。用区域顾问的候选与保留格参数模拟，把未来关键区域位先标出来；低优先级区域、奇观或普通改良不得占用这些保留格。每落一块就重新验证相邻来源是否仍成立，因为区域不可拆除。",
+      "stop": "如果城市本身没有形成集群的地形，或人口不足以填满蓝图，就只保留两三个真正要建的位，别把全城都钉死；若某个奇观/区域能立刻带来更大收益并值得改蓝图，应显式重排，而不是让随机落位替你决定。",
+      "tools": [
+        "advisor_districts",
+        "get_district_advisor",
+        "get_wonder_advisor",
+        "get_map_area",
+        "inspect_tile"
+      ],
+      "refs": [
+        "s1",
+        "s22",
+        "s19"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "build-wonder-pyramids-builders",
+      "title": "金字塔：建造者经济的地基，但要有沙漠和闲锤",
+      "topic": "wonders",
+      "signals": [
+        "准备走建造者经济或中国秦始皇",
+        "领土有沙漠或沙漠泛滥平原",
+        "早期扩张压力不大且想抢远古奇观"
+      ],
+      "advice": "金字塔给 +2 文化、免费建造者，并让所有建造者（包括已存在与新训练的）多 1 次使用次数；必须建在沙漠或沙漠泛滥平原。它的价值是全局、永久的：越早建成，后续每个建造者的砍树、采矿、造改良与秦始皇的奇观加速都多一次。若你有可用沙漠格、粮食与产能允许，且不急着补移民或防守，金字塔是少数值得远古投入的奇观；秦始皇配合更佳。",
+      "stop": "没有合格沙漠格、早期缺粮缺锤或被邻国/蛮族威胁时不要抢；远古奇观竞争激烈，若为它延迟第四座城、学院或守军，往往不划算。若对手已开工且你产能落后，及时止损。",
+      "tools": [
+        "get_wonder_advisor",
+        "advisor_wonder",
+        "get_city_production",
+        "get_builder_tasks",
+        "get_tech_civics",
+        "get_civ_heritage"
+      ],
+      "refs": [
+        "s31",
+        "s23",
+        "s30"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "build-wonder-temple-artemis-growth",
+      "title": "阿尔忒弥斯神庙：营地与牧场多的城才值得",
+      "topic": "wonders",
+      "signals": [
+        "城市附近有营地且可建神庙",
+        "四格内有多处牧场、营地、种植园",
+        "想养高人口城市"
+      ],
+      "advice": "神庙给所在城 +4 食物、+3 住房，并让奇观四格内的每个营地、牧场、种植园各 +1 宜居；必须紧邻一个营地。它是远古少见的“粮食+住房+宜居”三合一，适合已有营地、周围又密集分布牧场景观的城市。先数四格内能吃到多少处改良：越多越值；若只有营地本身，收益就主要是固定的 4 粮 3 房。",
+      "stop": "没有营地就无法建；四格内牧场/营地/种植园很少、或城市粮食住房已过剩时，不要为它投入。早期扩张与防守优先，若神庙会让你错过关键城位，就跳过。",
+      "tools": [
+        "get_wonder_advisor",
+        "advisor_wonder",
+        "get_city_production",
+        "get_map_area",
+        "inspect_tile"
+      ],
+      "refs": [
+        "s32",
+        "s23",
+        "s30"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "build-wonder-hanging-gardens-growth",
+      "title": "空中花园：全国增长 +15%，但别在住房封顶时造",
+      "topic": "wonders",
+      "signals": [
+        "想加速全帝国人口增长",
+        "首都或核心城沿河可建",
+        "各城粮食与住房还能支撑增长"
+      ],
+      "advice": "空中花园给所在城 +2 住房，并使所有城市的增长 +15%；必须沿河。增长加成是全国性的，越早生效越能滚人口雪球，适合土地肥沃、粮食充足且住房尚未封顶的宽帝国。先查各城粮食与住房：如果城市已因住房不足把增长压到 25% 或零，+15% 只是乘在已被压低的增长上，收益大打折扣。",
+      "stop": "没有河流、或主要城市已被住房卡死时不要抢；远古产能紧张时，优先移民、守军与学院。若你只追求短回合爆发而不需要长期人口，收益也有限。",
+      "tools": [
+        "get_wonder_advisor",
+        "advisor_wonder",
+        "get_city_production",
+        "inspect_city",
+        "get_map_area"
+      ],
+      "refs": [
+        "s33",
+        "s23"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "build-wonder-great-bath-flood-faith",
+      "title": "大浴场：防洪换信仰，但会削掉一半洪水收益",
+      "topic": "wonders",
+      "signals": [
+        "GS 且城市有泛滥平原",
+        "河流经常洪水，想保护改良并积累信仰",
+        "可接受洪水额外粮锤减半"
+      ],
+      "advice": "大浴场（GS）给所在城 +3 住房、+1 宜居，让奇观所在河流的泛滥平原地块免疫洪水破坏，洪水带来的额外粮锤收益减半；本城地块每被洪水淹过一次，就额外 +1 信仰。它适合常发洪水的河畔城：用稳定住房、宜居与累积信仰换取周期性洪水爆发收益。先看河流洪水频率与城市对住房/信仰的需要。",
+      "stop": "若河流很少洪水、或你正靠洪水带来的高额粮锤发展，就不要建；没有合格泛滥平原也无法建。早期产能若会拖慢扩张，别为信仰提前押注。",
+      "tools": [
+        "get_wonder_advisor",
+        "advisor_wonder",
+        "get_city_production",
+        "get_map_area",
+        "inspect_tile"
+      ],
+      "refs": [
+        "s34",
+        "s23"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "build-wonder-etemenanki-marsh-science",
+      "title": "埃特曼安吉：沼泽越多越赚的早期科技奇观",
+      "topic": "wonders",
+      "signals": [
+        "领土有大片沼泽",
+        "所在城有泛滥平原地块",
+        "想早期补科技且不急着扩张"
+      ],
+      "advice": "埃特曼安吉给所在城 +2 科技，并让全帝国所有沼泽地块 +2 科技 +1 产能，所在城所有泛滥平原地块再 +1 科技 +1 产能；必须建在泛滥平原或沼泽。它的强项是“全帝国沼泽加成”，沼泽越多、城市越多越值；如果只有一两块沼泽，收益就接近固定的 +2 科技。适合早期粮食有保障、想用科技滚雪球的局。",
+      "stop": "没有沼泽或只有零星一两块、或泛滥平原很少时不要抢；早期没有产能与粮食余裕时，移民与学院优先。若你计划把沼泽改成区域/改良，先算失去沼泽加成的机会成本。",
+      "tools": [
+        "get_wonder_advisor",
+        "advisor_wonder",
+        "get_city_production",
+        "get_map_area",
+        "inspect_tile"
+      ],
+      "refs": [
+        "s35",
+        "s23"
+      ],
+      "rules": "GS（葡萄牙包）"
+    },
+    {
+      "id": "build-wonder-oracle-great-people",
+      "title": "神谕：高人口多区域城的大伟人引擎",
+      "topic": "wonders",
+      "signals": [
+        "计划用信仰买伟人",
+        "城市有多个专业区域且想抢伟人",
+        "有丘陵可落位"
+      ],
+      "advice": "神谕给 +1 文化、+1 信仰，让伟人赞助费用少 25% 信仰，并使所在城每个专业区域额外提供 +2 点对应伟人点数。它最适合建在高人口、已规划多个专业区域的核心城：区域越多，额外伟人点越可观，配合信仰买断能抢关键大科学家/大工程师/大商人。神谕只需丘陵，位置相对灵活。",
+      "stop": "若城市只有一两个区域、你又不打算用信仰买伟人，神谕收益有限；远古产能紧张、或没有稳定信仰来源时不要优先。若你根本不争伟人，把锤子留给移民/学院。",
+      "tools": [
+        "get_wonder_advisor",
+        "advisor_wonder",
+        "get_city_production",
+        "get_great_people",
+        "get_gp_advisor"
+      ],
+      "refs": [
+        "s36",
+        "s23",
+        "s30"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "build-wonder-apadana-envoys",
+      "title": "阿帕达纳：首都奇观流换使者，没后续奇观就别硬造",
+      "topic": "wonders",
+      "signals": [
+        "首都想走奇观流或争城邦宗主",
+        "已解锁政治哲学且首都有产能",
+        "能持续在同一城造奇观"
+      ],
+      "advice": "阿帕达纳给 +2 个任意类型巨作槽位，并在你于该城建成奇观时（包括阿帕达纳自身）+2 使者；必须紧邻首都。它的价值取决于后续：每多一座建在首都的奇观就多 2 使者，配合奇观降价/秦始皇等可滚出大量使者，帮助争夺城邦宗主。若你只建它一座，收益主要是 2 槽位与一次 2 使者，回本较慢。",
+      "stop": "首都产能不足、没有后续奇观计划、或使者竞争已经落后到追不上时，不要为它牺牲关键区域/移民。它只能紧邻首都，别把它计划到分城；若奇观竞赛激烈且你产能落后，及时放弃。",
+      "tools": [
+        "get_wonder_advisor",
+        "advisor_wonder",
+        "get_city_production",
+        "get_city_states",
+        "get_civ_heritage",
+        "get_policies"
+      ],
+      "refs": [
+        "s37",
+        "s23",
+        "s27"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "build-wonder-colosseum-wide-amenities",
+      "title": "罗马斗兽场：罩住六格内多城的区域宜居与文化",
+      "topic": "wonders",
+      "signals": [
+        "帝国有多个城市彼此相距六格内",
+        "已建或计划娱乐中心并配竞技场",
+        "中期宜居度开始吃紧"
+      ],
+      "advice": "斗兽场给六格内每个市中心 +2 文化、+2 忠诚、+2 来自娱乐的宜居度；必须建在平地并紧邻带竞技场的娱乐中心（R&F/GS 要求）。它最适合宽帝国：把斗兽场放在三四个核心城的几何中心，让一座奇观同时给多城补文化、宜居与忠诚；若只能罩住一两城，收益就接近普通奇观。先查娱乐中心与竞技场是否已就位。",
+      "stop": "覆盖城市太少、没有娱乐中心/竞技场，或各城宜居度已充足时不要抢；不要为了斗兽场在每城建娱乐中心，除非你本来就需要宜居。若它挤掉学院/工业区等关键区域，优先核心产出。",
+      "tools": [
+        "get_wonder_advisor",
+        "advisor_wonder",
+        "get_city_production",
+        "get_map_area",
+        "inspect_city"
+      ],
+      "refs": [
+        "s38",
+        "s23",
+        "s27"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "build-wonder-great-library-boosts",
+      "title": "大图书馆：补远古古典尤里卡，不是直接送科技",
+      "topic": "wonders",
+      "signals": [
+        "已建学院与图书馆想补科技",
+        "远古/古典还有多项尤里卡没触发",
+        "走科技路线且产能有余"
+      ],
+      "advice": "大图书馆给 +2 科技、+1 大科学家点、+2 著作槽，并在建成时给所有远古与古典科技的尤里卡（R&F/GS 还 +1 大作家点，别的玩家招募大科学家时随机给一项科技尤里卡）；必须建在平地并紧邻带图书馆的学院。它的即时价值是补齐早期科技加速，而不是直接完成科技；越早建成、未触发的远古/古典尤里卡越多越值。",
+      "stop": "若你已触发大部分远古/古典尤里卡、没有学院与图书馆，或已经进入中后期，大图书馆的收益下降；不要为它拖延关键区域或防御。奇观竞争激烈时，优先保住学院本身。",
+      "tools": [
+        "get_wonder_advisor",
+        "advisor_wonder",
+        "get_city_production",
+        "get_tech_civics",
+        "get_map_area"
+      ],
+      "refs": [
+        "s57",
+        "s23"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "build-wonder-petra-desert",
+      "title": "佩特拉：沙漠城的地形专属翻盘奇观",
+      "topic": "wonders",
+      "signals": [
+        "城市有大量非泛滥平原沙漠格",
+        "已有淡水或住房方案支撑人口",
+        "可建在沙漠或沙漠泛滥平原"
+      ],
+      "advice": "佩特拉给所在城所有非泛滥平原沙漠地块 +2 食物、+2 金币、+1 产能；必须建在沙漠或沙漠泛滥平原。它能把原本低产的沙漠丘陵与沙漠平地变成高产工作格，是地形保护型奇观：没有合适沙漠城的对手通常不会抢。先数城市能工作的非泛滥平原沙漠格，再看粮食、住房是否足以让人口工作这些格；沙漠丘陵尤其受益。",
+      "stop": "如果城市只有两三块沙漠格、或缺乏淡水/粮食/住房导致人口上不去，就不要为佩特拉硬坐沙漠；它不强化泛滥平原。古典产能紧张且沙漠城并不需要时，优先移民与学院。",
+      "tools": [
+        "get_wonder_advisor",
+        "advisor_wonder",
+        "get_city_production",
+        "get_map_area",
+        "inspect_tile",
+        "inspect_city"
+      ],
+      "refs": [
+        "s47",
+        "s23"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "build-wonder-machu-picchu-mountain-adjacency",
+      "title": "马丘比丘：让山脉给商业、剧院、工业区供相邻",
+      "topic": "wonders",
+      "signals": [
+        "帝国有多座山紧邻商业中心/剧院/工业区候选格",
+        "想补金币并提升多城区域相邻",
+        "有非火山山脉可落位"
+      ],
+      "advice": "马丘比丘给 +4 金币，并让所有城市里与山脉相邻的商业中心、剧院广场、工业区获得标准相邻加成（每邻一座山 +1）；必须建在非火山的山脉格。它不影响学院与圣地（它们本来就吃山脉），重点是让原本不吃山的商业中心/剧院/工业区从山脉拿整点，且全帝国生效。山脉越多、这些区域越靠山，收益越大；马丘比丘本身占一座山格但不占可工作地块。",
+      "stop": "帝国山脉少、或商业/剧院/工业区都不靠山时不要抢；它不会给学院/圣地额外加成。古典产能紧张、或你还没规划这些区域时，优先直接造区域与移民。",
+      "tools": [
+        "get_wonder_advisor",
+        "advisor_wonder",
+        "get_city_production",
+        "get_map_area",
+        "advisor_districts",
+        "inspect_tile"
+      ],
+      "refs": [
+        "s48",
+        "s23"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "build-wonder-mausoleum-engineers",
+      "title": "摩索拉斯王陵：海岸产出与大工程师多一次充能",
+      "topic": "wonders",
+      "signals": [
+        "沿海城有大量海岸地块",
+        "想抢大工程师并利用其充能",
+        "已建港口可紧邻王陵"
+      ],
+      "advice": "摩索拉斯王陵给所在城所有海岸地块 +1 科技、+1 信仰、+1 文化，并让所有大工程师（包括已存在与新获得的）多一次使用充能；必须紧邻港口。它适合海岸地块多的城，以及依赖大工程师效果（秒奇观、补区域/建筑、改良）的路线；工程师多一充能可能改变关键奇观的完成节奏。",
+      "stop": "没有港口或海岸格很少时不要硬造；若你根本不争大工程师、海岸地块也少，收益主要是有限的三产。古典产能紧张时，优先核心区域与扩张。",
+      "tools": [
+        "get_wonder_advisor",
+        "advisor_wonder",
+        "get_city_production",
+        "get_great_people",
+        "get_map_area"
+      ],
+      "refs": [
+        "s41",
+        "s23"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "build-wonder-sankore-trade-science",
+      "title": "桑科雷大学：沙漠学院旁把商路变科技",
+      "topic": "wonders",
+      "signals": [
+        "有沙漠/沙漠丘陵且已建学院与大学",
+        "想补科技并吸引商路",
+        "可把城做成贸易节点"
+      ],
+      "advice": "桑科雷大学给 +3 科技、+1 信仰、+2 大科学家点；其他国家通往本城的商路会给他们 +1 科技 +1 金币，同时本城从每条通往这里的商路获得 +2 科技；国内商路还给本城 +1 信仰。它必须建在沙漠或沙漠丘陵，并紧邻带大学的学院。适合沙漠里的科技城：用商路数量放大科技，同时让外国商路更愿意来。",
+      "stop": "没有沙漠学院/大学、或商路很少经过本城时，收益有限；不要为了它强行在无粮无锤的沙漠城发展。若你正被战争封锁商路，先解决安全再谈贸易科技。",
+      "tools": [
+        "get_wonder_advisor",
+        "advisor_wonder",
+        "get_city_production",
+        "get_trade_routes",
+        "get_trade_destinations",
+        "get_map_area"
+      ],
+      "refs": [
+        "s56",
+        "s23"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "build-wonder-kilwa-city-state-scaling",
+      "title": "基尔瓦基斯瓦尼：同类型城邦宗主越多，全国产出越强",
+      "topic": "wonders",
+      "signals": [
+        "已控制或能争到两个同类型城邦宗主",
+        "有沿海平地城可落位",
+        "想走科技/文化/信仰/金币/锤的全局百分比增益"
+      ],
+      "advice": "基尔瓦基斯瓦尼建成给 +3 使者；当你是某类城邦宗主时，建造城从该类城邦获得的产出 +15%；若你是两个或更多同类型城邦的宗主，所有城市再获该类型产出 +15%（建造城合计 +30%）。科技城邦加科技、文化城邦加文化、宗教城邦加信仰、商业城邦加金币、工业城邦加建筑/区域/奇观生产力、军事城邦加单位生产力。必须建在紧邻海岸的平地。落位前先看城邦类型分布与使者差距，能稳拿两座同类型宗主时再抢。",
+      "stop": "若你无法保持宗主（对手使者领先、城邦被攻占）、或地图城邦少且类型分散，基尔瓦的加成会随宗主得失波动；不要在没有沿海平地城时硬造。中世纪产能紧张时，先确保能拿到宗主再投入。",
+      "tools": [
+        "get_city_states",
+        "advisor_wonder",
+        "get_diplomacy",
+        "get_wonder_advisor",
+        "get_city_production",
+        "get_world_congress"
+      ],
+      "refs": [
+        "s40",
+        "s23",
+        "s27"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "build-wonder-forbidden-city-wildcard",
+      "title": "紫禁城：多一个万能政策槽，任何路线都实用的中期通用奇观",
+      "topic": "wonders",
+      "signals": [
+        "已解锁印刷术且首都/核心城有产能",
+        "想多一个万能政策槽调整经济/军事/发展",
+        "可建在紧邻市中心的平地"
+      ],
+      "advice": "紫禁城给 +1 万能政策槽与 +5 文化，必须建在紧邻市中心的平地。万能槽能插任意类型政策，对科技、文化、征服、经济都有用：例如同时挂上关键军事与经济/科技卡，或补足政体槽位缺口。它不依赖地形，是中期较通用的奇观；有强产能核心城时值得抢。",
+      "stop": "如果核心城正缺防御、关键区域未完成，或万能槽暂时没有高价值政策可插，不必为它透支产能；紧邻市中心要求会占掉城市一环宝贵平地，先确认不挡更关键的区域/奇观。",
+      "tools": [
+        "get_wonder_advisor",
+        "advisor_wonder",
+        "get_city_production",
+        "get_policies",
+        "get_map_area"
+      ],
+      "refs": [
+        "s39",
+        "s23"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "build-wonder-chichen-itza-rainforest",
+      "title": "奇琴伊察：雨林城的文化与产能倍增器",
+      "topic": "wonders",
+      "signals": [
+        "城市有大量雨林地块",
+        "打算保留雨林而非全部砍掉",
+        "可建在雨林格上"
+      ],
+      "advice": "奇琴伊察给所在城所有雨林地块 +2 文化、+1 产能，必须建在雨林上。雨林越多，整城工作地块的额外文化与产能越可观；与学院相邻雨林加科技、雨林圣地等可以共存，但奇琴本身强化的是雨林地块产出。落位前数城市可工作的雨林格，并确认不会为了奇琴把唯一高粮雨林砍光。",
+      "stop": "雨林很少、或你计划把雨林全砍成区域/农田时不要抢；中世纪产能紧张且城市人口不足以工作雨林格时，优先区域与住房。它不提供住房/粮食，不能替代雨林城的粮仓与水渠。",
+      "tools": [
+        "get_wonder_advisor",
+        "advisor_wonder",
+        "get_city_production",
+        "get_map_area",
+        "inspect_tile",
+        "inspect_city"
+      ],
+      "refs": [
+        "s46",
+        "s23"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "build-wonder-ruhr-valley-production",
+      "title": "鲁尔谷：把主产能城变成太空港引擎",
+      "topic": "wonders",
+      "signals": [
+        "走科技胜利并已规划高产能太空城",
+        "城市沿河且已建带工厂的工业区",
+        "城内有较多矿山/采石场"
+      ],
+      "advice": "鲁尔谷让所在城 +20% 产能，并让城内每座矿山与采石场 +1 产能；必须沿河并紧邻带工厂的工业区。它是后期把主城变成太空项目/奇观引擎的强力奇观：百分比加成会放大城市已有的高基础产能，矿山采石场再加固定锤。应放在未来要造太空港与火星项目的城市，而不是平均分给每城。",
+      "stop": "如果城市不是主产能城、矿山/采石场很少，或游戏已接近结束、造它来不及回本，就跳过；工业时代奇观造价高，别为它拖延太空港或关键区域。若沿河/工厂条件不满足，无法建。",
+      "tools": [
+        "get_wonder_advisor",
+        "advisor_wonder",
+        "get_city_production",
+        "get_space_race_details",
+        "get_victory_progress",
+        "inspect_city"
+      ],
+      "refs": [
+        "s42",
+        "s23",
+        "s28"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "build-wonder-big-ben-treasury",
+      "title": "大本钟：国库越大越赚，加经济政策槽与商人点",
+      "topic": "wonders",
+      "signals": [
+        "国库金币较多且可建银行/商业中心",
+        "想多一个经济政策槽",
+        "城市沿河可落位"
+      ],
+      "advice": "大本钟给 +6 金币、+3 大商人点、+1 经济政策槽，并让建成时国库金币增加 100%（GS 为 50%）；必须沿河并紧邻带银行的商业中心。它最赚的时机是国库积累较大时：先攒钱、建好商业中心与银行，再让大本钟把国库按百分比放大；经济槽还能插关键金币/生产政策。若国库空空，主要收益只剩槽位与商人点。",
+      "stop": "国库金币很少、或没有带银行的商业中心时不要为百分比收益硬造；后期若它拖慢胜利项目，优先直接赢。沿河与银行条件不满足则无法建。",
+      "tools": [
+        "get_wonder_advisor",
+        "advisor_wonder",
+        "get_city_production",
+        "get_game_overview",
+        "get_map_area"
+      ],
+      "refs": [
+        "s43",
+        "s23"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "build-wonder-venetian-arsenal-navy",
+      "title": "威尼斯军械库：海军版双倍产能，买船不触发",
+      "topic": "wonders",
+      "signals": [
+        "走海军征服或需要大量舰队",
+        "已有沿海工业区且可紧邻海岸",
+        "会训练而非只购买海军单位"
+      ],
+      "advice": "威尼斯军械库给 +2 大工程师点，并让你每训练一个海军单位时额外获得一个同样的海军单位；必须建在紧邻工业区的海岸格，不能建在湖泊。加成作用于所有城市训练的海军单位，且训练舰队/无敌舰队时复制品也会是相应编队；但金币/信仰购买的单位不触发。海图或海军征服路线极强，尤其配合腓尼基/英国/巴西等海军优势文明。",
+      "stop": "不打海战、没有海军需求，或沿海工业区条件不满足时不要抢；若你只靠购买海军，军械库不复制。陆战为主且海军威胁小，优先陆军与核心区域。",
+      "tools": [
+        "get_wonder_advisor",
+        "advisor_wonder",
+        "get_city_production",
+        "get_map_area",
+        "get_civ_heritage"
+      ],
+      "refs": [
+        "s44",
+        "s23"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "build-wonder-oxford-university-science",
+      "title": "牛津大学：后期科技爆发与随机免费科技",
+      "topic": "wonders",
+      "signals": [
+        "走科技胜利且有带大学的学院",
+        "城市为草原或平原",
+        "想补科学家点与科研百分比"
+      ],
+      "advice": "牛津大学给 +3 大科学家点、+2 著作槽、所在城 +20% 科技，并在建成时随机送两项免费科技；必须建在草原或平原并紧邻带大学的学院。后期免费科技可能直接完成昂贵研究，+20% 科技则长期放大高人口科研城；放在科研主城或太空城附近都合适。",
+      "stop": "没有带大学的学院、或你不是科技路线时，优先其他奇观；若免费科技只给很便宜的项目，仍可看 +20% 与伟人点，但不要为它牺牲关键区域。工业时代造价高，确认游戏还会持续足够久。",
+      "tools": [
+        "get_wonder_advisor",
+        "advisor_wonder",
+        "get_city_production",
+        "get_tech_civics",
+        "get_victory_progress"
+      ],
+      "refs": [
+        "s54",
+        "s23"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "build-wonder-statue-liberty-loyalty",
+      "title": "自由女神像：外交胜利四点，或给六格内城市上忠诚保险",
+      "topic": "wonders",
+      "signals": [
+        "走外交胜利想拿外交胜利点",
+        "新占/边陲城市忠诚压力大",
+        "有沿海港口且可建在靠陆地的海岸"
+      ],
+      "advice": "自由女神像在 GS 中建成给 +4 外交胜利点，并让你六格内的所有城市永远 100% 忠诚；必须建在靠陆地的海岸格并紧邻港口，不能建在湖泊。它既是外交胜利的重要得分奇观，也能给沿海帝国一个忠诚安全垫，保护刚征服或远离首都的城市。",
+      "stop": "不走外交胜利且没有忠诚威胁时，主要收益有限；高造价 1240 锤，别为它拖慢核心胜利项目。没有靠陆地的海岸与港口则无法建。",
+      "tools": [
+        "get_wonder_advisor",
+        "advisor_wonder",
+        "get_city_production",
+        "get_victory_progress",
+        "get_cities",
+        "get_diplomacy"
+      ],
+      "refs": [
+        "s49",
+        "s23"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "build-wonder-taj-mahal-era-score",
+      "title": "泰姬陵：历史时刻多一分，黄金时代连锁的推手",
+      "topic": "wonders",
+      "signals": [
+        "想连续进黄金时代或走戏剧性时代",
+        "能持续触发高分历史时刻",
+        "城市沿河可落位"
+      ],
+      "advice": "泰姬陵让建成后获得的每个历史时刻（原本值 2 分或以上）额外 +1 时代得分；必须沿河。它不直接给产出，而是放大后续历史时刻的时代得分，适合想稳定黄金时代、或戏剧性时代模式里冲时代分的局；越早建成、后面能触发的 2 分以上时刻越多越值。若你很少触发高分历史时刻，收益就有限。",
+      "stop": "不关心时代得分、或游戏已到很后期，就不要抢；沿河条件不满足也无法建。文艺复兴产能紧张时，优先能直接推进胜利的奇观/区域。",
+      "tools": [
+        "get_wonder_advisor",
+        "advisor_wonder",
+        "get_city_production",
+        "get_dramatic_ages_status",
+        "get_dedications",
+        "get_game_overview"
+      ],
+      "refs": [
+        "s45",
+        "s23"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "build-wonder-eiffel-tower-appeal",
+      "title": "埃菲尔铁塔：全国地块 +2 魅力，旅游与保护区的后期放大器",
+      "topic": "wonders",
+      "signals": [
+        "走文化胜利并规划海滨度假区/国家公园",
+        "高魅力地块不足或想提升旅游",
+        "有紧邻市中心的平地可建"
+      ],
+      "advice": "埃菲尔铁塔让帝国所有地块 +2 魅力；必须建在紧邻市中心的平地。魅力会提升海滨度假区、国家公园等旅游潜力，也能让保护区/高魅力相关收益更稳；文化胜利后期放在旅游主城或能影响大片地块的城很有价值。它是全国性魅力提升，越早建成越能让度假区/公园更早达到高魅力档位。",
+      "stop": "若不追求文化/旅游、或魅力已经足够且没有度假区/公园计划，收益较低；现代奇观造价高，别为它拖慢已可完成的胜利。紧邻市中心的平地要确认不挡关键区域。",
+      "tools": [
+        "get_wonder_advisor",
+        "advisor_wonder",
+        "get_city_production",
+        "get_culture_victory",
+        "get_victory_progress",
+        "get_map_area"
+      ],
+      "refs": [
+        "s50",
+        "s23"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "build-wonder-golden-gate-tourism",
+      "title": "金门大桥：海岸文化城的旅游倍增与四魅力",
+      "topic": "wonders",
+      "signals": [
+        "走文化胜利且城市有大量改良/国家公园",
+        "海岸有合法直线跨海桥位",
+        "需要宜居与旅游提升"
+      ],
+      "advice": "金门大桥（GS）给所在城 +3 宜居，让陆地单位无需上船即可过海，像现代道路一样连接并自动修两端陆路，并给本城所有地块 +4 魅力、使本城所有地块改良与国家公园的旅游业绩 +100%；必须建在海岸格，笔直跨过六边形、两端是正对的两块陆地，且桥两端各至少邻一格水域，不能建在湖泊。它最适合旅游主城：高魅力、多改良/国家公园的城可被成倍放大。",
+      "stop": "没有合法直线跨海位、或城市不是旅游核心、改良/公园很少时，收益有限；现代奇观造价高，不要为它拖延关键胜利。桥位会占一格海岸，先确认不挡港口/水上乐园等关键岸线。",
+      "tools": [
+        "get_wonder_advisor",
+        "advisor_wonder",
+        "get_city_production",
+        "get_culture_victory",
+        "get_map_area",
+        "get_victory_progress"
+      ],
+      "refs": [
+        "s51",
+        "s23"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "build-wonder-cristo-redentor-resorts",
+      "title": "基督像：海滨度假区全国双倍旅游，宗教旅游保险",
+      "topic": "wonders",
+      "signals": [
+        "走文化胜利且有大量海滨度假区",
+        "有宗教遗物/圣城旅游需要保护",
+        "有丘陵可落位"
+      ],
+      "advice": "基督像给 +4 文化，让你所有遗迹与圣城的旅游业绩不受其他文明研究启蒙运动的影响，并使全国所有海滨度假区的旅游业绩翻倍；必须建在丘陵。它是文化胜利的后期核心之一：若你沿海岸铺了大量高魅力海滨度假区，翻倍收益非常直接；若走宗教遗物旅游，也能避免被启蒙运动削弱。",
+      "stop": "没有海滨度假区、也不走遗物/圣城旅游时，收益有限；现代奇观造价高，若它拖慢已可结束的胜利就跳过。丘陵落位要避开关键区域/奇观位。",
+      "tools": [
+        "get_wonder_advisor",
+        "advisor_wonder",
+        "get_city_production",
+        "get_culture_victory",
+        "get_victory_progress",
+        "get_map_area"
+      ],
+      "refs": [
+        "s52",
+        "s23"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "build-wonder-st-basils-tundra-relics",
+      "title": "圣瓦西里大教堂：苔原城的彼得拉，或遗物旅游核心",
+      "topic": "wonders",
+      "signals": [
+        "有苔原城市且打算工作苔原地块",
+        "走宗教/遗物文化旅游",
+        "城市可紧邻市中心落位"
+      ],
+      "advice": "圣瓦西里大教堂给 +3 遗物槽、所在城宗教旅游业绩 +100%，并让该城所有苔原地块 +1 食物、+1 产能、+1 文化；必须紧邻市中心。对俄罗斯/加拿大等苔原城，它相当于“苔原版彼得拉”，把寒冷地块变成可工作产出；对遗物旅游路线，它提供槽位并放大该城宗教旅游，即使对手研究启蒙运动仍能保留部分优势。",
+      "stop": "没有苔原城、没有遗物来源、也不走文化旅游时不要抢；文艺复兴产能紧张，若它拖慢核心区域或胜利项目就跳过。紧邻市中心会占一环地块，先规划好。",
+      "tools": [
+        "get_wonder_advisor",
+        "advisor_wonder",
+        "get_city_production",
+        "get_culture_victory",
+        "get_map_area",
+        "get_great_works"
+      ],
+      "refs": [
+        "s59",
+        "s23"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "build-wonder-amundsen-scott-snow",
+      "title": "阿蒙森-斯科特站：雪地城的后期科技与全国百分比",
+      "topic": "wonders",
+      "signals": [
+        "走科技胜利且雪地城有带研究实验室的学院",
+        "游戏还会持续较久",
+        "想全国科研与产能百分比提升"
+      ],
+      "advice": "阿蒙森-斯科特站给 +5 大科学家点，并让所有城市 +20% 科技、+10% 产能；若某城中心三格内有五格雪地或雪丘，则该城改为 +40% 科技、+20% 产能。必须建在雪地或雪丘，并紧邻带研究实验室的学院；GS 中由快速部署解锁。它是原子时代的后期放大器：雪地科研城越早建成越能享受高百分比，但必须确认游戏还会持续足够回合。",
+      "stop": "若没有雪地/雪丘与带研究实验室的学院，无法建；若游戏已接近结束、或你落后到这些百分比来不及回本，就不要为它牺牲直接胜利项目。它不直接给太空项目加速，只放大基础科研/产能。",
+      "tools": [
+        "get_wonder_advisor",
+        "advisor_wonder",
+        "get_city_production",
+        "get_space_race_details",
+        "get_victory_progress",
+        "get_map_area"
+      ],
+      "refs": [
+        "s60",
+        "s23"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "build-wonder-broadway-culture",
+      "title": "百老汇：文化城的伟人点、巨作槽与 +20% 文化",
+      "topic": "wonders",
+      "signals": [
+        "走文化胜利且有剧院广场",
+        "需要更多音乐/著作槽与音乐家点",
+        "城市有紧邻剧院的平地"
+      ],
+      "advice": "百老汇给 +3 大作家点、+3 大音乐家点、+1 著作槽、+2 音乐槽、所在城 +20% 文化，并送一项随机原子时代市政的尤里卡；必须建在平地并紧邻剧院广场。它是文化胜利后期把高文化城进一步放大的奇观，槽位能放更多巨作，伟人点帮助持续产出作品；放在有剧院、能填满槽位的文化主城最合适。",
+      "stop": "没有剧院广场、或文化胜利已由其他城承担且槽位填不满时，收益有限；现代奇观造价高，别为它拖慢关键市政/旅游胜利。随机市政尤里卡可能价值有限，不要只为此抢。",
+      "tools": [
+        "get_wonder_advisor",
+        "advisor_wonder",
+        "get_city_production",
+        "get_culture_victory",
+        "get_great_works",
+        "get_theming_helper"
+      ],
+      "refs": [
+        "s55",
+        "s23"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "build-wonder-panama-canal-waterway",
+      "title": "巴拿马运河：只有合法直线水陆通道时才建",
+      "topic": "wonders",
+      "signals": [
+        "想把内陆市中心/内海与另一片水域连通",
+        "有平坦陆地满足直线两邻格条件",
+        "工业区可能从自动运河受益"
+      ],
+      "advice": "巴拿马运河（GS）建成后会自动建造 1 或 2 座相邻运河区域，运河奇观格本身可通行海军，并给 +10 金币。它必须建在平坦陆地，且施工格两侧正对的两格中，一格能合法建连接运河，另一格是市中心、水域或能建连接运河的格；不能像普通运河那样弯曲。它适合打通内陆到海洋的航道，同时自动运河可给相邻工业区 +2 锤，但核心是通航。",
+      "stop": "没有合法直线水陆通道、或你根本不需要海军通行/商路时不要建；高造价且条件苛刻，别为工业区相邻硬凑运河。若自动运河位置无法贴到工业区，也别期待额外锤。",
+      "tools": [
+        "get_wonder_advisor",
+        "advisor_wonder",
+        "get_city_production",
+        "get_map_area",
+        "inspect_tile",
+        "advisor_districts"
+      ],
+      "refs": [
+        "s53",
+        "s23"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "build-wonder-colossus-trade",
+      "title": "罗德岛巨像：早期海岸城的商路容量与商人",
+      "topic": "wonders",
+      "signals": [
+        "沿海城已有港口且可贴港口落位",
+        "想早期补商路容量与金币",
+        "有海岸经济计划"
+      ],
+      "advice": "罗德岛巨像给 +3 金币、+1 海军统帅点、+1 商路容量并送一个商人；必须建在靠陆地的海岸格并紧邻港口，不能建在湖泊。它是早期海岸经济奇观：多一条商路与免费商人能立刻产生金币/粮食/产能，适合海上贸易或港口开局；在群岛、沿海城多的地图更有价值。",
+      "stop": "内陆或没有港口的城无法建；纯陆地图/不需要海上商路时，商路容量仍有用但奇观竞争与机会成本高，不必硬抢。古典产能紧张且港口尚未建成时，先造港口与灯塔。",
+      "tools": [
+        "get_wonder_advisor",
+        "advisor_wonder",
+        "get_city_production",
+        "get_trade_routes",
+        "get_trade_destinations",
+        "get_map_area"
+      ],
+      "refs": [
+        "s58",
+        "s23",
+        "s30"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "build-wonder-opportunity-cost",
+      "title": "奇观投资先算机会成本：同一窗口的移民、区域与守军",
+      "topic": "wonders",
+      "signals": [
+        "生产列表出现可造奇观",
+        "城市产能有限但既想抢奇观又要补区域/移民/防守",
+        "不确定某奇观值不值"
+      ],
+      "advice": "奇观的真实成本是同一城市、同一批回合里本可生产的移民、学院、工业区、守军或太空项目。先问：这座奇观的奖励是否服务当前胜利路线，能否在游戏结束前回本，落位会不会占掉高相邻区域格；再比较若跳过它，把这些锤子投向最优替代项能带来多少长期产出。早期移民与区域会复利，多数远古奇观默认不抢；只有地形保护（如沙漠佩特拉）、结构优势（如已有营地与多处牧场的阿尔忒弥斯、能罩多城的斗兽场）或明确胜利计划（如科技胜利的鲁尔谷）才值得押注。",
+      "stop": "出现任一止损信号就停：对手已开工且其城市产能明显高于你；奇观要求的地形/区域你本来不会为它而建；奖励要到很晚才回本；同样的回合数更需要移民抢地或军队保命；你已同时在多条奇观线押注。不要因为“奇观很强”就默认自己该抢。",
+      "tools": [
+        "advisor_wonder",
+        "get_wonder_advisor",
+        "get_city_production",
+        "get_victory_progress",
+        "get_game_overview",
+        "get_diplomacy",
+        "get_cities"
+      ],
+      "refs": [
+        "s23",
+        "s30"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "build-wonder-era-timing",
+      "title": "奇观看时代：远古抢地形，中期抢倍数，后期先问能否回本",
+      "topic": "wonders",
+      "signals": [
+        "不知道当前时代该不该把产能投进奇观",
+        "远古或古典看到奇观就想抢",
+        "工业时代后奇观造价高但可排期"
+      ],
+      "advice": "远古与古典竞争最拥挤，早期每座奇观都在和移民抢产能；只有能立刻回本或地形保护的项目值得进（如沙漠佩特拉、已有营地的神庙、能罩多城的斗兽场、走奇观流的首都阿帕达纳）。中世纪到文艺复兴是甜蜜区：扩张放缓、核心城有产能、AI 注意力分散，基尔瓦、紫禁城、奇琴伊察、鲁尔谷前置等可按计划争。工业时代以后很多奇观因地形/区域门槛把对手挡在外面，常能像普通区域一样排期；但此时问题变成“它能否缩短胜利”，若它拖延太空港、旅游或关键军队，就算能建也不建。",
+      "stop": "若你正处在远古/古典且没有地形保护或明确胜利计划，不要为奇观延迟扩张；若进入工业时代后某奇观不能缩短胜利时间、或造价要到游戏结束才回本，就跳过。不要把“没人抢”误当成“值得造”。",
+      "tools": [
+        "advisor_wonder",
+        "get_wonder_advisor",
+        "get_city_production",
+        "get_turn_brief",
+        "get_victory_progress",
+        "get_game_overview"
+      ],
+      "refs": [
+        "s23",
+        "s30",
+        "s27"
+      ],
+      "rules": "GS"
+    }
+  ]
+}

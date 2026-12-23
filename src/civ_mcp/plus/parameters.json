@@ -1,0 +1,312 @@
+{
+  "parameters": {
+    "MirrorStartPosition": {
+      "ConfigurationGroup": "Map",
+      "ConfigurationId": "start",
+      "Hash": 0,
+      "Array": 0
+    },
+    "WorldAge": {
+      "ConfigurationGroup": "Map",
+      "ConfigurationId": "world_age",
+      "Hash": 0,
+      "Array": 0
+    },
+    "Temperature": {
+      "ConfigurationGroup": "Map",
+      "ConfigurationId": "temperature",
+      "Hash": 0,
+      "Array": 0
+    },
+    "Rainfall": {
+      "ConfigurationGroup": "Map",
+      "ConfigurationId": "rainfall",
+      "Hash": 0,
+      "Array": 0
+    },
+    "SeaLevel": {
+      "ConfigurationGroup": "Map",
+      "ConfigurationId": "sea_level",
+      "Hash": 0,
+      "Array": 0
+    },
+    "Ruleset": {
+      "ConfigurationGroup": "Game",
+      "ConfigurationId": "RULESET",
+      "Hash": 0,
+      "Array": 0
+    },
+    "GameName": {
+      "ConfigurationGroup": "Game",
+      "ConfigurationId": "GAME_NAME",
+      "Hash": 0,
+      "Array": 0
+    },
+    "PrivateGame": {
+      "ConfigurationGroup": "Game",
+      "ConfigurationId": "PRIVATE_GAME",
+      "Hash": 0,
+      "Array": 0
+    },
+    "KickVote": {
+      "ConfigurationGroup": "Game",
+      "ConfigurationId": "KICK_VOTE",
+      "Hash": 0,
+      "Array": 0
+    },
+    "GameDifficulty": {
+      "ConfigurationGroup": "Game",
+      "ConfigurationId": "GAME_HANDICAP",
+      "Hash": 1,
+      "Array": 0
+    },
+    "GameStartEra": {
+      "ConfigurationGroup": "Game",
+      "ConfigurationId": "GAME_START_ERA",
+      "Hash": 1,
+      "Array": 0
+    },
+    "TurnTimerType": {
+      "ConfigurationGroup": "Game",
+      "ConfigurationId": "TURN_TIMER_TYPE",
+      "Hash": 1,
+      "Array": 0
+    },
+    "TurnTimerTime": {
+      "ConfigurationGroup": "Game",
+      "ConfigurationId": "TURN_TIMER_TIME",
+      "Hash": 0,
+      "Array": 0
+    },
+    "TurnPhaseType": {
+      "ConfigurationGroup": "Game",
+      "ConfigurationId": "TURN_PHASE_TYPE",
+      "Hash": 1,
+      "Array": 0
+    },
+    "GameSpeeds": {
+      "ConfigurationGroup": "Game",
+      "ConfigurationId": "GAME_SPEED_TYPE",
+      "Hash": 1,
+      "Array": 0
+    },
+    "CityStateCount": {
+      "ConfigurationGroup": "Game",
+      "ConfigurationId": "CITY_STATE_COUNT",
+      "Hash": 0,
+      "Array": 0
+    },
+    "Map": {
+      "ConfigurationGroup": "Map",
+      "ConfigurationId": "MAP_SCRIPT",
+      "Hash": 0,
+      "Array": 0
+    },
+    "MapSize": {
+      "ConfigurationGroup": "Map",
+      "ConfigurationId": "MAP_SIZE",
+      "Hash": 1,
+      "Array": 0
+    },
+    "NaturalWonders": {
+      "ConfigurationGroup": "Game",
+      "ConfigurationId": "EXCLUDE_NATURAL_WONDERS",
+      "Hash": 0,
+      "Array": 1
+    },
+    "CityStates": {
+      "ConfigurationGroup": "Game",
+      "ConfigurationId": "EXCLUDE_CITY_STATES",
+      "Hash": 0,
+      "Array": 1
+    },
+    "LeaderPool1": {
+      "ConfigurationGroup": "Game",
+      "ConfigurationId": "LEADER_POOL_1",
+      "Hash": 0,
+      "Array": 1
+    },
+    "LeaderPool2": {
+      "ConfigurationGroup": "Game",
+      "ConfigurationId": "LEADER_POOL_2",
+      "Hash": 0,
+      "Array": 1
+    },
+    "StartPosition": {
+      "ConfigurationGroup": "Map",
+      "ConfigurationId": "start",
+      "Hash": 0,
+      "Array": 0
+    },
+    "Resources": {
+      "ConfigurationGroup": "Map",
+      "ConfigurationId": "resources",
+      "Hash": 0,
+      "Array": 0
+    },
+    "NoDupeCivilizations": {
+      "ConfigurationGroup": "Game",
+      "ConfigurationId": "NO_DUPLICATE_CIVILIZATIONS",
+      "Hash": 0,
+      "Array": 0
+    },
+    "NoDupeLeaders": {
+      "ConfigurationGroup": "Game",
+      "ConfigurationId": "NO_DUPLICATE_LEADERS",
+      "Hash": 0,
+      "Array": 0
+    },
+    "TurnLimit": {
+      "ConfigurationGroup": "Game",
+      "ConfigurationId": "GAME_TURN_LIMIT",
+      "Hash": 1,
+      "Array": 0
+    },
+    "MaxTurns": {
+      "ConfigurationGroup": "Game",
+      "ConfigurationId": "GAME_MAX_TURNS",
+      "Hash": 0,
+      "Array": 0
+    },
+    "GameRandomSeed": {
+      "ConfigurationGroup": "Game",
+      "ConfigurationId": "GAME_SYNC_RANDOM_SEED",
+      "Hash": 0,
+      "Array": 0
+    },
+    "MapRandomSeed": {
+      "ConfigurationGroup": "Map",
+      "ConfigurationId": "RANDOM_SEED",
+      "Hash": 0,
+      "Array": 0
+    },
+    "GameCalendar": {
+      "ConfigurationGroup": "Game",
+      "ConfigurationId": "CALENDAR_TYPE",
+      "Hash": 1,
+      "Array": 0
+    },
+    "NoTeams": {
+      "ConfigurationGroup": "Game",
+      "ConfigurationId": "NO_TEAMS",
+      "Hash": 0,
+      "Array": 0
+    },
+    "NoGoodyHuts": {
+      "ConfigurationGroup": "Game",
+      "ConfigurationId": "GAME_NO_GOODY_HUTS",
+      "Hash": 0,
+      "Array": 0
+    },
+    "NoBarbarians": {
+      "ConfigurationGroup": "Game",
+      "ConfigurationId": "GAME_NO_BARBARIANS",
+      "Hash": 0,
+      "Array": 0
+    },
+    "AlliesShareVisibility": {
+      "ConfigurationGroup": "Game",
+      "ConfigurationId": "GAME_ALLIES_SHARE_VISIBILITY",
+      "Hash": 0,
+      "Array": 0
+    },
+    "WorldWrap": {
+      "ConfigurationGroup": "Map",
+      "ConfigurationId": "MAP_WRAP_ON",
+      "Hash": 0,
+      "Array": 0
+    },
+    "PlayerLeader": {
+      "ConfigurationGroup": "Player",
+      "ConfigurationId": "LEADER_TYPE_ID",
+      "Hash": 0,
+      "Array": 0
+    },
+    "PlayerTeam": {
+      "ConfigurationGroup": "Player",
+      "ConfigurationId": "TEAM",
+      "Hash": 0,
+      "Array": 0
+    },
+    "PlayerDifficulty": {
+      "ConfigurationGroup": "Player",
+      "ConfigurationId": "HANDICAP_TYPE_ID",
+      "Hash": 1,
+      "Array": 0
+    },
+    "PlayerColorAlternate": {
+      "ConfigurationGroup": "Player",
+      "ConfigurationId": "PLAYER_COLOR_ALTERNATE",
+      "Hash": 0,
+      "Array": 0
+    },
+    "PlayerLocked": {
+      "ConfigurationGroup": "Player",
+      "ConfigurationId": "IS_LOCKED",
+      "Hash": 0,
+      "Array": 0
+    }
+  },
+  "MapSizes": [
+    {
+      "Domain": "StandardMapSizes",
+      "MapSizeType": "MAPSIZE_DUEL",
+      "MinPlayers": 2,
+      "MaxPlayers": 4,
+      "DefaultPlayers": 2,
+      "MinCityStates": 0,
+      "MaxCityStates": 6,
+      "DefaultCityStates": 3
+    },
+    {
+      "Domain": "StandardMapSizes",
+      "MapSizeType": "MAPSIZE_TINY",
+      "MinPlayers": 2,
+      "MaxPlayers": 6,
+      "DefaultPlayers": 4,
+      "MinCityStates": 0,
+      "MaxCityStates": 10,
+      "DefaultCityStates": 6
+    },
+    {
+      "Domain": "StandardMapSizes",
+      "MapSizeType": "MAPSIZE_SMALL",
+      "MinPlayers": 2,
+      "MaxPlayers": 10,
+      "DefaultPlayers": 6,
+      "MinCityStates": 0,
+      "MaxCityStates": 14,
+      "DefaultCityStates": 9
+    },
+    {
+      "Domain": "StandardMapSizes",
+      "MapSizeType": "MAPSIZE_STANDARD",
+      "MinPlayers": 2,
+      "MaxPlayers": 14,
+      "DefaultPlayers": 8,
+      "MinCityStates": 0,
+      "MaxCityStates": 18,
+      "DefaultCityStates": 12
+    },
+    {
+      "Domain": "StandardMapSizes",
+      "MapSizeType": "MAPSIZE_LARGE",
+      "MinPlayers": 2,
+      "MaxPlayers": 16,
+      "DefaultPlayers": 10,
+      "MinCityStates": 0,
+      "MaxCityStates": 22,
+      "DefaultCityStates": 15
+    },
+    {
+      "Domain": "StandardMapSizes",
+      "MapSizeType": "MAPSIZE_HUGE",
+      "MinPlayers": 2,
+      "MaxPlayers": 20,
+      "DefaultPlayers": 12,
+      "MinCityStates": 0,
+      "MaxCityStates": 24,
+      "DefaultCityStates": 18
+    }
+  ]
+}

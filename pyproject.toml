@@ -1,0 +1,66 @@
+[build-system]
+requires = ["hatchling>=1.27"]
+build-backend = "hatchling.build"
+
+[project]
+name = "civ6-plus"
+version = "2.0.0"
+description = "civ6 plus: single-process Civilization VI MCP, game setup and player-perspective strategy advisors"
+authors = [{ name = "陈黛华" }]
+keywords = ["civilization-vi", "mcp", "game-ai", "strategy-advisor"]
+classifiers = [
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: Microsoft :: Windows",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Programming Language :: Python :: 3.14",
+  "Topic :: Games/Entertainment :: Turn Based Strategy",
+]
+requires-python = ">=3.12"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE", "NOTICE.md"]
+dependencies = [
+  "mcp>=1.30,<2", "fastapi>=0.128,<1", "httpx>=0.28,<1", "uvicorn>=0.34,<1",
+  "jsonschema>=4.22,<5", "Pillow>=10",
+  "PyYAML>=6.0.2",
+  "pywin32>=308; sys_platform=='win32'",
+  "winrt-Windows.Media.Ocr>=2.1; sys_platform=='win32'",
+  "winrt-Windows.Graphics.Imaging>=2.1; sys_platform=='win32'",
+  "winrt-Windows.Storage.Streams>=2.1; sys_platform=='win32'",
+  "winrt-Windows.Foundation>=2.1; sys_platform=='win32'",
+  "winrt-Windows.Foundation.Collections>=2.1; sys_platform=='win32'",
+  "winrt-Windows.Globalization>=2.1; sys_platform=='win32'",
+]
+
+[project.optional-dependencies]
+neural = ["onnxruntime>=1.23,<2", "tokenizers>=0.21,<1", "numpy>=2.3,<3"]
+test = ["pytest>=9", "lupa>=2.5", "watchfiles", "PyYAML", "hatchling>=1.27", "httpx2"]
+cloud = ["fsspec"]
+linux = ["mss", "pytesseract"]
+macos = ["pyobjc-framework-Quartz", "pyobjc-framework-Vision"]
+
+[project.scripts]
+civ6-plus = "civ_mcp.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/18477514055/civ6-plus"
+Repository = "https://github.com/18477514055/civ6-plus"
+Issues = "https://github.com/18477514055/civ6-plus/issues"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/civ_mcp"]
+
+[tool.hatch.build.targets.wheel.force-include]
+"skills/civ6-player/SKILL.md" = "civ_mcp/resources/civ6-player/SKILL.md"
+"docs/verification.md" = "civ_mcp/resources/verification.md"
+"docs/sources.csv" = "civ_mcp/resources/sources.csv"
+
+[tool.hatch.build.targets.sdist]
+include = ["/src", "/docs", "/tests", "/README.md", "/NOTICE.md", "/LICENSE", "/pyproject.toml", "/skills", "/.gitignore",
+  "/CHANGELOG.md", "/CONTRIBUTING.md", "/SECURITY.md"]
+exclude = ["**/__pycache__", "**/*.pyc"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src", "tests"]

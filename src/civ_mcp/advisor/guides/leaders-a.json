@@ -1,0 +1,1087 @@
+{
+  "sources": {
+    "s1": {
+      "title": "Steam Community :: Guide :: Zigzagzigal's Guides - America (GS, all additional content)",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2466666825",
+      "lang": "en"
+    },
+    "s2": {
+      "title": "Steam Community :: Guide :: Zigzagzigal's Guides - Arabia (R&F)",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1603077413",
+      "lang": "en"
+    },
+    "s3": {
+      "title": "Civilization VI | Leader Pass: Great Negotiators Pack",
+      "url": "https://2k.com/en-GB/games/civilization/civ-vi/leader-pass/great-negotiators/",
+      "lang": "en"
+    },
+    "s4": {
+      "title": "Steam Community :: Guide :: Zigzagzigal's Guides - Australia (R&F)",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1570650253",
+      "lang": "en"
+    },
+    "s5": {
+      "title": "Steam Community :: Guide :: Zigzagzigal's Guides - Aztecs (GS)",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1929535744",
+      "lang": "en"
+    },
+    "s6": {
+      "title": "Steam Community :: Guide :: Zigzagzigal's Guides - Babylon (GS)",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2387413001",
+      "lang": "en"
+    },
+    "s7": {
+      "title": "Steam Community :: Guide :: Zigzagzigal's Guides - Brazil (GS)",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1994150511",
+      "lang": "en"
+    },
+    "s8": {
+      "title": "Steam Community :: Guide :: Zigzagzigal's Guides - Byzantium (GS)",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2250797073",
+      "lang": "en"
+    },
+    "s9": {
+      "title": "Civilization VI | Leader Pass: Great Builders Pack",
+      "url": "https://2k.com/games/civilization/civ-vi/leader-pass/great-builders/",
+      "lang": "en"
+    },
+    "s10": {
+      "title": "Steam Community :: Guide :: Zigzagzigal's Guides - China (GS)",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1894800189",
+      "lang": "en"
+    },
+    "s11": {
+      "title": "Steam Community :: Guide :: Zigzagzigal's Guides - Cree (GS)",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1911704556",
+      "lang": "en"
+    },
+    "s12": {
+      "title": "Steam Community :: Guide :: Zigzagzigal's Guides - Egypt (GS)",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2129421830",
+      "lang": "en"
+    },
+    "s13": {
+      "title": "Steam Community :: Guide :: Zigzagzigal's Guides - England (GS)",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1905994186",
+      "lang": "en"
+    },
+    "s14": {
+      "title": "Steam Community :: Guide :: Zigzagzigal's Guides - Civ Summaries (GS)",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2544906105",
+      "lang": "en"
+    },
+    "s15": {
+      "title": "Steam Community :: Guide :: Zigzagzigal's Guides - France (GS)",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1787356472",
+      "lang": "en"
+    },
+    "s16": {
+      "title": "Steam Community :: Guide :: Zigzagzigal's Guides - Gaul (GS)",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2238038366",
+      "lang": "en"
+    },
+    "s17": {
+      "title": "Steam Community :: Guide :: Zigzagzigal's Guides - Georgia (R&F)",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1392829171",
+      "lang": "en"
+    },
+    "s18": {
+      "title": "Steam Community :: Guide :: Zigzagzigal's Guides - Germany (GS)",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2536738340",
+      "lang": "en"
+    },
+    "s19": {
+      "title": "Steam Community :: Guide :: Zigzagzigal's Guides - Gran Colombia (GS)",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2106914837",
+      "lang": "en"
+    },
+    "s20": {
+      "title": "Steam Community :: Guide :: Zigzagzigal's Guides - Greece (GS)",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1980899859",
+      "lang": "en"
+    },
+    "s21": {
+      "title": "Steam Community :: Guide :: Zigzagzigal's Guides - Hungary (GS)",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1792612933",
+      "lang": "en"
+    },
+    "s22": {
+      "title": "Steam Community :: Guide :: Zigzagzigal's Guides - Inca (GS)",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1672524904",
+      "lang": "en"
+    },
+    "s23": {
+      "title": "Steam Community :: Guide :: Zigzagzigal's Guides - India (GS)",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1984819134",
+      "lang": "en"
+    },
+    "s24": {
+      "title": "Sid Meier's Civilization VI Updates | Official Site",
+      "url": "https://2k.com/games/civilization/civ-vi/update-notes/",
+      "lang": "en"
+    },
+    "s25": {
+      "title": "Civilization VI | Leader Pass: Rulers of England Pack",
+      "url": "https://2k.com/en-GB/games/civilization/civ-vi/leader-pass/rulers-of-england/",
+      "lang": "en"
+    },
+    "s26": {
+      "title": "Civilization VI | Leader Pass: Rulers of Sahara Pack",
+      "url": "https://2k.com/games/civilization/civ-vi/leader-pass/rulers-of-sahara/",
+      "lang": "en"
+    },
+    "s27": {
+      "title": "Civ VI: Ethiopia Pack | Official Civilization Site",
+      "url": "https://2k.com/games/civilization/civ-vi/new-frontier-pass/ethiopia/",
+      "lang": "en"
+    },
+    "s28": {
+      "title": "Zigzagzigal的指南 - 澳大利亚（迭起兴衰） - 席德·梅尔的文明®VI - 233乐园",
+      "url": "https://www.233leyuan.com/post-detail/2034089575762698240",
+      "lang": "zh"
+    },
+    "s29": {
+      "title": "Zigzagzigal的指南 - 中国（GS） - 席德·梅尔的文明®VI - 233乐园",
+      "url": "https://www.233leyuan.com/post-detail/2029385818985598976",
+      "lang": "zh"
+    },
+    "s30": {
+      "title": "齐格扎格的指南 - 拜占庭（风云变幻） - 席德·梅尔的文明®VI - 233乐园",
+      "url": "https://www.233leyuan.com/post-detail/2031469284923170816",
+      "lang": "zh"
+    },
+    "s31": {
+      "title": "Steam Community :: Guide :: Zigzagzigal's Guides - Canada (GS)",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1826638208",
+      "lang": "en"
+    }
+  },
+  "cards": [
+    {
+      "id": "la-america-lincoln-industrial-legions",
+      "title": "美国·亚伯拉罕·林肯：工业区供兵与忠诚稳边",
+      "topic": "heritage",
+      "signals": [
+        "CIVILIZATION_AMERICA",
+        "LEADER_ABRAHAM_LINCOLN",
+        "美国 林肯 工业区 免费近战 种植园 忠诚 征服"
+      ],
+      "advice": "把工业区放在高产能、可长期保留的城市：完成工业区及其建筑会提供一个当前可训练的最强近战单位，免战略资源且永久+5战斗力，升级也保留；有工业区的城市还每回合+3忠诚、+2宜居。先用免费近战兵保护边境和城邦，再把矿山、工厂相邻与住房补起来，让高产能城持续产科研和攻城支援。每个种植园让所在城每回合-2忠诚， 因此种植园不要无脑铺在与邻国接壤的征服城。",
+      "stop": "若免费部队的金币维护费持续挤压升级和区域预算，或对手已起文艺复兴城墙且你没有足够攻城支援，就不要继续扩军远征；停战清点忠诚与财政，转学院、工厂和综合分数。",
+      "tools": [
+        "get_civ_heritage",
+        "get_district_advisor",
+        "get_city_production",
+        "get_builder_tasks",
+        "get_units",
+        "get_cities",
+        "get_trade_routes"
+      ],
+      "refs": [
+        "s1"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "la-america-rough-rider-continental-envoy",
+      "title": "美国·莽骑兵罗斯福：本大陆战力与城邦商路",
+      "topic": "heritage",
+      "signals": [
+        "CIVILIZATION_AMERICA",
+        "LEADER_T_ROOSEVELT",
+        "美国 罗斯福 莽骑兵 本大陆 城邦 商路 外交"
+      ],
+      "advice": "先巩固首都所在大陆：你的军事与宗教单位在该大陆作战+5战斗力，判断看战斗发生的地格，所以海军和空军也能吃到；不要把这支力量投到远洲。优先给城邦派商队并开通贸易路线，再获得城邦使节时会额外+1使节；配合外交政策能更早宗主关键城邦。工业时代用莽骑兵接棒：丘陵作战+10、无视控制区，在本大陆击杀还能按敌方近战战斗力转化文化。",
+      "stop": "一旦主要目标移出首都所在大陆、城邦商路屡被截断，或本土防线空虚，就停止远程施压；转守本土、补学院和外交支持，不能为了使节把商队送进没有护航的战区。",
+      "tools": [
+        "get_civ_heritage",
+        "get_trade_routes",
+        "get_trade_destinations",
+        "get_diplomacy",
+        "get_city_states",
+        "get_units",
+        "get_policies"
+      ],
+      "refs": [
+        "s1"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "la-arabia-saladin-worship-science",
+      "title": "阿拉伯·维齐尔萨拉丁：廉价崇拜建筑反哺科研文化",
+      "topic": "heritage",
+      "signals": [
+        "CIVILIZATION_ARABIA",
+        "LEADER_SALADIN",
+        "阿拉伯 萨拉丁 崇拜建筑 宗教 圣地 学院 科技"
+      ],
+      "advice": "先抢大预言家并立教：阿拉伯会自动取得最后一位大预言家，外国城市信你的教还会全国每城+1科研。圣地优先贴山脉、自然奇观和相邻区域，圣地建筑与崇拜建筑落地后，选择能立即工作且便宜的关键崇拜建筑；维齐尔萨拉丁的崇拜建筑只需常规信仰花费的10%，且你拥有宗教的城市中每座崇拜建筑给该城科研、文化、信仰各+10%。配合 Madrasa 学院替换建筑，把信仰转成科研与文化后方可领先。",
+      "stop": "若邻国封锁使宗教传不出去、您又迟迟买不起或建不起崇拜建筑，不要把全部产能继续压在传教上；先补学院产出、商路与防守，守住既有宗教市场再选科技或文化收束。",
+      "tools": [
+        "get_civ_heritage",
+        "get_religion_beliefs",
+        "get_religion_spread",
+        "get_cities",
+        "inspect_city",
+        "get_city_production",
+        "get_district_advisor"
+      ],
+      "refs": [
+        "s2"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "la-arabia-sultan-saladin-flanking-faith",
+      "title": "阿拉伯·苏丹萨拉丁：夹击支援翻倍与马穆鲁克阵线",
+      "topic": "heritage",
+      "signals": [
+        "CIVILIZATION_ARABIA",
+        "LEADER_SALADIN_ALT",
+        "阿拉伯 苏丹萨拉丁 夹击 支援 宗教单位 马穆鲁克"
+      ],
+      "advice": "苏丹萨拉丁的所有战斗和宗教单位获得+100%夹击与支援加成，强项是用成组的马穆鲁克、步兵和宗教单位互相托底，而不是单个单位硬冲。保留阿拉伯的自动保教和马穆鲁克每回合自回血，先用便宜崇拜建筑稳住信仰与圣地，再把重骑拆成两翼包夹；宗教辩论也尽量让单位成对行动。别为了凑夹击让单位挤进城防炮火或狭窄路口。",
+      "stop": "当地形无法形成两翼、对方远程火力能逐个点杀，或夹击收益仍换不回战损时，应立即脱离接触；退回宗教与科研基本盘，而不是把整支重骑填进正面消耗。",
+      "tools": [
+        "get_civ_heritage",
+        "get_units",
+        "get_unit_targets",
+        "get_movable_units",
+        "get_city_production",
+        "get_religion_spread"
+      ],
+      "refs": [
+        "s2",
+        "s3"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "la-australia-curtin-coast-appeal",
+      "title": "澳大利亚·约翰·柯廷：高魅力海岸与守土生产爆发",
+      "topic": "heritage",
+      "signals": [
+        "CIVILIZATION_AUSTRALIA",
+        "LEADER_JOHN_CURTIN",
+        "澳大利亚 柯廷 海岸 高魅力 牧场 文化炸弹 生产力"
+      ],
+      "advice": "优先在海岸线旁找可吃+3住房且靠山、靠海的高魅力地块铺城；学院、商业中心、圣地和剧院广场在魅力2以上的迷人地块+1相邻、魅力4以上的惊艳地块+3。建造者修牧场会给周围格子来一次文化炸弹，优先抢关键山林、资源和领土，别只圈普通农场。被完整文明宣战时全城+100%生产10回合，解放城市则20回合且不叠加，所以平时留军营和远程守点，危机时把爆发用于补救关键区域或反推。",
+      "stop": "若首都很久没被宣战、海岸高魅力名额已用完，就别为了触发生产加成主动惹战；也不要占满低魅力海岸图标区域。没有可解放目标时按正常学院/民航基础设施收束。",
+      "tools": [
+        "get_civ_heritage",
+        "get_map_area",
+        "get_settle_advisor",
+        "get_district_advisor",
+        "get_city_production",
+        "get_builder_tasks",
+        "get_diplomacy"
+      ],
+      "refs": [
+        "s4",
+        "s28"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "la-aztec-montezuma-eagle-luxuries",
+      "title": "阿兹特克·蒙特祖马：雄鹰俘获建造者与奢侈品战力",
+      "topic": "heritage",
+      "signals": [
+        "CIVILIZATION_AZTEC",
+        "LEADER_MONTEZUMA",
+        "阿兹特克 蒙特祖马 雄鹰战士 建造者 奢侈品 宜居 征服"
+      ],
+      "advice": "开局以雄鹰战士打近邻和蛮族，击杀非蛮族陆地军事单位有机会直接转成带3次充能的建造者，用俘虏立刻改良地块。每类已改良奢侈品给所在国+1宜居至多6城，并给全部军事与宗教单位叠+1攻击战斗力，所以先开发多种奢侈品，再打下一轮；建造者充能还能为区域直接贡献20%基础生产，溢出会进入下一项目。让只剩1次充能的建造者去锤区域，别一次耗光所有工人导致地块改良停摆。",
+      "stop": "当已有多类奢侈品和昂贵区域、而对手城防/反骑兵成规模使雄鹰战损高于俘获收益时，停止早期征服；靠工人锤出学院与商业中心，再决定是否继续打。没有奢侈品支撑就别盲目拉长战线。",
+      "tools": [
+        "get_civ_heritage",
+        "get_units",
+        "get_unit_targets",
+        "get_builder_tasks",
+        "get_city_production",
+        "get_district_advisor",
+        "get_empire_resources"
+      ],
+      "refs": [
+        "s5"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "la-babylon-hammurabi-eureka-district",
+      "title": "巴比伦·汉谟拉比：尤里卡解锁科技与首区免费建筑",
+      "topic": "heritage",
+      "signals": [
+        "CIVILIZATION_BABYLON_STK",
+        "LEADER_HAMMURABI",
+        "巴比伦 汉谟拉比 尤里卡 区域 免费建筑 科技"
+      ],
+      "advice": "巴比伦的文明能力让尤里卡直接完成对应科技，但常规科研产出较低；把每个时代的关键科技扳机列清楚，用侦察、改良、建造单位去主动触发，而不是盲目堆学院产出了事。汉谟拉比首次完成各类专业区域时还会送对应的首座建筑，因此尽量让不同城市承担不同区域的首建，拿到图书馆、市场、工坊、竞技场等免费建筑；沿河起城补住房和产能，避免只有科技却没有产能。",
+      "stop": "如果原料科技与产能不足、下一个尤里卡需要过远的侦察或战争，就别把经济全部押在抢跳科技上；先补基础产出和防御，用正常科研消化，别以为科技领先就自动变成军力。",
+      "tools": [
+        "get_civ_heritage",
+        "get_tech_civics",
+        "get_research_choices",
+        "get_city_production",
+        "get_cities",
+        "get_district_advisor",
+        "get_builder_tasks"
+      ],
+      "refs": [
+        "s6"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "la-brazil-pedro-rainforest-great-people",
+      "title": "巴西·佩德罗二世：雨林相邻与伟人赞助回流",
+      "topic": "heritage",
+      "signals": [
+        "CIVILIZATION_BRAZIL",
+        "LEADER_PEDRO",
+        "巴西 佩德罗二世 雨林 伟人 科技 文化 海军"
+      ],
+      "advice": "保留城市旁的雨林作为学院、商业中心、圣地与剧院广场的+1相邻块，自家雨林还给相邻格+1魅力而不是减魅力；先用高相邻学院和圣地站住科研信仰，再按地图补商业与文化，别在规划前把雨林砍光。佩德罗每招募或赞助一位伟人，会把上一位伟人的伟人点成本20%退回到下一类伟人池；轮换不同区域、用金币信仰赞助抢关键伟人，把回流变成滚雪球。中后期保留海岸产能，米纳斯吉拉斯号战列舰可对城防打全额伤害。",
+      "stop": "若地图缺少可保留雨林、或伟人点全面落后且金币赞助会拖垮财政，就停止为伟人支付溢价；先补基础区域和防守，避免把文化胜利赌在抢不到的伟人上。",
+      "tools": [
+        "get_civ_heritage",
+        "get_great_people",
+        "get_tech_civics",
+        "get_district_advisor",
+        "get_city_production",
+        "get_purchasable_tiles"
+      ],
+      "refs": [
+        "s7"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "la-byzantium-basil-holy-cavalry",
+      "title": "拜占庭·巴西尔二世：先改宗再让重骑破城",
+      "topic": "heritage",
+      "signals": [
+        "CIVILIZATION_BYZANTIUM",
+        "LEADER_BASIL",
+        "拜占庭 巴西尔 东正教 塔格玛 重骑 破城 宗教"
+      ],
+      "advice": "尽早建圣地抢宗教，不必限定教派：巴西尔二世的轻重骑兵可对信奉拜占庭创立宗教的城市无视攻城-85%伤害惩罚，重骑 Tagma（塔格玛） 在邻接单位旁还给军事与宗教单位+4战斗力。先用传教士/使徒把目标城市转成国教，再让重骑贴城输出；Taxis 还让每个信奉国教的圣城给全国相应单位+3战斗力，击杀敌方单位又会在附近传播250点宗教压力。竞技场区 Hippodrome 提供免费建筑与区位产能，先把信仰和城墙前队列排好再动兵。",
+      "stop": "目标城未改宗、国教压力被对手传教士清掉，或重骑数量不足以在宗教窗口内拿城时，不要继续撞城；先补传教、稳定忠诚和国内圣地，再决定二次进攻。",
+      "tools": [
+        "get_civ_heritage",
+        "get_religion_beliefs",
+        "get_religion_spread",
+        "get_units",
+        "get_unit_targets",
+        "get_city_production",
+        "get_district_advisor"
+      ],
+      "refs": [
+        "s8",
+        "s30"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "la-byzantium-theodora-farm-adjacency",
+      "title": "拜占庭·狄奥多拉：农场簇圣地和竞技场文化与信仰",
+      "topic": "heritage",
+      "signals": [
+        "CIVILIZATION_BYZANTIUM",
+        "LEADER_THEODORA",
+        "拜占庭 狄奥多拉 圣地 竞技场 农场 相邻 文化 宗教"
+      ],
+      "advice": "把圣地与竞技场区 Hippodrome 放在连片农场中间：每座相邻农场给它们+1信仰相邻，同时圣地按相邻加成产出等量文化。先找河岸或三角灌溉农场地带，量好山、自然奇观和农场的位置再落区域；拜占庭的 Taxis 仍让国教圣城提供战斗力与击杀传播，但狄奥多拉更适合以高相邻圣地滚文化和信仰，再用信仰买传教士、伟人或关键防御，而不是先练重骑。",
+      "stop": "若城市粮锤不足、无法围着圣地排出农场环，或邻国压力让你连本国宗教都保不住，就别继续铺信仰区域；先修粮锤、稳定宗教或转文化，不要把有限地格全压成1粮食农场。",
+      "tools": [
+        "get_civ_heritage",
+        "get_district_advisor",
+        "get_cities",
+        "inspect_city",
+        "get_religion_spread",
+        "get_city_production",
+        "get_builder_tasks"
+      ],
+      "refs": [
+        "s8",
+        "s9",
+        "s30"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "la-china-kublai-trading-posts",
+      "title": "中国·忽必烈：额外经济槽与贸易站尤里卡",
+      "topic": "heritage",
+      "signals": [
+        "CIVILIZATION_CHINA",
+        "LEADER_KUBLAI_KHAN_CHINA",
+        "中国 忽必烈 贸易站 商路 经济政策 尤里卡"
+      ],
+      "advice": "忽必烈让所有政体多一个经济政策槽，并在他国城市首次建立贸易站时随机送一个尤里卡和鼓舞。早期用额外槽同时挂城市规划和伊尔库姆或殖民，既铺移民又造工人；先接科技与市政必需的商路并保护终点，商业中心/港口与商路容量要跟得上。额外槽中期可放自然哲学或农奴制，让科研或改良速度追上中国鼓舞节奏。",
+      "stop": "若商路反复被劫、邻国开战导致无法安全建立新贸易站，别为刷随机鼓舞继续外派商队；先护航、停战或改走国内路线，把额外经济槽用于补粮锤和防守。",
+      "tools": [
+        "get_civ_heritage",
+        "get_trade_routes",
+        "get_trade_destinations",
+        "get_policies",
+        "get_tech_civics",
+        "get_city_production"
+      ],
+      "refs": [
+        "s10",
+        "s29"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "la-china-qin-mandate-wonder-builders",
+      "title": "中国·天命秦始皇：工人多一充能与远古古典奇观抢建",
+      "topic": "heritage",
+      "signals": [
+        "CIVILIZATION_CHINA",
+        "LEADER_QIN",
+        "中国 秦始皇 天命 建造者 奇观 15% 运河"
+      ],
+      "advice": "天命秦始皇的建造者多1次充能，并可在建造远古、古典奇观时消耗充能推进相当于奇观造价15%的进度，能吃产能政策加成；砌砖还提前解锁运河。先铺约四座能出工人的城市并挂伊尔库姆，把全国工人的充能集中到真正高价值的早期奇观，如金字塔或关键节奏奇观，避免每座城都抢。",
+      "stop": "看奇观所属时代，而不是玩家当前时代。中世纪及以后时代的奇观不适用；早期奇观竞速已明显落后时，停止透支扩张与防守。",
+      "tools": [
+        "get_civ_heritage",
+        "get_wonder_advisor",
+        "get_builder_tasks",
+        "get_city_production",
+        "get_policies",
+        "get_cities"
+      ],
+      "refs": [
+        "s10",
+        "s29"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "la-china-qin-unifier-barbarian-conversion",
+      "title": "中国·秦始皇（大一统／统一者）：消耗近战单位收编蛮族",
+      "topic": "heritage",
+      "signals": [
+        "CIVILIZATION_CHINA",
+        "LEADER_QIN_ALT",
+        "中国 秦始皇 大一统 统一者 秦始皇帝 蛮族 转化 近战 Qin Shi Huang Unifier"
+      ],
+      "advice": "统一者秦始皇与奇观流秦始皇不是同一套打法。近战系单位可以牺牲自己，转化相邻蛮族。先用便宜战士探路，见到两支以上蛮族或科技领先的兵种时，比较交换收益与战士损失；核对可执行动作、相邻目标和后续维护费再决定。",
+      "stop": "当蛮族科技不再领先、营地需要远征或转化会赔掉精锐近战时停下；军队维护费挤压区域建设时裁减并转学院、工业与防守，转化来的兵用于护边而非无休止劫掠。",
+      "tools": [
+        "get_civ_heritage",
+        "get_units",
+        "get_unit_targets",
+        "get_map_area",
+        "get_tech_civics",
+        "get_city_production"
+      ],
+      "refs": [
+        "s10",
+        "s24"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "la-china-wu-zetian-early-spy",
+      "title": "中国·武则天：早期谍报回灌科研文化信仰",
+      "topic": "heritage",
+      "signals": [
+        "CIVILIZATION_CHINA",
+        "LEADER_WU_ZETIAN",
+        "中国 武则天 谍报 间谍 防御战术 回灌 科技"
+      ],
+      "advice": "武则天所有间谍高1级，防御战术就送免费间谍和额外容量，并可用信仰买间谍；成功进攻任务还会把目标城市当回合产出的100%科研、文化、信仰加给你。早期先做低风险任务攒等级，再挑高产出城市下手；国内用中国鼓舞尤里卡与学院保底，别让城市为谍报空防。",
+      "stop": "若目标城产出低、任务成功率不足或间谍连续阵亡，立刻停止渗透并把资源投入学院、防御与反谍；被多国怀疑时收手，别为一次偷取丢掉科研节奏。",
+      "tools": [
+        "get_civ_heritage",
+        "get_spies",
+        "spy_action",
+        "get_diplomacy",
+        "get_tech_civics",
+        "inspect_city"
+      ],
+      "refs": [
+        "s10",
+        "s24",
+        "s29"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "la-china-yongle-lijia-growth",
+      "title": "中国·永乐：里甲转换项目与十人口城滚雪球",
+      "topic": "heritage",
+      "signals": [
+        "CIVILIZATION_CHINA",
+        "LEADER_YONGLE",
+        "中国 永乐 里甲 十人口 人口增长 粮锤 信仰"
+      ],
+      "advice": "永乐让所有城市可用里甲项目把50%产能转为食物或信仰、100%转为金币；人口达到10的城市按每点人口每回合额外+2金币、+1科研、+1文化。开局可用信仰项目抢万神殿，随后多铺到六座左右并优先把城市养到10人口，再靠高人口城反哺科研文化；合理用食物项目补增长、避免为抢项目停工区域。",
+      "stop": "若城市地块、住房或宜居不足而长期卡在10人口以下，停止继续摊新摊子；战争临近时停转里甲项目，优先防守和核心城基建，人口落后时先补粮房再谈高人口收益。",
+      "tools": [
+        "get_civ_heritage",
+        "get_cities",
+        "inspect_city",
+        "get_city_production",
+        "get_builder_tasks",
+        "get_pantheon_beliefs"
+      ],
+      "refs": [
+        "s10",
+        "s29"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "la-cree-poundmaker-trade-territory-alliance",
+      "title": "克里·庞德梅克：商路圈地与营地牧场收益",
+      "topic": "heritage",
+      "signals": [
+        "CIVILIZATION_CREE",
+        "LEADER_POUNDMAKER",
+        "克里 庞德梅克 商路 圈地 同盟 营地 牧场"
+      ],
+      "advice": "克里研究制陶即得额外商路容量和免费商人，商人踏入城市三格内无主地会免费圈地；庞德梅克让每条商路按目的城营地与牧场数量+1食物，目的城也按自身营地牧场+1金币，同盟无论等级共享视野。沿河铺城后优先把国内商路送到营地/牧场密集城，一边圈地一边滚粮金，早期用同盟视野防袭。",
+      "stop": "若商路无人护航或邻国步步紧逼，别把商人送进危险区；当地块缺少营地牧场时，其贸易加成有限，应转向基础产出和城防，勿只靠商路拖延铺城。",
+      "tools": [
+        "get_civ_heritage",
+        "get_trade_routes",
+        "get_trade_destinations",
+        "get_builder_tasks",
+        "get_policies",
+        "get_diplomacy"
+      ],
+      "refs": [
+        "s11",
+        "s14"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "la-egypt-cleopatra-trade-bride",
+      "title": "埃及·埃及艳后克娄巴特拉：国际商路与和平贸易",
+      "topic": "heritage",
+      "signals": [
+        "CIVILIZATION_EGYPT",
+        "LEADER_CLEOPATRA",
+        "埃及 原版克娄巴特拉 商路 金币 联盟 和平"
+      ],
+      "advice": "国际商路从埃及出发+4金币，外国通往埃及的商路给对家+2食物、给埃及+2金币，与盟友贸易还加快同盟点数，适合用商业收益换安全发展。沿河铺城吃 Iteru 的区域与奇观15%产能，先建商业中心/港口和商人，主动签开放边界与贸易，用金币买关键建筑与防御。",
+      "stop": "若周边开战导致对外商路被劫或贸易伙伴消失，不要继续空等贸易红利；改走国内商路、刷防守并争取停战，等航路安全再恢复对外贸易。",
+      "tools": [
+        "get_civ_heritage",
+        "get_trade_routes",
+        "get_trade_destinations",
+        "get_diplomacy",
+        "get_cities",
+        "get_city_production"
+      ],
+      "refs": [
+        "s12"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "la-egypt-cleopatra-ptolemaic-floodplain",
+      "title": "埃及·托勒密克娄巴特拉：泛滥平原资源与沿河高魅力",
+      "topic": "heritage",
+      "signals": [
+        "CIVILIZATION_EGYPT",
+        "LEADER_CLEOPATRA_ALT",
+        "埃及 托勒密 克娄巴特拉 尼罗河 泛滥平原 魅力 文化"
+      ],
+      "advice": "托勒密克娄巴特拉的 Arrival of Hapi 让泛滥平原上的资源+1食物+1文化，并把泛滥平原从-1魅力改为+1；配合 Iteru 沿河15%区域奇观产能、可在泛滥平原建区域且免疫洪水。优先圈沿河资源，规划圣地、剧院与保护区吃高魅力，用早期文化抢关键市政；区域尽量贴河放。",
+      "stop": "若城市缺产能、沿河优质地块有限或资源已被占，不要为保泛滥平原强铺无锤城；退回普通沿河城市并先补阶梯式粮锤。战争威胁大时也别把全部预算压奇观。",
+      "tools": [
+        "get_civ_heritage",
+        "get_map_area",
+        "get_settle_advisor",
+        "get_district_advisor",
+        "get_cities",
+        "get_city_production"
+      ],
+      "refs": [
+        "s12",
+        "s26"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "la-egypt-ramses-abu-simbel-culture",
+      "title": "埃及·拉美西斯二世：建筑与奇观返还文化",
+      "topic": "heritage",
+      "signals": [
+        "CIVILIZATION_EGYPT",
+        "LEADER_RAMSES",
+        "埃及 拉美西斯 阿布辛贝 奇观 建筑 文化"
+      ],
+      "advice": "拉美西斯的 Abu Simbel 在完成建筑时按造价15%、完成奇观时按造价30%返还文化，且与 Iteru 的沿河奇观15%产能叠加。先铺够几座沿河城，便宜建筑如纪念碑、图书馆、粮仓等按需完成就能持续回文化；再在沿河高产能城挑回报高的奇观，借文化加速市政而不是只憋奇观。",
+      "stop": "若前期为奇观牺牲移民与防守、或神级难度下奇观连续被抢，立刻停手；把产能转向沿河建筑、学院和区域，靠稳定建筑文化滚动，别用空转奇观拖垮科研。",
+      "tools": [
+        "get_civ_heritage",
+        "get_wonder_advisor",
+        "get_city_production",
+        "get_cities",
+        "get_tech_civics",
+        "get_district_advisor"
+      ],
+      "refs": [
+        "s12",
+        "s26"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "la-england-eleanor-great-works-loyalty",
+      "title": "英格兰·埃莉诺：巨作压忠诚与无血收城",
+      "topic": "heritage",
+      "signals": [
+        "CIVILIZATION_ENGLAND",
+        "LEADER_ELEANOR_ENGLAND",
+        "英格兰 埃莉诺 巨作 忠诚 倒戈 文化"
+      ],
+      "advice": "埃莉诺的 Court of Love 凭城市里的巨作让9格内外邦城市每回合掉忠诚，因她而叛变的城市可直接归她。利用英格兰廉价皇家海军船坞保沿海发展，核心在边境压高文化城：尽早建剧院广场、博物馆与适合作槽建筑，安排商人/伟人填满巨作槽，城市间距压紧吃忠诚压力。",
+      "stop": "若目标城市宜居高、驻军总督稳，或自己边境城反被压忠诚，就不要继续堆边境巨作；先稳本国忠诚、补文化防守与旅游，等防线成形再压，别把希望押在摇滚乐队孤注一掷。",
+      "tools": [
+        "get_civ_heritage",
+        "get_cities",
+        "inspect_city",
+        "get_city_production",
+        "get_great_works",
+        "get_district_advisor"
+      ],
+      "refs": [
+        "s13"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "la-england-elizabeth-naval-trade",
+      "title": "英格兰·伊丽莎白一世：城邦商路与皇家海军贸易",
+      "topic": "heritage",
+      "signals": [
+        "CIVILIZATION_ENGLAND",
+        "LEADER_ELIZABETH",
+        "英格兰 伊丽莎白 城邦 商路 海军 金币 劫掠"
+      ],
+      "advice": "伊丽莎白一世在取得首位海军统帅后商路容量+2；通往城邦的商路按出发城每座专业区域额外+3金币，且劫掠商路收益翻倍。先铺沿海城与廉价皇家海军船坞，借其双倍海军统帅点抢首位统帅；重点养一两座高人口、多专业区域的商路起点，把商队集中派往城邦，再用私掠船/海犬队护航与反劫。",
+      "stop": "若安全城邦不足、航线被敌海军封锁，或为了造舰队拖慢学院剧院，就停止海军扩张；先保本土港口与防御，改走国内商路和基础产出，不要在没有制海权时追求劫掠。",
+      "tools": [
+        "get_civ_heritage",
+        "get_trade_routes",
+        "get_trade_destinations",
+        "get_city_states",
+        "get_units",
+        "get_cities"
+      ],
+      "refs": [
+        "s13",
+        "s25"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "la-england-victoria-empire-free-navy",
+      "title": "英格兰·帝国时代维多利亚：新大陆殖民与免费舰队",
+      "topic": "heritage",
+      "signals": [
+        "CIVILIZATION_ENGLAND",
+        "LEADER_VICTORIA",
+        "英格兰 帝国维多利亚 日不落 殖民 皇家海军船坞 免费海军"
+      ],
+      "advice": "帝国时代维多利亚的 Pax Britannica 每完成一座皇家海军船坞即送当前科技可造的最强海军；在每个大陆首次建城都会增加商路容量并给一名商人，红衫军擅在远离首都的大陆作战。开局除本土外积极探图，拿沿海落脚点在新大陆连续建城，用半价船坞滚出免费舰队护海护商，把殖民点连成补给网。",
+      "stop": "若大陆早已被强邻占满、跨洋城市忠诚或补给守不住，就不要为免费海军硬铺飞地；优先本土工业化和国内商路，待舰队能护航再扩张。",
+      "tools": [
+        "get_civ_heritage",
+        "get_trade_routes",
+        "get_trade_destinations",
+        "get_cities",
+        "get_settle_advisor",
+        "get_units"
+      ],
+      "refs": [
+        "s13"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "la-england-victoria-steam-industry",
+      "title": "英格兰·蒸汽时代维多利亚：工业建筑叠产与战略资源",
+      "topic": "heritage",
+      "signals": [
+        "CIVILIZATION_ENGLAND",
+        "LEADER_VICTORIA_ALT",
+        "英格兰 蒸汽维多利亚 工业区 战略资源 产能 工厂"
+      ],
+      "advice": "蒸汽时代维多利亚让每座城每有一栋工业区建筑就+10%产能，所有战略资源还额外+2产能。优先研究畜牧、铸铜等工作战略资源科技，抢占铁马资源并改良；把工厂、车间、燃煤电厂等工业建筑集中在同一两座城叠加百分比，配合英格兰区域产能与皇家海军船坞形成建造核心，再用高产能抢奇观、军队或转科技。",
+      "stop": "若本国短期拿不到战略资源与发电燃料，或邻国大军压境，停止继续堆工业建筑；先保煤铁来源、补防守与宜居，别在没有电力时盲目上高耗能工厂。",
+      "tools": [
+        "get_civ_heritage",
+        "get_empire_resources",
+        "get_strategic_map",
+        "get_city_production",
+        "inspect_city",
+        "get_tech_civics"
+      ],
+      "refs": [
+        "s13",
+        "s25"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "la-canada-laurier-tundra-farms",
+      "title": "加拿大·劳里埃：冻土农场矿山与和平外交",
+      "topic": "heritage",
+      "signals": [
+        "CIVILIZATION_CANADA",
+        "LEADER_LAURIER",
+        "加拿大 劳里埃 冻土 农场 矿产 国家公园 外交"
+      ],
+      "advice": "劳里埃能在平地冻土修农场，市政土木工程后丘陵冻土也可修且这些农场+2食物；冻土与雪地的营地、矿山、伐木场额外+2对应产出，冻土雪地格购买半价，战略资源开采量翻倍。先占靠近的温带地，再沿冻土河岸铺城，用农场三角补粮，矿山伐木补锤；加拿大不能主动/被突袭，完成紧急事件与计分竞赛的外交支持翻倍，旅游还会转部分外交支持，适合和平经营国家公园和冰球场。",
+      "stop": "若只剩雪地缺少可耕冻土、战略产出又不足，不要把新城全塞雪地；雪地城市远弱于冻土。战争威胁或援助收益低时也别只刷外交，先补防务与粮锤，必要时为资源和公园保留间距。",
+      "tools": [
+        "get_civ_heritage",
+        "get_settle_advisor",
+        "get_builder_tasks",
+        "get_cities",
+        "get_diplomacy",
+        "get_victory_progress"
+      ],
+      "refs": [
+        "s31",
+        "s14"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "la-ethiopia-menelik-hills-faith",
+      "title": "埃塞俄比亚·孟尼利克二世：山丘创城、信仰转科研文化与岩窟教堂",
+      "topic": "heritage",
+      "signals": [
+        "CIVILIZATION_ETHIOPIA",
+        "LEADER_MENELIK",
+        "埃塞俄比亚 孟尼利克 山丘 信仰 圣地 岩窟教堂 资源"
+      ],
+      "advice": "孟尼利克二世让建在山丘上的城市按信仰产出15%获得科研与文化，军事和宗教单位在丘陵作战（看防守方位置）有加成。优先在山丘落脚，城内多改良不同种类及重复的加成/奢侈品/战略资源：Aksumite Legacy 让每处改良资源提供信仰，国际商路还按出发城资源数产生信仰；岩窟教堂贴山或丘陵产信仰且飞行后可转旅游。先圣地和粮锤，再用信仰买考古博物馆或考古学家承接文化。",
+      "stop": "若周边缺少山丘或无法保住宗教与高信仰产出，不要硬等15%转换；先补基础粮锤与防守。别过早把产能全投岩窟教堂而拖慢区域和人口，战争压境时转高地防守。",
+      "tools": [
+        "get_civ_heritage",
+        "get_map_area",
+        "get_settle_advisor",
+        "get_district_advisor",
+        "get_builder_tasks",
+        "get_religion_beliefs",
+        "get_empire_resources"
+      ],
+      "refs": [
+        "s14",
+        "s27"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "la-france-catherine-flying-squadron",
+      "title": "法国·凯瑟琳·德·美第奇：外交能见度与谍报网络",
+      "topic": "heritage",
+      "signals": [
+        "CIVILIZATION_FRANCE",
+        "LEADER_CATHERINE_DE_MEDICI",
+        "法国 凯瑟琳 美第奇 黑皇后 间谍 外交能见度 城堡"
+      ],
+      "advice": "凯瑟琳对所有已遇文明多1级外交能见度，通常白得对邻国的相对战斗力与宗教辩论加成，并持续获得对方动向；城堡科技后还多1间谍容量并送等级间谍。先派代表团/商路保关系，用情报挑软柿子或防突袭；中期建城堡拿免费间谍，从低风险任务练级后偷科技、巨作或资金，配合法国对中世纪至工业奇观的20%产能加成及所有奇观双倍旅游走文化。",
+      "stop": "若外交丑闻导致多国围攻、间谍连续被反间，先停渗透补防守与外交修复；若对手能见度追平且无安全任务，别把凯瑟琳当纯谍报文明，回到奇观、剧场旅游与防守。",
+      "tools": [
+        "get_civ_heritage",
+        "get_diplomacy",
+        "get_spies",
+        "spy_action",
+        "get_policies",
+        "get_wonder_advisor",
+        "get_district_advisor"
+      ],
+      "refs": [
+        "s15"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "la-france-eleanor-tourism-loyalty",
+      "title": "法国·埃莉诺：巨作倒戈与奇观旅游双线",
+      "topic": "heritage",
+      "signals": [
+        "CIVILIZATION_FRANCE",
+        "LEADER_ELEANOR_FRANCE",
+        "法国 埃莉诺 巨作 忠诚 奇观 旅游 文化"
+      ],
+      "advice": "法国埃莉诺同时有 Court of Love 与 Grand Tour：前者让邻国城市受本国巨作忠诚压力，后者让中世纪、文艺复兴、工业时代奇观+20%产能，并让所有奇观旅游翻倍。她开局弱，先密铺城市、造纪念碑与学院、留弓箭守点；中期在边境城填剧院广场与巨作，同时用奇观抢旅游，巨作压忠诚、旅游收文化胜利，配合城堡等切手。",
+      "stop": "若早期被邻居盯上，先停奇观和边境压迫补防；目标城宜居高且文化防守强时，别为倒戈投入全部巨作槽，转向奇观旅游和国家公园更稳。",
+      "tools": [
+        "get_civ_heritage",
+        "get_cities",
+        "inspect_city",
+        "get_great_works",
+        "get_wonder_advisor",
+        "get_district_advisor",
+        "get_city_production"
+      ],
+      "refs": [
+        "s15"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "la-gaul-ambiorix-mines-culture-army",
+      "title": "高卢·安比奥里克斯：矿场文化炸弹与近邻军阵",
+      "topic": "heritage",
+      "signals": [
+        "CIVILIZATION_GAUL",
+        "LEADER_AMBIORIX",
+        "高卢 安比奥里克斯 矿场 文化炸弹 相邻 军团 文化"
+      ],
+      "advice": "高卢特色区域不能紧贴市中心，专业区域不吃普通相邻，却从每座相邻矿山得+0.5相邻；矿山+1文化、飞行后+1旅游，新建矿山还会对周围无主格文化炸弹。安比奥里克斯训练任何军事/支援单位返20%造价文化，近战、抗骑和陆地远程每个相邻军事单位+2战力（不限归属）。用矿山圈地和扩文化，早期保持三兵成阵防守/惩罚邻居，优先奥皮杜姆特色工业区与矿场，文化产能一起滚。",
+      "stop": "若周边无可占矿山、军队维护费拖垮经济，别为刷文化硬造兵；对手重骑或城墙成型时也别用方阵硬冲，先补反骑与攻城或转基建。",
+      "tools": [
+        "get_civ_heritage",
+        "get_units",
+        "get_unit_targets",
+        "get_builder_tasks",
+        "get_district_advisor",
+        "get_city_production",
+        "get_cities"
+      ],
+      "refs": [
+        "s16"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "la-georgia-tamar-religion-envoys-walls",
+      "title": "格鲁吉亚·塔玛尔：宗教城邦使团、城墙与保护国战争",
+      "topic": "heritage",
+      "signals": [
+        "CIVILIZATION_GEORGIA",
+        "LEADER_TAMAR",
+        "格鲁吉亚 塔玛尔 宗教 城邦 使团 保护国 城墙"
+      ],
+      "advice": "塔玛尔在信奉她创立主流宗教的城邦获得使节时额外得1名，保护国战争期间全城信仰+100%持续10回合；格鲁吉亚在黄金/英雄时代更易连续吃时代加成，城墙与Tsikhe产能更高。开局用圣地与山城布局抢宗教，派使团占宗教城邦，看到强邻欺压城邦时用保护国战争收信仰并稳外交，城墙让防守更省兵。",
+      "stop": "若没抢到宗教、宗教城邦极少，别为翻倍使节与保护国宣战到处树敌；改为守住高地与城防走外交/文化。不要主动打普通侵略战争，吃不到保护国信仰加成还破坏城邦网络。",
+      "tools": [
+        "get_civ_heritage",
+        "get_religion_beliefs",
+        "get_city_states",
+        "get_diplomacy",
+        "get_policies",
+        "get_cities",
+        "get_tech_civics"
+      ],
+      "refs": [
+        "s17"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "la-germany-barbarossa-hansa-district-density",
+      "title": "德国·巴巴罗萨：汉萨相邻、额外区域容量与城邦压制",
+      "topic": "heritage",
+      "signals": [
+        "CIVILIZATION_GERMANY",
+        "LEADER_BARBAROSSA",
+        "德国 巴巴罗萨 汉萨 商业中心 区域容量 城邦"
+      ],
+      "advice": "德国每城区域上限+1，巴巴罗萨所有政体多一个军事政策槽，军队对城邦+7战力。先规划商业中心与汉萨相邻：汉萨靠商业中心、资源和相邻区域吃生产力，德国额外区域容量让每城塞下更多专业区域。用额外军事槽省军费或升防御，对冒进城邦有战力优势，但优先保住城邦加成，别见城邦就宣。",
+      "stop": "若把每城都摆成低相邻半成品、军费与宜居拖累发展，先停铺区域补商业中心和矿山；吞并城邦会丢宗主与科文加成，若周边盟友多或城防硬，停手转内政科技/综合分数。",
+      "tools": [
+        "get_civ_heritage",
+        "get_district_advisor",
+        "get_city_production",
+        "get_cities",
+        "get_policies",
+        "get_city_states",
+        "get_diplomacy"
+      ],
+      "refs": [
+        "s18"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "la-germany-ludwig-swan-king-wonder-districts",
+      "title": "德国·路德维希二世：奇观文化环与城堡后旅游",
+      "topic": "heritage",
+      "signals": [
+        "CIVILIZATION_GERMANY",
+        "LEADER_LUDWIG",
+        "德国 路德维希 天鹅王 奇观 相邻 区域 旅游"
+      ],
+      "advice": "路德维希的 Swan King 让世界奇观（即使未完成）每座相邻专业区域+2文化， castles 科技后世界奇观与剧院广场的文化相邻还转为旅游。用德国额外区域容量与汉萨产能，在奇观城周围密集排区域，让未完成奇观也回文化；优先真正要拿的奇观并落成，剧院广场贴奇观吃文化与旅游，城堡后把奇观城转旅游核心。",
+      "stop": "若城市产能低、周围没有区域可邻或奇观竞速无望，就别摆一堆烂尾奇观；先做汉萨与学院，奇观只拿能提升文化/旅游且守得住的，若邻居大军压境先补防。",
+      "tools": [
+        "get_civ_heritage",
+        "get_wonder_advisor",
+        "get_district_advisor",
+        "get_city_production",
+        "get_tech_civics",
+        "get_cities"
+      ],
+      "refs": [
+        "s18",
+        "s9"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "la-grancolombia-bolivar-movement-generals",
+      "title": "大哥伦比亚·玻利瓦尔：全军多一移动与每时代指挥官",
+      "topic": "heritage",
+      "signals": [
+        "CIVILIZATION_GRAN_COLOMBIA",
+        "LEADER_SIMON_BOLIVAR",
+        "大哥伦比亚 玻利瓦尔 移动 指挥官 晋升 机动 征服"
+      ],
+      "advice": "大哥伦比亚所有单位+1移动，单位晋升不结束回合也不花移动力；玻利瓦尔每个新游戏时代自动送一位不重复的 Comandante General，各有被动光环与一次性退役效果。开局用更高机动抢地块、侦查和蛮族营地，转场推进时先战斗再晋升补血再行动；每次进新时代看新指挥官光环与退役奖励，決定留场辅助还是退役换爆发。",
+      "stop": "若领土扩张使忠诚、宜居与财政吃紧，先停线消化；免费指挥官和额外移动不能补产能缺口，别单骑追深。时代礼物若与当前路线不合，可退役换收益，不要为保指挥官拖住整支军队。",
+      "tools": [
+        "get_civ_heritage",
+        "get_units",
+        "get_movable_units",
+        "get_unit_promotions",
+        "get_unit_targets",
+        "get_cities",
+        "get_diplomacy"
+      ],
+      "refs": [
+        "s19"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "la-greece-gorgo-war-culture-hoplites",
+      "title": "希腊·戈尔戈：杀敌返文化、军策加力与重装步兵",
+      "topic": "heritage",
+      "signals": [
+        "CIVILIZATION_GREECE",
+        "LEADER_GORGO",
+        "希腊 戈尔戈 杀敌 文化 军事政策 重装步兵 温泉关"
+      ],
+      "advice": "戈尔戈每击杀一个军事单位获得相当于其近战战力50%的文化，所有单位每挂一张军事政策卡+1战斗力，且对她产生的怨恨双倍衰减。利用希腊重装步兵（Hoplite）和克制兵种打防御战或有限清剿，多挂军事政策既加强单位又配合战斗返文化，滚出市政与卫城优势；古希腊多一个通配槽让政策更灵活。",
+      "stop": "若战损高于文化收益、敌方城墙与远程火力让近战贴不上，或厌战拖垮宜居，就停战转文化；别为了追残血单位送兵，军团应以保存和交换比为先。",
+      "tools": [
+        "get_civ_heritage",
+        "get_policies",
+        "get_units",
+        "get_unit_targets",
+        "get_tech_civics",
+        "get_city_production"
+      ],
+      "refs": [
+        "s20"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "la-greece-pericles-suzerain-culture",
+      "title": "希腊·伯里克利：城邦宗主叠文化与外交经营",
+      "topic": "heritage",
+      "signals": [
+        "CIVILIZATION_GREECE",
+        "LEADER_PERICLES",
+        "希腊 伯里克利 城邦 宗主 文化 卫城 使团"
+      ],
+      "advice": "伯里克利每有一个受你宗主的城邦，全国文化产出+5%，希腊所有政体还有额外通配政策槽；多派使团抢城邦，优先文化和科技型宗主奖励，用外交支持与任务维持关系。卫城替代剧院广场且靠山丘/市中心更便宜，城市密集排剧院与卫城，靠城邦叠文化冲市政和旅游；和平环境可再转外交或科技。",
+      "stop": "若城邦被邻国大量宗主或你被迫多线开战，先停堆剧院/文化百分比，补防守与外交修复；宗主数量上不去时加成有限，别硬抢所有城邦，转内政和旅游。",
+      "tools": [
+        "get_civ_heritage",
+        "get_city_states",
+        "send_envoy",
+        "get_policies",
+        "get_district_advisor",
+        "get_cities",
+        "get_diplomacy"
+      ],
+      "refs": [
+        "s20"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "la-hungary-matthias-levy-army",
+      "title": "匈牙利·马加什：河对岸产能、城邦征兵与廉价升级",
+      "topic": "heritage",
+      "signals": [
+        "CIVILIZATION_HUNGARY",
+        "LEADER_MATTHIAS_CORVINUS",
+        "匈牙利 马加什 多瑙河之珠 城邦 征兵 黑军 升级"
+      ],
+      "advice": "多瑙河之珠让修在与市中心隔河相望（对岸相邻）的区域和建筑+50%产能；马加什征召城邦军队时获该城邦2名使节，征召兵+2移动、+5战力，升级金币和战略资源花费少75%。开局多探城邦、沿河规划区域，存金币和外交支持，在中世纪或对手弱小期一次性征召整支军队升级成黑军突袭，靠额外使节继续宗主同一城邦供下一波。",
+      "stop": "若城邦已被吞并、使节落后抢不到宗主，或国库付不起征召和升级，别硬打全面战争；先恢复金库与城邦关系。征召兵是暂时借的，和平或宗主丢失就撤线防守，不要把全国命运押在单一城邦。",
+      "tools": [
+        "get_civ_heritage",
+        "get_levy_options",
+        "levy_military",
+        "get_city_states",
+        "get_cities",
+        "get_tech_civics",
+        "get_diplomacy"
+      ],
+      "refs": [
+        "s21"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "la-inca-pachacuti-mountain-trade",
+      "title": "因加·帕查库特：山岳产出、梯田粮食与国内商路",
+      "topic": "heritage",
+      "signals": [
+        "CIVILIZATION_INCA",
+        "LEADER_PACHACUTI",
+        "因加 印加 帕查库特 山岳 梯田 国内商路 山脉"
+      ],
+      "advice": "因加可工作山脉：每座山提供2生产力，每个相邻梯田农场再+1食物，工业时代后山脉再多+1生产力；帕查库特的 Qhapaq Ñan 让国内商路按出发城的每座山脉+1食物，无需工作这些山。优先在山谷沿山铺城，梯田贴山吃食物与相邻，国内商路从多山城向新城输粮；保留山脉走廊与通道，山城高产能转学院剧院或奇观。",
+      "stop": "若城市周围山少、梯田无法贴山，沿海和平原可能是更好选择，别硬挤山沟；缺粮时也别把人口全塞山脉产出，先补梯田与住房，战争时守山谷狭口而非越山远征。",
+      "tools": [
+        "get_civ_heritage",
+        "get_map_area",
+        "get_settle_advisor",
+        "get_builder_tasks",
+        "get_trade_routes",
+        "get_trade_destinations",
+        "get_city_production"
+      ],
+      "refs": [
+        "s22"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "la-india-chandragupta-territorial-war",
+      "title": "印度·旃陀罗笈多：多宗教宜居与领土扩张战争窗口",
+      "topic": "heritage",
+      "signals": [
+        "CIVILIZATION_INDIA",
+        "LEADER_CHANDRAGUPTA",
+        "印度 旃陀罗笈多 佛教 宗教 宜居 领土扩张 战争理由 战象"
+      ],
+      "advice": "印度 Dharma 让城市可用所有在场宗教的信徒信条（不论创始者），每有一种不同宗教+1宜居，传教士多2传播次数，外发商路宗教压力翻倍；旃陀罗笈多的领土扩张战争理由在古典军事训练即解锁，宣布后10回合全军+2移动、军事与宗教单位+5战力。先建圣地拿宗教与宜居，使节/商路传播多宗教，提前5回合谴责或等对手谴责后开战，用高机动战象和宗教单位在10回合窗口拿城。",
+      "stop": "10回合加成结束仍未拿下关键城，或同时被多国谴责、宜居与厌战崩盘时停战稳固；没有合适战争理由就别硬打，旃陀罗笈多不是无条件征服文明，宗教与宜居基础不能省。",
+      "tools": [
+        "get_civ_heritage",
+        "get_tech_civics",
+        "get_diplomacy",
+        "get_religion_beliefs",
+        "get_religion_spread",
+        "get_units",
+        "get_unit_targets"
+      ],
+      "refs": [
+        "s23"
+      ],
+      "rules": "GS"
+    }
+  ]
+}

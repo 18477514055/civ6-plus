@@ -1,0 +1,2111 @@
+{
+  "sources": {
+    "s1": {
+      "title": "Victory (Civ6) | Civilization Wiki | Fandom",
+      "url": "https://civilization.fandom.com/wiki/Victory_(Civ6)#Domination",
+      "lang": "en"
+    },
+    "s2": {
+      "title": "Domination Victory - Civilization VI",
+      "url": "https://www.civilopedia.net/en-US/gathering-storm/concepts/victory_2/",
+      "lang": "en"
+    },
+    "s3": {
+      "title": "Combat (Civ6) | Civilization Wiki | Fandom",
+      "url": "https://civilization.fandom.com/wiki/Combat_(Civ6)",
+      "lang": "en"
+    },
+    "s4": {
+      "title": "Unit Combat Statistics - Civilization VI",
+      "url": "https://www.civilopedia.net/en-US/gathering-storm/concepts/combat_5/",
+      "lang": "en"
+    },
+    "s5": {
+      "title": "Flanking and Support (Civ6) | Civilization Wiki | Fandom",
+      "url": "https://civilization.fandom.com/wiki/Flanking_and_Support_(Civ6)",
+      "lang": "en"
+    },
+    "s6": {
+      "title": "Combat Bonuses - Civilization VI",
+      "url": "https://www.civilopedia.net/en-US/gathering-storm/concepts/combat_7/",
+      "lang": "en"
+    },
+    "s7": {
+      "title": "City combat (Civ6) | Civilization Wiki | Fandom",
+      "url": "https://civilization.fandom.com/wiki/City_combat_(Civ6)",
+      "lang": "en"
+    },
+    "s8": {
+      "title": "City Combat - Civilization VI",
+      "url": "https://www.civilopedia.net/en-US/gathering-storm/concepts/combat_9/",
+      "lang": "en"
+    },
+    "s9": {
+      "title": "Siege Tower (Civ6) | Civilization Wiki | Fandom",
+      "url": "https://civilization.fandom.com/wiki/Siege_Tower_(Civ6)",
+      "lang": "en"
+    },
+    "s10": {
+      "title": "Battering Ram (Civ6) | Civilization Wiki | Fandom",
+      "url": "https://civilization.fandom.com/wiki/Battering_Ram_(Civ6)",
+      "lang": "en"
+    },
+    "s11": {
+      "title": "Observation Balloon (Civ6) | Civilization Wiki | Fandom",
+      "url": "https://civilization.fandom.com/wiki/Observation_Balloon_(Civ6)",
+      "lang": "en"
+    },
+    "s12": {
+      "title": "Catapult (Civ6) | Civilization Wiki | Fandom",
+      "url": "https://civilization.fandom.com/wiki/Catapult_(Civ6)",
+      "lang": "en"
+    },
+    "s13": {
+      "title": "Range (Civ6) | Civilization Wiki | Fandom",
+      "url": "https://civilization.fandom.com/wiki/Range_(Civ6)",
+      "lang": "en"
+    },
+    "s14": {
+      "title": "Encampment (Civ6) | Civilization Wiki | Fandom",
+      "url": "https://civilization.fandom.com/wiki/Encampment_(Civ6)",
+      "lang": "en"
+    },
+    "s15": {
+      "title": "Zone of control (Civ6) | Civilization Wiki | Fandom",
+      "url": "https://civilization.fandom.com/wiki/Zone_of_control_(Civ6)",
+      "lang": "en"
+    },
+    "s16": {
+      "title": "Formations - Civilization VI",
+      "url": "https://www.civilopedia.net/en-US/gathering-storm/concepts/combat_12/",
+      "lang": "en"
+    },
+    "s17": {
+      "title": "Promotion (Civ6) | Civilization Wiki | Fandom",
+      "url": "https://civilization.fandom.com/wiki/Promotion_(Civ6)",
+      "lang": "en"
+    },
+    "s18": {
+      "title": "Great General (Civ6) | Civilization Wiki | Fandom",
+      "url": "https://civilization.fandom.com/wiki/Great_General_(Civ6)",
+      "lang": "en"
+    },
+    "s19": {
+      "title": "Air combat (Civ6) | Civilization Wiki | Fandom",
+      "url": "https://civilization.fandom.com/wiki/Air_combat_(Civ6)",
+      "lang": "en"
+    },
+    "s20": {
+      "title": "Air Bases - Civilization VI",
+      "url": "https://www.civilopedia.net/en-US/gathering-storm/concepts/aircombat_2/",
+      "lang": "en"
+    },
+    "s21": {
+      "title": "Air Strikes - Civilization VI",
+      "url": "https://www.civilopedia.net/en-US/gathering-storm/concepts/aircombat_4/",
+      "lang": "en"
+    },
+    "s22": {
+      "title": "Interceptions - Civilization VI",
+      "url": "https://www.civilopedia.net/en-US/gathering-storm/concepts/aircombat_5/",
+      "lang": "en"
+    },
+    "s23": {
+      "title": "Patrols - Civilization VI",
+      "url": "https://www.civilopedia.net/en-US/gathering-storm/concepts/aircombat_3/",
+      "lang": "en"
+    },
+    "s24": {
+      "title": "Aircraft Carrier (Civ6) | Civilization Wiki | Fandom",
+      "url": "https://civilization.fandom.com/wiki/Aircraft_Carrier_(Civ6)",
+      "lang": "en"
+    },
+    "s25": {
+      "title": "Raid (Civ6) | Civilization Wiki | Fandom",
+      "url": "https://civilization.fandom.com/wiki/Raid_(Civ6)",
+      "lang": "en"
+    },
+    "s26": {
+      "title": "Pillaging - Civilization VI",
+      "url": "https://www.civilopedia.net/en-US/gathering-storm/concepts/combat_13/",
+      "lang": "en"
+    },
+    "s27": {
+      "title": "Casus Belli (Civ6) | Civilization Wiki | Fandom",
+      "url": "https://civilization.fandom.com/wiki/Casus_Belli_(Civ6)",
+      "lang": "en"
+    },
+    "s28": {
+      "title": "Declaring War - Civilization VI",
+      "url": "https://www.civilopedia.net/en-US/gathering-storm/concepts/combat_2/",
+      "lang": "en"
+    },
+    "s29": {
+      "title": "War weariness (Civ6) | Civilization Wiki | Fandom",
+      "url": "https://civilization.fandom.com/wiki/War_weariness_(Civ6)",
+      "lang": "en"
+    },
+    "s30": {
+      "title": "War Weariness - Civilization VI",
+      "url": "https://www.civilopedia.net/en-US/gathering-storm/concepts/combat_3/",
+      "lang": "en"
+    },
+    "s31": {
+      "title": "Grievances (Civ6) | Civilization Wiki | Fandom",
+      "url": "https://civilization.fandom.com/wiki/Grievances_(Civ6)",
+      "lang": "en"
+    },
+    "s32": {
+      "title": "Loyalty (Civ6) | Civilization Wiki | Fandom",
+      "url": "https://civilization.fandom.com/wiki/Loyalty_(Civ6)",
+      "lang": "en"
+    },
+    "s33": {
+      "title": "Loyalty - Civilization VI",
+      "url": "https://www.civilopedia.net/en-US/gathering-storm/concepts/loyalty_1/",
+      "lang": "en"
+    },
+    "s34": {
+      "title": "Barbarian (Civ6) | Civilization Wiki | Fandom",
+      "url": "https://civilization.fandom.com/wiki/Barbarian_(Civ6)",
+      "lang": "en"
+    },
+    "s35": {
+      "title": "City-state (Civ6) | Civilization Wiki | Fandom",
+      "url": "https://civilization.fandom.com/wiki/City-state_(Civ6)",
+      "lang": "en"
+    },
+    "s36": {
+      "title": "Governor (Civ6) | Civilization Wiki | Fandom",
+      "url": "https://civilization.fandom.com/wiki/Governor_(Civ6)",
+      "lang": "en"
+    },
+    "s37": {
+      "title": "Emergency (Civ6) | Civilization Wiki | Fandom",
+      "url": "https://civilization.fandom.com/wiki/Emergency_(Civ6)",
+      "lang": "en"
+    },
+    "s38": {
+      "title": "Steam 社区 :: 指南 :: 狗子的文明六中文指南教学",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2448872902",
+      "lang": "zh"
+    },
+    "s39": {
+      "title": "Steam 社区 :: 指南 :: Civ VI poradnik (z DLC)",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2786777311",
+      "lang": "pl"
+    },
+    "s40": {
+      "title": "Steam 社区 :: 指南 :: Civilization VI - Guide for Players New to Deity",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2367352890",
+      "lang": "en"
+    },
+    "s41": {
+      "title": "【文明6】技術性解讀：城牆的價值與應對措施（下）。_電玩幫",
+      "url": "https://www.vgover.com/zh-tw/news/162275",
+      "lang": "zh-TW"
+    },
+    "s42": {
+      "title": "Line of Sight - Civilization VI",
+      "url": "https://www.civilopedia.net/en-US/gathering-storm/concepts/combat_6/",
+      "lang": "en"
+    },
+    "s43": {
+      "title": "Experience and Promotions - Civilization VI",
+      "url": "https://www.civilopedia.net/en-US/gathering-storm/concepts/combat_8/",
+      "lang": "en"
+    },
+    "s44": {
+      "title": "Conquering a City - Civilization VI",
+      "url": "https://www.civilopedia.net/en-US/gathering-storm/concepts/combat_10/",
+      "lang": "en"
+    },
+    "s45": {
+      "title": "Military Engineer (Civ6) | Civilization Wiki | Fandom",
+      "url": "https://civilization.fandom.com/wiki/Military_Engineer_(Civ6)",
+      "lang": "en"
+    },
+    "s46": {
+      "title": "Airstrip (Civ6) | Civilization Wiki | Fandom",
+      "url": "https://civilization.fandom.com/wiki/Airstrip_(Civ6)",
+      "lang": "en"
+    },
+    "s47": {
+      "title": "Fort (Civ6) | Civilization Wiki | Fandom",
+      "url": "https://civilization.fandom.com/wiki/Fort_(Civ6)",
+      "lang": "en"
+    },
+    "s48": {
+      "title": "Supply Convoy (Civ6) | Civilization Wiki | Fandom",
+      "url": "https://civilization.fandom.com/wiki/Supply_Convoy_(Civ6)",
+      "lang": "en"
+    },
+    "s49": {
+      "title": "文明6兵种浅析与战斗技巧分享__17173新网游频道_17173.com中国游戏第一门户站",
+      "url": "https://newgame.17173.com/content/08242022/105933959.shtml",
+      "lang": "zh"
+    }
+  },
+  "cards": [
+    {
+      "id": "war-capital-hard-target",
+      "title": "征服胜利只认原始首都，不认灭国",
+      "topic": "victory",
+      "signals": [
+        "征服胜利",
+        "原始首都",
+        "胜利条件",
+        "domination",
+        "对手没灭"
+      ],
+      "advice": "先看胜利面板逐家核对“原始首都”现在由谁控制：目标是把所有文明的原始首都纳入自己手中，不是把每个文明的城市清空。若自己的原始首都已经丢失，必须先夺回，否则即便打光别人也拿不到征服胜利。做路线时按“原首都当前持有者”排目标，第三家抢走的首都也要算进下一段战争。",
+      "stop": "若自己的原始首都久攻不回，或剩余原始首都分散在海外且没有海军/跨洋投送，先把胜利路线改成防守反击或别的胜利，不要继续按灭国思路填线。",
+      "tools": [
+        "get_victory_progress",
+        "get_diplomacy",
+        "advisor_victory"
+      ],
+      "refs": [
+        "s1",
+        "s2"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "war-capital-snipe",
+      "title": "斩首路线：只打通往原始首都的走廊",
+      "topic": "military",
+      "signals": [
+        "斩首",
+        "直扑首都",
+        "跳过城市",
+        "快攻",
+        "sniping capitals"
+      ],
+      "advice": "征服节奏靠抢时间：优先砸开能通向原始首都的城墙和咽喉城，非首都的次要城市可以绕开或暂时留着。用轻骑/重骑/坦克等机动兵力沿道路直插首都，主力带攻城单位清墙，后续步兵占城。每占一座首都立刻按下一座首都重排路线，不要停下来修满所有建筑。",
+      "stop": "若绕后的机动队被反骑/城市远程截断、补给线过长，或刚占领的城市忠诚压力已经压不住，停止跳城，先把走廊打通并留驻军。",
+      "tools": [
+        "advisor_campaign",
+        "get_pathing_estimate",
+        "get_movable_units"
+      ],
+      "refs": [
+        "s1",
+        "s39",
+        "s40"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "war-timing-windows",
+      "title": "Timing attack：卡关键科技/市政解锁的那一回合开战",
+      "topic": "military",
+      "signals": [
+        "timing",
+        "发力窗口",
+        "节奏",
+        "科技领先",
+        "升级",
+        "关键兵种"
+      ],
+      "advice": "先选一个胜负手节点，提前攒升级金币、战略资源和带经验的旧兵种，解锁后一回合内完成升级并出门，而不是每样兵都造一点。社区常见窗口：剑士/披甲战士配攻城支援；雇佣兵前后用金币升级；火枪手配轰击单位；工业后大炮/观察气球或轰炸机。开战时检查对手是否同代、是否已有文艺复兴城墙/Urban Defenses、你的战略资源够不够每回合维护。",
+      "stop": "若侦察到对手已有克制兵种、关键城墙已升级，或你解锁后付不起升级费/战略资源不足，本轮窗口就放弃，补科研和储备后再找下一波，不要把半成品部队送进城市射程。",
+      "tools": [
+        "get_tech_civics",
+        "get_units",
+        "get_empire_resources",
+        "advisor_campaign"
+      ],
+      "refs": [
+        "s39",
+        "s40",
+        "s41",
+        "s38"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "war-early-rush-nowalls",
+      "title": "无墙期的远古/古典快攻",
+      "topic": "military",
+      "signals": [
+        "远古快攻",
+        "早战",
+        "无城墙",
+        "棒子",
+        "雄鹰",
+        "古典小马"
+      ],
+      "advice": "要不要打邻居，先比较破城所需回合和对方起墙、增援的窗口。无墙时，可用 3–4 支能占城的近战配合投石或弓手做一次战役估算，这个兵数不保证破城。先清机动兵力，保留能进城的末击单位。若占城后守不住忠诚，或同样产能用于移民更值，就推迟开战。GS 的破城锤和攻城塔不加成骑兵。",
+      "stop": "发现对手已经有墙、城里有远程/反骑驻军，或你先头部队不足 3–4 个而家里还要防蛮族，就取消这波。不要用轻骑硬撞有墙城市，改等剑士/攻城单位或换目标。",
+      "tools": [
+        "advisor_campaign",
+        "get_units",
+        "advisor_front",
+        "get_tech_civics"
+      ],
+      "refs": [
+        "s39",
+        "s40",
+        "s41",
+        "s38"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "war-formal-casus-belli",
+      "title": "正式战争的流程：先谴责再宣战",
+      "topic": "military",
+      "signals": [
+        "宣战",
+        "formal war",
+        "谴责",
+        "casus belli",
+        "战争理由"
+      ],
+      "advice": "想避免惊喜战争的高额恶感，提前谴责目标，至少等 5 回合后外交窗口会出现正式宣战。惊喜宣战可以马上打，但后期恶感和厌战更重（社区资料常列 GS 下 150 对 100 的差别，远古无惩罚）。能用殖民战争、收复失地、解放、保护城邦或黄金时代战争等理由时，选与目标关系匹配的战争理由，部分理由会直接砍半或免除宣战/占领恶感。城邦不能先被谴责，对城邦只能惊喜宣战或走相应机制。",
+      "stop": "如果你只有立刻偷袭才能抓住对方无墙/无兵的窗口，不要为了省恶感硬等 5 回合把窗口送掉；反之，准备长期占领、还需要盟友或外交胜利时，先补好宣战理由和谴责倒计时。",
+      "tools": [
+        "get_diplomacy",
+        "advisor_campaign",
+        "get_tech_civics"
+      ],
+      "refs": [
+        "s27",
+        "s28",
+        "s31"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "war-grievances-cost",
+      "title": "Grievances：占领、屠城、解放与外交后账",
+      "topic": "military",
+      "signals": [
+        "恶感",
+        " grievances",
+        "外交惩罚",
+        "屠城",
+        "解放",
+        "宣战代价"
+      ],
+      "advice": "GS 用成对 Grievances 记账：宣战、占领、割让、屠城、违背承诺都会长分，第三国按比例继承；解放城市会大幅反向冲销，交还城市也能减分。占领一个文明越多城市，别人越难跟你交好，外交支持也会被拖累；控制对方原始首都且不在战时还会每回合持续产生 3 点恶感。想保留外交后路，优先用对应 Casus Belli、少屠城，能解放/归还就解放/归还。掠夺改良和区域不产生 Grievances，这也是打经济战比屠城便宜的原因之一。",
+      "stop": "当关键盟友开始翻脸、世界议会要围殴你、或者你准备走外交胜利时，停止无差别占城/屠城；让对方自然淡忘（非战时逐回合衰减，越到后期越慢）或主动解放城市来清账。",
+      "tools": [
+        "get_diplomacy",
+        "get_victory_progress",
+        "get_cities"
+      ],
+      "refs": [
+        "s31",
+        "s7"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "war-weariness-amenities",
+      "title": "厌战度会变成全国的宜居度赤字",
+      "topic": "military",
+      "signals": [
+        "厌战",
+        "war weariness",
+        "宜居度",
+        "幸福度",
+        "厌战度",
+        "反战"
+      ],
+      "advice": "每场战斗都会累积厌战点，境外作战翻倍，己方阵亡代价更大，核弹最重；它最终以负宜居度的形式压到城市上，拖慢增长和产出。用 Casus Belli 宣战、挂减厌战的政策（如 Propaganda / Martial Law）可以削峰；和平后厌战按更快速度消退。打外线时别带着赤字硬拖，留补宜居/娱乐的产能，并尽量在自己或新占领且有驻军的城市附近接战。",
+      "stop": "一旦多座城市同时出现宜居度告急、产出下降或开始刷叛军，应立刻停攻求和/回防，把资源转到娱乐设施、奢侈品交易和驻军上；不要用核弹来“加速结束”，那会制造最高档厌战。",
+      "tools": [
+        "get_cities",
+        "inspect_city",
+        "advisor_turn"
+      ],
+      "refs": [
+        "s29",
+        "s30",
+        "s39"
+      ],
+      "rules": "RF/GS"
+    },
+    {
+      "id": "war-amenities-rebels",
+      "title": "宜居度太低会刷叛军：别把征服打成治安战",
+      "topic": "military",
+      "signals": [
+        "叛军",
+        "游击队",
+        "宜居度崩溃",
+        "rebel partisans",
+        "城市叛乱"
+      ],
+      "advice": "负宜居度拖久了会在城市附近刷出敌对游击队，它们会打你的单位、掠夺改良和区域；刚打下来的城还会叠加占领忠诚惩罚。拿城后先看宜居度和忠诚明细：留一支驻军往往能消掉占领城市的每回合忠诚 -5，配总督（如 Victor）和纪念碑更稳；厌战来自全帝国的战斗，不是单城问题，所以速战速决本身就是治安政策。",
+      "stop": "如果新占城每一座都在亏宜居/忠诚、资源被叛军拖住，暂停扩大战果，先签字停战或转入守势，等厌战、占领和叛军刷新区冷却后再开下一轮。",
+      "tools": [
+        "get_cities",
+        "inspect_city",
+        "get_notifications"
+      ],
+      "refs": [
+        "s29",
+        "s30",
+        "s32",
+        "s34"
+      ],
+      "rules": "RF/GS"
+    },
+    {
+      "id": "war-stop-rules",
+      "title": "什么时候该停战：目标、战损和外交三条线",
+      "topic": "military",
+      "signals": [
+        "停战",
+        "止战",
+        "和谈",
+        "什么时候收手",
+        "战争目标"
+      ],
+      "advice": "每回合都问三个问题：①下一座原始首都还值不值得打；②当前战损和厌战是否已高到让后方面临宜居度/忠诚崩溃；③继续打会不会触发紧急状况或把所有中立国推去敌方。目标达成（拿到关键首都、打断对方防线）、前线停滞且补员跟不上、或外交代价将超过收益时，用和谈换取割城/赔款并止血。停战期还能补科研、修城墙、处理占领城市；等下一波发力窗口到了再开下一场，而不是边打边漏风。",
+      "stop": "如果对方愿意割让你真正需要的城/首都，不要为了多拿一座要到不了手的首都继续拖；反过来，若你已拿下所有目标首都，立刻检查胜利面板，别多余地继续打。",
+      "tools": [
+        "advisor_campaign",
+        "get_diplomacy",
+        "get_victory_progress",
+        "advisor_victory"
+      ],
+      "refs": [
+        "s30",
+        "s31",
+        "s39",
+        "s37"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "war-emergency-vote",
+      "title": "紧急状况：加入就能零恶感开战，但会卷进群殴",
+      "topic": "military",
+      "signals": [
+        "紧急状况",
+        "emergency",
+        "世界议会",
+        "军事紧急状况",
+        "城邦紧急状况"
+      ],
+      "advice": "GS 里紧急状况由世界议会特别会议表决；加入对某目标的紧急状况后，成员彼此开放边界、共享视野并与目标自动开战，而且只打目标指定的城市/城邦就不会吃 Grievances。城邦紧急状况要求把被占城邦解放；军事紧急状况要求夺回被占城市。多数限期 30 回合；赢了分金币、永久奖励，失败反而给目标永久加成。加入前要看自己是否真能摸到目标、其它成员是不是只来蹭分，以及是否正需要跟目标停战。",
+      "stop": "若军事紧急状况已经无望在限期内达成（前线摸不到目标、盟友摆烂），不要继续投入主力，保住现状减少损失；同时别让另一场紧急状况的决议把你的和平状态打断。",
+      "tools": [
+        "get_world_congress",
+        "get_diplomacy",
+        "advisor_campaign"
+      ],
+      "refs": [
+        "s37",
+        "s27"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "war-city-state-levy",
+      "title": "城邦征兵：用金币瞬间拉一支30回合的军队",
+      "topic": "military",
+      "signals": [
+        "城邦征兵",
+        "levy",
+        "雇佣城邦",
+        "金币换兵",
+        "宗主国"
+      ],
+      "advice": "做某个城邦的宗主国后，可以花金币一次性征兵：费用约等于这支部队的总生产力折算金币，征到的单位能在标准速度下替你打 30 回合；即使城邦在海外也能征来当远洋跳板，还能顺手触发尤里卡/时代分。它不会增加你的军力评估，适合偷袭前突然拉高前线兵力，或家里被偷时立刻回防。注意：失去宗主国地位或快到期，军队会归还城邦；征来的兵按你的单位规则行动，也能升级成你的独特兵种；到期归还时保留已获得的晋升和已经变成的独特兵种，所以要提前算好归还时间。征兵前看城防、驻军和是否正处于战争；若城邦本身要被摧毁，也可以提前征走它的兵。",
+      "stop": "别把金币全砸进会到期的征兵：若你本来就要失去宗主国、30 回合内无法把兵力换成城市/首都收益，或者金币还要留给升级费，就只征能立刻守家的那几支；到期前补正规军。",
+      "tools": [
+        "get_city_states",
+        "get_levy_options",
+        "levy_military",
+        "get_diplomacy"
+      ],
+      "refs": [
+        "s35"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "war-liberate-city-state",
+      "title": "解放城邦：3个使者、宗主权与重获独特加成",
+      "topic": "military",
+      "signals": [
+        "解放城邦",
+        "城邦被占",
+        "护邦战争",
+        "3使者",
+        "liberate"
+      ],
+      "advice": "城邦被别的文明占领后，夺回并选择解放会立刻得到使者：中世纪前 3 个，文艺复兴/工业 6 个，之后 9 个，并直接成为其宗主国；城邦原本的独特宗主加成也回来了。若打的是被占城邦，还可解锁 Protectorate War 理由（对监国城邦的守护战争）。进攻前先看目标城邦的宗主国是谁、谁有使者、解放后是否能立刻拿到你需要的加成，以及解放带来的外交收益是否比占城更大。",
+      "stop": "如果这座城邦的宗主加成对你没价值，且它已被敌人加固成堡垒、解放成本高于收益，别为它单独开战线；若目标其实是抢地盘，要接受占领城邦会招来紧急状况和外交恶感。",
+      "tools": [
+        "get_city_states",
+        "get_diplomacy",
+        "advisor_campaign"
+      ],
+      "refs": [
+        "s35",
+        "s37",
+        "s27"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "war-combat-strength-diff",
+      "title": "战力差是绝对差值，不是倍数：先堆修正再开打",
+      "topic": "military",
+      "signals": [
+        "战力",
+        "战斗力差",
+        "伤害计算",
+        "combat strength",
+        "以弱胜强",
+        "伤害预测"
+      ],
+      "advice": "战斗只看双方最终战斗力的绝对差（攻击方对应 CS/Ranged/Bombard 对防守方 CS）：同战力普攻期望约 30 伤害，每多 1 点战力约多造成 4.1% 伤害；社区测算 +10 约打 45 对 20，差 26–35 可能一击蒸发，差 36 以上基本稳秒。所以 +5 的大将军、+3 丘陵/树林、+2 侧翼在后期和前期同样值钱，叠修正比单纯造更多低质量单位划算。出手前把鼠标悬停看预测，优先打能赢的交换。",
+      "stop": "若预测面板显示你打不出对方三分之一血、自己却要掉一半以上，或对方蹲在丘陵+森林+堡垒还带驻军，不要硬换；先升级/补克制兵/拉侧翼，或转去打胜算更高的目标。",
+      "tools": [
+        "get_unit_targets",
+        "get_siege_panel",
+        "advisor_front"
+      ],
+      "refs": [
+        "s3",
+        "s39",
+        "s41"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "war-flanking-melee",
+      "title": "侧翼夹击：近战攻击者每个相邻友军 +2 战力",
+      "topic": "military",
+      "signals": [
+        "侧翼",
+        "夹击",
+        "flanking",
+        "多打一",
+        "合围"
+      ],
+      "advice": "完成军事传统后，近战攻击者攻击某个敌军时，目标周围每有一支（除攻击者本身）相邻友军，就 +2 战力，可叠多层。提供者可以是任何非空中友军（包括远程、骑兵；陆海军也能互相提供），但必须是同一玩家指挥的部队，其他文明的盟友和未参战方不算；只有近战攻击者能吃到加成；远程攻击不吃侧翼加成，也不能隔河提供。先把所有单位就位再让近战收头，别让一个单位先单独冲进去送血。",
+      "stop": "目标站在无法进入的格、隔河或周围都被敌方 ZOC/地形卡住时，别为凑侧翼把脆皮单位送到城市/远程火线里；若需要两个以上回合才能完成合围，先退到安全距离，等兵力齐了再压上。",
+      "tools": [
+        "get_unit_targets",
+        "get_unit_reach",
+        "get_map_area"
+      ],
+      "refs": [
+        "s5",
+        "s6",
+        "s49"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "war-support-defense",
+      "title": "支援防御：被近战打时，每个相邻友军给防守者 +2",
+      "topic": "military",
+      "signals": [
+        "支援",
+        "support bonus",
+        "互相支援",
+        "布阵",
+        "防守加成"
+      ],
+      "advice": "同样在军事传统后，防守方面对近战攻击时，每个相邻友军给防守者 +2 战力，可叠；只对近战攻击有效，远程射击无视支援。最实用的是让弓弩/投石/工人的底层由前排夹着走，受伤单位退到二线仍能提供支援；单位站进城中心/营地里面不能吃支援加成，但城内的兵仍能给外面的友军提供支援。",
+      "stop": "别为了叠支援把远程和工人挤在会被 AOE/骑兵穿插的位置；若敌方远程火力正在穿你阵型，优先拉开或先击杀对方远程，单靠支援救不了。",
+      "tools": [
+        "advisor_front",
+        "get_map_area",
+        "get_units"
+      ],
+      "refs": [
+        "s5",
+        "s6"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "war-terrain-defense",
+      "title": "地形防御：丘陵/树林/雨林 +3，沼泽/泛滥 -2，河对岸 +5",
+      "topic": "military",
+      "signals": [
+        "地形",
+        "丘陵",
+        "树林",
+        "雨林",
+        "过河",
+        "登陆",
+        "高地"
+      ],
+      "advice": "防守加成看被攻击单位所在格：丘陵、树林、雨林各 +3，丘陵+树林/雨林可叠到 +6；沼泽和泛滥平原 -2；近战跨河攻击时防守方 +5；两栖登陆（从船上打陆地）攻击者 -10。让自己的前排停在丘陵/树林/雨林，远程站高地；逼敌人过河或从海上登陆再打。城市坐丘陵也能 +3 城防，并把城市射界越过部分障碍。",
+      "stop": "若你被迫站在沼泽/泛滥且没有工事，别在那里接敌；后退到丘陵/树林或直接进有城墙的城市/营地，等对方先进不利地形。",
+      "tools": [
+        "get_map_area",
+        "advisor_front",
+        "get_siege_panel"
+      ],
+      "refs": [
+        "s3",
+        "s39",
+        "s7"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "war-fortify-defense",
+      "title": "驻扎/防御：不动一回合 +3，两回合以上 +6",
+      "topic": "military",
+      "signals": [
+        "驻扎",
+        "固守",
+        "fortify",
+        "工事",
+        "堡垒",
+        "站桩"
+      ],
+      "advice": "陆地单位选择防御/驻扎并整回合不移动、不攻击后，下一回合起获得 +3 战力，连续两回合或更久 +6；只要攻击或移动就清掉。堡垒/同类工事会让进入的单位立即拿到两回合的工事加成，所以在边境丘陵上修堡垒交给驻军很值。守城时也别把所有兵随便拉出去追人，城里吃不到支援加成但城墙会提供额外防护和射击。",
+      "stop": "若城市已经被完全围住、城墙将破，或单位需要换到更好的地形/回血，继续站桩只会被磨死；先撤退/反击。",
+      "tools": [
+        "advisor_front",
+        "get_map_area",
+        "get_unit_targets"
+      ],
+      "refs": [
+        "s3",
+        "s39"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "war-wounded-heal",
+      "title": "残血会掉战力，轮换回血比硬顶划算",
+      "topic": "military",
+      "signals": [
+        "残血",
+        "治疗",
+        "回血",
+        "healing",
+        "轮换",
+        "医务兵"
+      ],
+      "advice": "单位掉血会按失血比例下调最终 CS，残血时越打越亏；该回合只要移动/攻击/做动作就不会回血。在己方领土回血比中立/敌境快：中立约 10/回合，己方约 15，在己方城区/改良/军事区可到 20；在敌境只有约 5。把重伤单位退到二线，必要时配 Medic/带医疗晋升的使徒等把回血拉高，再换上一线。晋升也会直接回血，留好晋升的时机。",
+      "stop": "若敌人正在追击或城市/远程能点杀你的残血单位，别让它原地等回血；要么撤出火力范围，要么在掩体里等。千万别让残血攻城单位在前线过夜。",
+      "tools": [
+        "get_units",
+        "advisor_front",
+        "get_unit_targets"
+      ],
+      "refs": [
+        "s3",
+        "s39",
+        "s40"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "war-promotion-flex",
+      "title": "晋升：立即回血但结束回合，合并时保留高经验方的晋升",
+      "topic": "military",
+      "signals": [
+        "晋升",
+        "promotion",
+        "练级",
+        "经验",
+        "回血",
+        "双线晋升"
+      ],
+      "advice": "单位升级后可选两棵树上的晋升，选完通常立刻恢复 50 生命、结束本回合，所以别在敌人射程内点；攒着不选时不再获得新经验，也不要把晋升一直存到过期。单位最高能走到 7 个晋升（8 级）。同兵种合成军团/集团军时保留经验最高者的晋升；若两个单位的晋升路线正好互补，合成后能同时拥有两边的晋升（相当于多拿一条树），因此先让老兵带新兵或两线各练一个再合。",
+      "stop": "如果当前回合必须继续输出/逃跑，先别点晋升；但若下一回合就要挨打且正好能靠晋升回血活下来，就选安全位置点。残血 0 晋升的单位不要放在会被秒的格子里赌升级。",
+      "tools": [
+        "get_unit_promotions",
+        "get_unit_targets",
+        "get_units"
+      ],
+      "refs": [
+        "s17",
+        "s43",
+        "s16"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "war-corps-army-merge",
+      "title": "军团/集团军：两三个同兵种叠成高级单位，但 HP 不翻倍",
+      "topic": "military",
+      "signals": [
+        "军团",
+        "集团军",
+        "corps",
+        "army",
+        "合成",
+        "编队",
+        "多兵团"
+      ],
+      "advice": "民族主义后可将 2 个同兵种单位合并为军团/舰队，约 +10 战斗力；动员后 3 个合并为集团军/无敌舰队，约 +17 战斗力（相对单个）。收益是占用格子少、每单位享受一次大将军/晋升加成、战力高；代价是合并不可逆、生命值仍是 100 而不是三份，金币维护为 1.5×/2×，但战略资源维护仍只按一个单位算，因此适合把老兵和两线晋升的兵合并。",
+      "stop": "若你正在敌境被分割包围、需要多点占城/护炮，就不要把能独当一面的单位过早合成一个鸡蛋篮子；刚升级完且残血的两个单位不要立即合，它会按平均/继承血量让你失去可用战力。",
+      "tools": [
+        "get_units",
+        "get_tech_civics",
+        "get_unit_targets"
+      ],
+      "refs": [
+        "s16",
+        "s39",
+        "s40"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "war-great-general-aura",
+      "title": "大将军：2格内同时代陆战单位 +5 战力 +1 移动",
+      "topic": "military",
+      "signals": [
+        "大将军",
+        "great general",
+        "光环",
+        "+5",
+        "移动力",
+        "退休"
+      ],
+      "advice": "大将军给 2 格内、属于同代或下一代的己方陆战单位 +5 CS 和 +1 移动；远古一阶单位（勇士、投石兵、侦察兵、矛兵等）吃不到这一被动，别把大将军浪费在纯远古兵上。+1 移动还让攻城单位可以本回合移入射程后立刻开火，是破城爆发关键；大将军对晚它两个时代的单位失效，过期就退休拿遗礼。",
+      "stop": "若你的主力已经是重骑/远程/空军而非受加成的陆战兵，或目标城市在你 2 格光环外，别把大将军当普通单位往城里送；先让光环覆盖到攻城器械再进。",
+      "tools": [
+        "get_great_people",
+        "get_units",
+        "get_unit_reach"
+      ],
+      "refs": [
+        "s18",
+        "s39"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "war-zoc-screening",
+      "title": "区域控制：卡住路口，别让敌人穿过去",
+      "topic": "military",
+      "signals": [
+        "区域控制",
+        "zoc",
+        "卡位",
+        "护炮",
+        "穿插",
+        "拦截"
+      ],
+      "advice": "进入敌方 ZOC 的单位本回合不能再移动，但可原地攻击；近战、反骑、轻/重骑、侦察兵和可防御区域（城中心、营地）都会施加 ZOC，骑兵类、空中和海军袭击者等可无视 ZOC。用便宜的近战/反骑在狭窄地形或城市周围组成屏障，把敌方骑兵和工程单位挡在射手外；反过来，你的骑兵要绕过 ZOC，或者先把对方屏障用远程点掉再进。 Cavalry cannot exert ZOC on water tiles; ships exert on water.",
+      "stop": "如果为了卡 ZOC 把单薄的近战扔在敌城+远程的交叉火力里，敌军直接打死卡位兵就能穿过；先确认卡位兵有支援/驻扎加成，必要时后退一格。",
+      "tools": [
+        "get_unit_reach",
+        "get_map_area",
+        "advisor_front"
+      ],
+      "refs": [
+        "s15",
+        "s3"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "war-unit-class-counters",
+      "title": "兵种克制修正是直接加战力，不靠感觉",
+      "topic": "military",
+      "signals": [
+        "兵种克制",
+        "长枪兵",
+        "反骑",
+        "远程惩罚",
+        "攻击城市",
+        "兵种"
+      ],
+      "advice": "近战打反骑 +5 CS；反骑打轻骑/重骑/骑射 +10 CS；陆地远程攻击城市/区域防御和海军 -17 RS；轰击类（投石/投石车/大炮等）攻击陆地单位 -17。系统会把这些直接算进战力差，所以别拿弓手硬啃城墙，也别用攻城炮去追着步兵跑。反骑是希腊/斯基泰骑兵和我们自己骑兵的克星，也是蛮族马寨的答案。",
+      "stop": "若对面反骑密密麻麻，就不要把骑兵当破阵主力；先用远程/步兵清反骑，或绕开去拆后排。反之，对面没反骑时不要浪费产能出长枪。",
+      "tools": [
+        "get_unit_targets",
+        "get_units",
+        "advisor_front"
+      ],
+      "refs": [
+        "s3",
+        "s39",
+        "s34",
+        "s49"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "war-siege-move-fire",
+      "title": "攻城单位不能同回合移动并开火，除非有额外移动/晋升",
+      "topic": "military",
+      "signals": [
+        "攻城单位",
+        "移动攻击",
+        "大炮",
+        "投石车",
+        "set up",
+        "expert crew"
+      ],
+      "advice": "投石车、石弩、大炮、火箭炮等攻城单位通常移入射程后当回合不能再射击；但若大将军或补给车队让其在回合开始时 +1 移动，或练出 Expert Crew 晋升，就能挪位即开火。没有爆发手段时，提前一回合站到城外安全格、让近战在旁保护；它们的近战防御差，被骑兵/反骑贴脸会很惨。",
+      "stop": "若地形让你必须穿过城市射程两回合才能就位，而对方远程+驻军能在这期间磨死你，别强行架炮；先清守军或换一侧/等能一回合进入射程的移动加成。",
+      "tools": [
+        "get_unit_targets",
+        "get_unit_reach",
+        "get_unit_promotions"
+      ],
+      "refs": [
+        "s12",
+        "s3",
+        "s18",
+        "s39"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "war-siege-tower-gs",
+      "title": "GS 攻城塔：只让近战/反骑爬过远古与中世纪城墙",
+      "topic": "military",
+      "signals": [
+        "攻城塔",
+        "siege tower",
+        "翻墙",
+        "无视城墙",
+        "风云变幻"
+      ],
+      "advice": "GS 的攻城塔由机械解锁，贴到目标城市旁后，近战和抗骑兵单位攻击该城时可以无视城墙，直接打城市本体（伤害不增加，只是绕过城墙减伤）；只对远古城墙和中世纪城墙有效。适合配披甲战士/剑士等这一代近战在文艺复兴城墙出现前快速落城。带一座就能给所有符合条件的近战提供效果，把剩余产能留给兵。",
+      "stop": "若目标已有文艺复兴城墙或更高级防御，攻城塔完全失效； Civil Engineering 后也不能再造。这时不要再补塔，换成投石车/大炮等轰击单位先破墙。也别指望骑射/骑兵吃到塔的效果。",
+      "tools": [
+        "get_siege_panel",
+        "get_units",
+        "get_unit_targets"
+      ],
+      "refs": [
+        "s9",
+        "s8",
+        "s41"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "war-siege-tower-old",
+      "title": "旧规则（Vanilla/RF）的攻城塔连骑兵都能带",
+      "topic": "military",
+      "signals": [
+        "旧版攻城塔",
+        "vanilla siege tower",
+        "rise and fall",
+        "重骑翻墙",
+        "骑兵无视城墙"
+      ],
+      "advice": "在原版和资料片《迭起兴衰》中，攻城塔影响所有发动近战攻击的陆地兵种（近战、抗骑、重骑、轻骑），相邻目标城市时都可以无视城墙直接打城市；同样对 Urban Defenses 无效。所以旧攻略里“重骑巡洋/骑士带塔翻城”是成立的，但不要把这条套到 Gathering Storm。",
+      "stop": "在 GS 规则下不要按本卡配兵：GS 的塔只帮助近战与抗骑，且只对远古/中世纪城墙有效。若你玩旧规则，对手已有 Urban Defenses 时塔也失效。",
+      "tools": [
+        "get_enabled_game_modes",
+        "get_units",
+        "get_siege_panel"
+      ],
+      "refs": [
+        "s9"
+      ],
+      "rules": "Vanilla/RF"
+    },
+    {
+      "id": "war-battering-ram-gs",
+      "title": "GS 破城锤：只对远古城墙，让近战/反骑全额破墙",
+      "topic": "military",
+      "signals": [
+        "破城锤",
+        "battering ram",
+        "撞墙",
+        "全额破墙",
+        "远古城墙"
+      ],
+      "advice": "GS 破城锤由石工术解锁，贴到有防御的区域旁后，让近战和抗骑兵对城墙造成全额伤害（移除 -85% 的墙减免），不会直接绕过城墙；必须先砸穿墙，城市才会吃满伤害。只对远古城墙有效，遇到中世纪墙就失效；Civil Engineering 后不能新造。旧版可升级为 Medic，GS 可升级为攻城塔；如果当前没有更高级墙，一把锤子配三四个近战是前期最快的破墙方式。",
+      "stop": "一旦对手已换中世纪城墙，或你手里主力是骑兵，就立刻停造破城锤——GS 下它对他们都没用。墙破后也别把锤子留在城里送死，撤退或升级。",
+      "tools": [
+        "get_siege_panel",
+        "get_units",
+        "get_unit_targets"
+      ],
+      "refs": [
+        "s10",
+        "s8",
+        "s41"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "war-battering-ram-old",
+      "title": "旧规则（Vanilla/RF）破城锤：所有近战都吃，但怕 Urban Defenses",
+      "topic": "military",
+      "signals": [
+        "旧版破城锤",
+        "vanilla ram",
+        "所有近战",
+        "urban defenses"
+      ],
+      "advice": "原版/《迭起兴衰》的破城锤使相邻有防御区域处所有近战攻击对城墙造成全额伤害，且对 Urban Defenses 无效；研发 Civil Engineering 后停产，并可升级为 Medic。旧版骑兵/重骑也属于可享受的“近战攻击”范畴，因此旧式骑脸拆墙可以成立，但仍要先打空城墙。",
+      "stop": "GS 下这条不适用：GS 破城锤只对远古墙且只惠及近战/抗骑。若目标有 Urban Defenses（旧版钢科技后），别带锤子硬上。",
+      "tools": [
+        "get_enabled_game_modes",
+        "get_units",
+        "get_siege_panel"
+      ],
+      "refs": [
+        "s10"
+      ],
+      "rules": "Vanilla/RF"
+    },
+    {
+      "id": "war-cavalry-no-siege-support-gs",
+      "title": "GS 里骑兵吃不到破城锤/攻城塔援护，别用过时套路冲墙",
+      "topic": "military",
+      "signals": [
+        "骑兵攻墙",
+        "骑士",
+        "重骑",
+        "轻骑",
+        "过时攻略",
+        "无法破墙"
+      ],
+      "advice": "GS 的破城锤和攻城塔明确只惠及近战和抗骑兵单位，骑兵（轻骑、重骑、骑射）不吃。哪怕你把塔/锤贴在城边，骑兵仍以 15% 的墙伤害比例撞墙。骑兵的正确活是清野战部队、绕后截攻城/远程、占平民、掠夺、追残血；落城交给带支援的近战，或者直接用科技代差和近战/轰击单位压。旧版“骑士带塔翻墙”只属于 Vanilla/RF。",
+      "stop": "如果侦察发现目标已有中世纪以上城墙而你没有带支援的近战/投石车，取消纯骑兵攻势；等轰击单位或换带锤的近战来。别把精锐骑士浪费在撞墙上。",
+      "tools": [
+        "get_enabled_game_modes",
+        "get_units",
+        "get_siege_panel",
+        "get_unit_targets"
+      ],
+      "refs": [
+        "s7",
+        "s9",
+        "s10",
+        "s41"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "war-wall-damage-types",
+      "title": "城墙减伤：近战只打15%，远程50%，只有轰击类打满",
+      "topic": "military",
+      "signals": [
+        "城墙减伤",
+        "墙血",
+        "轰击",
+        "bombard",
+        "破墙效率"
+      ],
+      "advice": "城墙是独立护甲层：近战/抗骑/骑兵/侦察类攻击城墙只有 15% 伤害（-85%），远程类（含弓弩、空军战斗机、骑射）只有 50%，只有 Bombard 类（投石车、石弩、大炮、战列舰、轰炸机等）可以打出全额。海军远程/袭击者打城市不吃 -17 但照样吃墙减伤。因此面对有墙城市，先让轰击类磨墙；破城锤/攻城塔只是让符合条件的近战绕过/抵消这项惩罚，不是直接加伤害。",
+      "stop": "如果手里没有轰击单位、也没有能用的破城锤/塔，别用弓箭和骑兵继续磨墙；每次只掉个位数，等于是送经验。先停手出对墙工具。",
+      "tools": [
+        "get_siege_panel",
+        "get_unit_targets",
+        "get_units"
+      ],
+      "refs": [
+        "s8",
+        "s7"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "war-wall-hp-stages",
+      "title": "墙没破时城市只掉个位数，墙血降到20–30%才吃满伤害",
+      "topic": "military",
+      "signals": [
+        "城墙血量",
+        "破墙阶段",
+        "80%",
+        "50%",
+        "城市内血",
+        "wall hp"
+      ],
+      "advice": "城防先看外墙血条再看城市血条：墙血 80% 以上时城市每次几乎只掉 1 点（社区实测个别攻击只漏 5–10）；墙血掉到约 80%–50% 区间才会少量漏伤；50% 以下漏伤增加；到约 20%–30% 以下才算真正破墙，城市开始吃全额。所以别只看城市血条还满就以为打不动，集中轰击类把墙血一次压到 30% 以下再让近战收尾，避免半途分兵让城市慢慢回血。",
+      "stop": "若你一轮集火后墙血仍在 50% 以上，而你已损失攻城单位/被守军反打，停止添油，先撤出射程恢复或增援；不要在没有破墙能力时让近战进格送死。",
+      "tools": [
+        "get_siege_panel",
+        "get_unit_targets"
+      ],
+      "refs": [
+        "s7",
+        "s8"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "war-urban-defenses",
+      "title": "钢科技后的 Urban Defenses 是城墙机制的终结者",
+      "topic": "military",
+      "signals": [
+        "urban defenses",
+        "现代城防",
+        "钢科技",
+        "400墙",
+        "晚期攻城"
+      ],
+      "advice": "研发钢铁后，所有城市自动获得 Urban Defenses，不用自己造墙，也不再只是简单加城墙血：GS 下相当于 400 点防御层（旧版 200），且破城锤/攻城塔/它们对城墙的特殊效果全部失效。此时想落城，靠大炮/火箭炮加观察气球/无人机、战列舰/导弹巡洋舰、轰炸机等轰炸类从城防射程外磨，或靠领先 1–2 个时代的步兵/装甲直接以巨大战力差碾过；早期“带塔翻墙”思路不能再用。",
+      "stop": "若目标刚进 Urban Defenses，而你仍只有文艺复兴/工业时代近战和投石车且科技不领先，别对它发动征服；先补科研出大炮/轰炸机，或者换打没进钢科技的其他文明。",
+      "tools": [
+        "get_tech_civics",
+        "get_siege_panel",
+        "get_units"
+      ],
+      "refs": [
+        "s7",
+        "s40",
+        "s41"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "war-encampment-district",
+      "title": "军营是第二座小城，别把它的射击当背景音",
+      "topic": "military",
+      "signals": [
+        "军营",
+        "营地",
+        "encampment",
+        "城市防御",
+        "双射击"
+      ],
+      "advice": "军营不能挨着城中心建，但它有约 100 HP、与主城相近的城防和整层外墙；城墙一有就与主城一起获得远程射击，独立开火，敌军必须先清掉它才能踏入其格。打有军营的城市时，它会在你集火主城时从侧翼持续削减你的前排和攻具；通常先用远程/轰炸压掉它，或用少量单位卡住它的出城口，再集火主城。占领后不要把它当空地穿，它会卡移动。",
+      "stop": "若军营位置让你侧翼完全暴露且一时清不掉，不要硬围城；先退到它的射程外，改从没有军营的一侧接近，或先占地拆掉它与主城间的掩护。",
+      "tools": [
+        "get_siege_panel",
+        "get_map_area",
+        "advisor_front"
+      ],
+      "refs": [
+        "s14",
+        "s7"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "war-siege-heal-block",
+      "title": "围城：封死可通行邻格，城市每回合20点回血就会停",
+      "topic": "military",
+      "signals": [
+        "围城",
+        "siege",
+        "断回血",
+        "ZOC包围",
+        "城市回血"
+      ],
+      "advice": "城市和军营正常情况下每回合自动回约 20 HP。当市中心/可防御区域的所有可通行相邻格都被敌军占据、处于敌军 ZOC 下，或本来就不可通行（山/自然奇观等）时，它进入“被围城”状态，不再回血。工事上，用近战/反骑/骑兵等能施加 ZOC 的兵贴着可通行邻格站好，留一支卡住增援来的道路；对靠山靠河的城市尤其容易用少量兵完成围城。",
+      "stop": "如果你的兵力只能站住正面两三个格、侧面仍能走进守军/平民，城市会边掉边回；别用一两个单位做无效磨血，先补到能封口或改打城门外的野战军。被围的反而可能是你——留好退路。",
+      "tools": [
+        "get_siege_panel",
+        "get_map_area",
+        "advisor_front"
+      ],
+      "refs": [
+        "s7",
+        "s8",
+        "s15"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "war-city-ranged-strike",
+      "title": "有墙的城市每回合会远程反击，射程2且受视线遮挡",
+      "topic": "military",
+      "signals": [
+        "城市射击",
+        "城防炮",
+        "city ranged strike",
+        "射程2",
+        "视线",
+        "卡视野"
+      ],
+      "advice": "城市只有建成/获得城墙防御后才有远程攻击，射程 2，强度取你文明造过的最高远程单位（不含空军）；每回合约一次（维克多可额外获得一次）。它受视线规则影响：树林/雨林/丘陵/山能挡住城射，城市坐丘陵则能越障开火。站到它 2 格以外、或用射程 3 的攻城武器/战舰/轰炸机点它，是少掉血的唯一稳定办法；进 2 格内前先查它视线和我们的射程。",
+      "stop": "当城防远程强度高于你攻城单位的耐受、且你无法在其射程外稳定输出时，别把攻城单位停在它 2 格内过夜；退一格到树林/丘陵后，等气球/战舰/晋升射程到位再上。",
+      "tools": [
+        "get_siege_panel",
+        "get_map_area",
+        "get_unit_reach"
+      ],
+      "refs": [
+        "s7",
+        "s11",
+        "s13",
+        "s42"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "war-city-repair-timing",
+      "title": "城市不回外墙血，但停火3回合后会开修墙工程",
+      "topic": "military",
+      "signals": [
+        "修墙",
+        "repair outer defenses",
+        "城墙修复",
+        "停火",
+        "打墙节奏"
+      ],
+      "advice": "市中心/军营的外墙血不会自然恢复，必须由城市生产队列里的 Repair Outer Defenses 项目修；该项目要城市连续 3 回合没挨打才出现，修复约需 1–2 回合，并会恢复远程射击。所以攻城要么每回合都给它压力，要么一口气在它修好前压到破墙；若你停止进攻去分兵，AI 就会开始修墙。城墙受损时也不能升下一级墙，这一点在防守时同样别忽视：被打过的城先修墙再升级。",
+      "stop": "若你已两回合没碰它，且城市仍高墙厚兵，默认下一轮它会完成修墙；要么立刻重新开火压住，要么撤出射程恢复，别在它修好后把残血攻城单位送进新射程。",
+      "tools": [
+        "get_siege_panel",
+        "inspect_city",
+        "get_unit_targets"
+      ],
+      "refs": [
+        "s7",
+        "s8"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "war-capture-city-entry",
+      "title": "城市要由可占城的近战单位踏入才易手",
+      "topic": "military",
+      "signals": [
+        "占城",
+        "conquer city",
+        "最后一击",
+        "捕获城市",
+        "近战"
+      ],
+      "advice": "先把城市外墙和城市内血都打到 0，再由能进入城市格的近战类单位完成占城；远程、攻城（投石车/大炮）和海军远程都打不了最后一击。推进时让近战前排贴城，火力单位负责清墙和守军；进城市格前确认里面没有敌人反扑，因为城市被占后市中心建筑受损、墙要重修、人口会掉，短时间内很脆弱。",
+      "stop": "若所有近战都已残血或阵亡，只剩轰击/弓手在城外，不要把时间花在继续射已 0 血的城市；先回血、等新的近战到达，或让有空气的抗骑/剑士去占。",
+      "tools": [
+        "get_siege_panel",
+        "get_units",
+        "get_unit_targets"
+      ],
+      "refs": [
+        "s7",
+        "s44",
+        "s3"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "war-capture-choices",
+      "title": "占城后选保留、屠城还是解放：三种后果完全不同",
+      "topic": "military",
+      "signals": [
+        "屠城",
+        "解放",
+        "保留城市",
+        "raze",
+        "liberate",
+        "占领"
+      ],
+      "advice": "城破后：保留则立即并入但进入 Occupied，要吃厌战/恶感/忠诚压力；屠城立刻清空城市并产生三倍恶感（原始首都等不能屠，按钮灰掉就别硬找）；若该城原本属于别人，可解放回原主人，大幅冲销 Grievances，解放城邦直接给使者并当宗主。要长期外交就少屠；要速推胜利，占关键首都、避免为烂地城市背治安包袱，必要时屠/还。",
+      "stop": "若城在你手里稳定为负忠诚、又位置孤立且会拖垮全军补给/幸福度，不要一直守；和平谈判中割让或直接按可用的解放/归还选项处理。屠城会毒化后续外交，准备征服胜利并需要停战时慎用。",
+      "tools": [
+        "get_cities",
+        "get_city_states",
+        "get_diplomacy"
+      ],
+      "refs": [
+        "s7",
+        "s31",
+        "s35",
+        "s40"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "war-occupied-city-garrison",
+      "title": "刚打下的城先放一个驻军：抵消占领 -5 忠诚/回合",
+      "topic": "military",
+      "signals": [
+        "刚占城",
+        "占领城市",
+        "驻军",
+        "occupied",
+        "忠诚",
+        "守城"
+      ],
+      "advice": "RF/GS 中新占城市带 Occupied 负面：每回合 -5 忠诚，但只要城里留着一支陆军/驻军就能抵消这一项；同时总督一到位就给该城 +8 忠诚/回合（不用等就任完成），纪念碑 +1，宗教一致 +3。把驻军和总督当占城标配，而不是拿下就立刻把所有兵调走。注意占领本身的产出惩罚仍在，和平后若未通过条约正式割让，城市仍属 Occupied 直到原主人被灭或割让。",
+      "stop": "若一座刚占的城即使有驻军+总督仍掉到 25 以下、且你补不出本地人口/邻近城市，就别继续往它身上堆建筑；要么放掉/还回去，要么把下一座高人口城先拿下减轻外压。",
+      "tools": [
+        "inspect_city",
+        "get_cities",
+        "assign_governor",
+        "get_dramatic_ages_status"
+      ],
+      "refs": [
+        "s7",
+        "s32",
+        "s33"
+      ],
+      "rules": "RF/GS"
+    },
+    {
+      "id": "war-loyalty-conquer-sequence",
+      "title": "连下高人口城，把忠诚压力翻成你的",
+      "topic": "military",
+      "signals": [
+        "忠诚压",
+        "翻城",
+        "连下城",
+        "黄金时代",
+        "黑暗时代",
+        "loyalty flip"
+      ],
+      "advice": "城市对外施压只看 9 格内邻近城市的人口，每个市民按距离衰减 10%；首都额外按 1 人口计；黄金/英雄时代压力 ×1.5，黑暗时代 ×0.5。所以征服时优先打人口最高、离敌核心最近的城市，然后趁热连续拿两三座，新得的城会立刻替你压下一座；自己黄金而对手黑暗是最好窗口。新占城留驻军、派总督、建纪念碑，能明显缩短反叛倒计时。",
+      "stop": "若目标周围敌方大城全是高人口而你在附近没有自己的城市/驻军，你占下后每回合忠诚净掉几十，又来不及连拿下一座，就别贪这座；先拿下能连接本土的走廊，或等自己时代/宜居度变好再来。",
+      "tools": [
+        "get_dramatic_ages_status",
+        "get_cities",
+        "advisor_campaign",
+        "inspect_city"
+      ],
+      "refs": [
+        "s32",
+        "s33"
+      ],
+      "rules": "RF/GS"
+    },
+    {
+      "id": "war-governor-victor",
+      "title": "维克多：守城与刚占城的最稳总督",
+      "topic": "military",
+      "signals": [
+        "维克多",
+        "总督",
+        "victor",
+        "守城",
+        " garrison commander",
+        "防线总督"
+      ],
+      "advice": "维克多是纯防御总督：正式就任后给所在城 +5 城防（维克多需 3 回合建立），但总督的 +8 忠诚在指派到城的瞬间就生效，不用等正式就任。升级可选 Garrison Commander（9 格内所有己方城市 +4 忠诚）、Defense Logistics（所在城无法被围城，打断围城锁回血）、Embrasure（额外一次城市远程攻击机会）。新占城、敌方重兵压境的边界城优先给他；同一条路线上的城可用他的光环互保。",
+      "stop": "不要给一座你这回合就守不住、又没有驻军拖延的城派维克多；总督被夺/被中立化后调任要冷却，会同时失去两处防御。若你想的是进攻加成，选别的总督。",
+      "tools": [
+        "get_governors",
+        "assign_governor",
+        "inspect_city",
+        "get_cities"
+      ],
+      "refs": [
+        "s7",
+        "s32",
+        "s36",
+        "s38"
+      ],
+      "rules": "RF/GS"
+    },
+    {
+      "id": "war-pillage-improvements",
+      "title": "掠地：3移动力换产出、无恶感，还能回血",
+      "topic": "military",
+      "signals": [
+        "掠夺",
+        "掠地",
+        "pillage",
+        "刮地",
+        "以战养战",
+        "raid"
+      ],
+      "advice": "军事单位踩在改良上可掠夺，花 3 移动力（不足 3 则用全部），只要还有剩余移动力就可以继续行动；掠夺改良一般给金币/信仰/回复（GS 后移除了科技文化，科技文化主要来自区域），并让对方失去该改良产出直到工人修回。挂 Raid 政策卡可把掠夺改良/区域的产出翻倍。骑兵/高机动单位最适合反复刮地，掠夺不产生 Grievances，是拖垮 AI 经济又不太伤外交的手段。",
+      "stop": "若轻骑/掠兵深入后被城市+军营的交叉射程或对方反骑锁住退路，不要为了多刮一块地停下；要保证掠夺后还有移动力撤到不可见/射程外。对方若有大量城墙和空地，优先刮镇子外的高价值改良与商路，别停在城下。",
+      "tools": [
+        "get_unit_reach",
+        "get_unit_targets",
+        "get_map_area"
+      ],
+      "refs": [
+        "s26",
+        "s3",
+        "s25",
+        "s40"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "war-pillage-districts",
+      "title": "拆区域要一层层拆：先拆建筑，再让整个区域停摆",
+      "topic": "military",
+      "signals": [
+        "拆区域",
+        "掠夺区域",
+        "pillage district",
+        "学院",
+        "商业区",
+        "断产能"
+      ],
+      "advice": "无驻军的区域可以被掠夺：每掠夺一次只打坏该区域里一栋建筑（从最高级开始），该建筑当回合即失效；把建筑全拆完后再掠夺才会让区域本体停摆。拆学院断科技、拆商业/港口断金币、拆娱乐/社区断宜居与住房，比单纯屠城更狠且不涨恶感。部分区域/改良掠夺还能给 50 HP 回复，所以残血单位可以靠拆农场/娱乐区回血；被拆区域修回要花原造价约 25% 的产能。",
+      "stop": "如果对方城里驻有单位、或区域在城防火力内，别让脆皮单位为了拆一栋楼白送；先用远程/骑射压守军再拆。为了拆区域而让主力滞留敌后超过补给窗口，不如回防/继续向首都推进。",
+      "tools": [
+        "get_unit_targets",
+        "get_unit_reach",
+        "get_map_area"
+      ],
+      "refs": [
+        "s26",
+        "s3",
+        "s25",
+        "s40"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "war-strategic-resource-shortage",
+      "title": "战略资源断供会全军掉战力：开战前先看每回合维护",
+      "topic": "military",
+      "signals": [
+        "战略资源",
+        "石油",
+        "硝石",
+        "煤",
+        "资源短缺",
+        "supply",
+        "maintenance"
+      ],
+      "advice": "GS 里晚期兵种（火枪/大炮/坦克/战列舰/飞机等）按回合消耗战略资源；库存与每回合净供给为负时，每有 1 个单位这回合没拿到维护，所有相关单位就 -1 战力，最多 -20，连防御方也会一起变软。发动 timing attack 前先确认硝石/煤/石油/铝的每回合产出和库存能不能覆盖整支军队，以及升级后新增的维护；缺资源时先抢/交易/改良矿藏，或只把资源集中给前排核心。",
+      "stop": "若开战后资源净产出为负且库存撑不到预计破城回合，不要继续造/升级耗该资源的兵；停下攻势，改打能拿资源点的城市或先求和。千万别把没有补给的坦克/大炮停在敌城下。",
+      "tools": [
+        "get_empire_resources",
+        "get_units",
+        "get_tech_civics"
+      ],
+      "refs": [
+        "s3",
+        "s39",
+        "s40"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "war-gold-upkeep",
+      "title": "金币就是战争燃料：别让 Army 的维护费拖垮国库",
+      "topic": "military",
+      "signals": [
+        "军费",
+        "金币",
+        "维护费",
+        "upkeep",
+        "破产",
+        "upgrade"
+      ],
+      "advice": "军队每回合吃金币维护，升级兵种也要整笔金币；社区建议征服玩法常驻减维护政策卡，攒在升级前挂减升级费卡，并把多余奢侈品/战略资源卖给 AI 换现金。合并军团/集团军金币维护升到 1.5×/2×，但每回合战略资源只算一个单位，所以省钱要看库存；不要造一堆过时兵白吃维护，把老兵升级/合并更划算。",
+      "stop": "若金币每回合转负、或战略资源库存见底导致掉战力，立刻停造新兵/升级，先解散或不再补低价值单位，必要时卖奢侈/求和解。别在用光金币后再靠借债打仗。",
+      "tools": [
+        "get_game_overview",
+        "get_empire_resources",
+        "advisor_turn"
+      ],
+      "refs": [
+        "s39",
+        "s40",
+        "s16",
+        "s38"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "war-combined-arms",
+      "title": "标准野战编组：近战顶线，远程清兵，反骑护炮，骑扰后",
+      "topic": "military",
+      "signals": [
+        "配兵",
+        "组合",
+        "多兵种",
+        "混编",
+        "编队",
+        "combined arms"
+      ],
+      "advice": "AI 会造大量反骑和远程，单一天团容易被克制。稳的编组：2–3 个近战负责顶伤害并最终占城，3–4 个远程清守军，1–2 个反骑护侧翼防对方骑兵，2–3 个攻城/轰击破墙，骑兵绕后杀攻城/掠地/追残兵。中期“披甲战士+攻城塔+弩手/投石车”是社区公认窗口；若对面重骑多，枪兵不能省。推进时先让近战和支援到位，别让攻城单位单独前出。",
+      "stop": "若侦察发现对方主力是克制你某一大类的兵种（如纯反骑对你全骑，或丘陵森林里的反骑+远程），不要在城外换编组硬上；先回城补克制兵、换突破方向或等科技升级。",
+      "tools": [
+        "advisor_front",
+        "advisor_campaign",
+        "get_units"
+      ],
+      "refs": [
+        "s39",
+        "s40",
+        "s41"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "war-cavalry-role",
+      "title": "轻骑/重骑：清野、掠地、截炮，但 GS 下别撞墙",
+      "topic": "military",
+      "signals": [
+        "骑兵",
+        "轻骑",
+        "重骑",
+        "骑士",
+        "cavalry",
+        "harass"
+      ],
+      "advice": "骑兵移动高、能无视 ZOC，适合绕侧、清敌方工人/商队、掠地、追击败退远程和攻城；重骑基础战力高，能扛一定远程，并在晋升后有机会一回合打两次，是野战主力。但它们有两大忌：反骑 +10 战力克制；GS 下破城锤/攻城塔都不惠及骑兵，有墙城市要靠别人破。重骑冲阵前先清或绕开对方反骑；轻骑优先刮地，别拿来啃有驻扎的近战。",
+      "stop": "目标城市已有中世纪以上墙、或周围有枪兵/反骑方阵且你无法在两回合内点掉它们时，骑士要先去野外赚战果或转掠地，不要在墙下耗血。若骑兵深入后 ZOC 卡位/道路被断，及时撤，别全送。",
+      "tools": [
+        "get_unit_targets",
+        "get_unit_reach",
+        "advisor_front"
+      ],
+      "refs": [
+        "s7",
+        "s9",
+        "s41",
+        "s3"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "war-anti-cav-role",
+      "title": "反骑兵：被近战克，却是骑兵天敌和攻城保镖",
+      "topic": "military",
+      "signals": [
+        "反骑",
+        "长枪",
+        "枪兵",
+        "spearman",
+        "pikeman",
+        "anti-cavalry"
+      ],
+      "advice": "反骑兵对轻骑/重骑/骑射 +10 战力，近战打它 +5，所以是守家、护炮、卡骑兵冲锋的专用屏障。GS 下破城锤/攻城塔的翻墙/破墙效果同样惠及反骑，因此枪兵也能在支援下参与占城（旧式“枪兵不能攻城”的说法不准确）；但它们单挑近战吃亏，别拿纯反骑去硬冲剑士/披甲。",
+      "stop": "不要用大量反骑当机动预备队；它们移动低，追不上轻骑也追不上退却的敌人。对方不出骑兵或已经清完骑兵后，转产近战/远程更划算。",
+      "tools": [
+        "get_unit_targets",
+        "get_units",
+        "advisor_front"
+      ],
+      "refs": [
+        "s3",
+        "s10",
+        "s34"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "war-tech-lead-breach",
+      "title": "科技代差能硬破墙，但不是无视城墙",
+      "topic": "military",
+      "signals": [
+        "科技领先",
+        "代差",
+        "硬破墙",
+        "无视城防",
+        "力差"
+      ],
+      "advice": "当你的主力比对手高 1–2 个时代，最终战力差可能大到让高 CS 步兵顶着 15% 的墙伤修正也把墙磨穿，这就是社区说的“力差足够大可以无视城墙”。但这只是输出效率高，不是取消墙层；进入 Urban Defenses 后，没有轰击类/空军只靠同时代步兵硬吃通常会慢到亏本。先升级到当前代主力、凑大将军和支援，再判断能不能靠力差省掉攻城械。",
+      "stop": "若你打了两三回合墙血几乎不动、每次只掉个位数，别继续拿步兵换血；撤出射程，补大炮/气球或等下一代兵。面对刚进钢科技的城，直接改目标更稳。",
+      "tools": [
+        "get_tech_civics",
+        "get_siege_panel",
+        "get_unit_targets"
+      ],
+      "refs": [
+        "s7",
+        "s40",
+        "s41"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "war-man-at-arms-window",
+      "title": "中世纪发力点：披甲战士+攻城塔+弩手/投石车",
+      "topic": "military",
+      "signals": [
+        "披甲战士",
+        "man at arms",
+        "中世纪",
+        "长剑",
+        "攻城塔窗口",
+        "十字弓"
+      ],
+      "advice": "社区常把“披甲战士成形 + 工程机械出攻城塔 + 弩手/投石车”当成 GS 中期最顺的一波。提前把剑士练级/留低阶兵，解锁后一回合内升级；攻城塔让这些近战无视远古/中世纪墙直接打城市，弩手清守军与反骑，投石车则压墙/营。关键是在对方普遍升文艺复兴墙前动手，因为塔只克远古和中世纪墙。",
+      "stop": "若你侦察到对手已经普及文艺复兴墙、或自己没带够近战只剩攻城械，这波就过期了；别硬送，转大炮/轰炸机或打还没升级墙的邻居。",
+      "tools": [
+        "get_tech_civics",
+        "get_units",
+        "get_siege_panel"
+      ],
+      "refs": [
+        "s39",
+        "s40",
+        "s41"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "war-knight-window",
+      "title": "骑士/重骑的发力窗口：趁反骑没成军，但别用来撞墙",
+      "topic": "military",
+      "signals": [
+        "骑士",
+        "马镫",
+        "重骑窗口",
+        "knight rush",
+        "中世纪骑兵"
+      ],
+      "advice": "马镫后升级/新造的骑士以高机动和高基础战力成为野战核心：优先碾碎敌方弓箭、投石和落单单位，再用几个骑士的力差压没墙或墙薄的城市。但 GS 下骑士不吃破城锤/攻城塔，遇到已升级的城墙要交给近战+支援或轰击，自己切后排。提前留重骑兵升级线，并把家门口反骑清掉。",
+      "stop": "对面反骑（枪兵/长枪）成群、弩手已蹲城，或目标已起中世纪/文艺复兴墙时，不要把全部骑士往城市送；转去掠夺/清野，等攻城械或转科技。",
+      "tools": [
+        "get_tech_civics",
+        "get_units",
+        "get_unit_targets"
+      ],
+      "refs": [
+        "s39",
+        "s40",
+        "s41",
+        "s7"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "war-artillery-balloon",
+      "title": "大炮+观察气球：3格射程在城墙射程外磨城",
+      "topic": "military",
+      "signals": [
+        "大炮",
+        "观察气球",
+        "artillery",
+        "射程3",
+        "无伤攻城",
+        "气球"
+      ],
+      "advice": "观察气球给相邻的 Bombard 类（投石车、石弩、大炮、火箭炮）射程 +1 且自身视野好、能越过部分地形；多只气球/无人机不叠加，仍是 +1。给大炮配一只气球，射程从 2 变 3，正好在城防 2 格射程外开火，城市不能反击；这是现代攻城最稳的“站在城外拆墙”。气球和炮都要有前排保护，气球不要飞/走到敌骑和飞机能点掉的位置。",
+      "stop": "若你没有气球/无人机、或气球还没就位就让大炮进入 2 格，等于白挨城射；若敌方战斗机/轻骑能绕后，先清威胁再架炮。城市若也有 3 格拉不到的区域，别把大炮停中间。",
+      "tools": [
+        "get_units",
+        "get_unit_reach",
+        "get_siege_panel"
+      ],
+      "refs": [
+        "s11",
+        "s13",
+        "s7",
+        "s41",
+        "s40"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "war-bomber-role",
+      "title": "轰炸机是攻城锤的空中版：打城市/海军/区域，不擅打野战",
+      "topic": "military",
+      "signals": [
+        "轰炸机",
+        "bomber",
+        "空袭",
+        "轰炸",
+        "战略轰炸",
+        "空军"
+      ],
+      "advice": "轰炸机（Bomber/Jet Bomber）属于轰炸类，对城市、区域和海军伤害高，对普通陆地单位伤害较低；在机场/航母上待命，从作战半径内攻击，不能巡逻拦截。它可做战略轰炸：当目标不是被陆地单位占据的区域/改良时，可直接拆建筑或改良（效果等同掠夺但不拿收益），但出击后生命必须保持 50% 以上。轰炸机怕战斗机拦截和防空炮/防空军舰，出动前先压制或护航；靠前建 Aerodrome/机场（军事工程师）才能把半径伸到敌国。",
+      "stop": "一旦敌方战斗机在你目标上空巡逻或还有 Mobile SAM/防空舰，别让轰炸机无护航硬闯；若单程基地太远进不了半径，先拿航母/前指机场，否则造了也够不到。",
+      "tools": [
+        "get_units",
+        "get_unit_targets",
+        "get_siege_panel",
+        "get_unit_reach"
+      ],
+      "refs": [
+        "s19",
+        "s21",
+        "s22",
+        "s40"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "war-air-bases-capacity",
+      "title": "飞机必须有机库：城中心1格、航空港8、机场3、航母2",
+      "topic": "military",
+      "signals": [
+        "空军基地",
+        "航空港",
+        "aerodrome",
+        "机场",
+        "airstrip",
+        "飞机容量",
+        "轰炸机部署"
+      ],
+      "advice": "飞机不能像陆军满地图走，只能驻扎在航空港（Aerodrome，最多约 8 个机位）、军事工程师修的机场（Airstrip，3 个）、航母（初始 2，可晋升增加）或每个城市中心自带的 1 个机位；在城内造航空港要先有飞行科技并占区域名额。想把空军投送到远方，可让军事工程师在前线占平地修机场，或用航母/盟友开放领空内的基地，飞机转场/出击按机位与作战半径算。",
+      "stop": "如果你还没有航空港或前线机场，不要先把产能砸在飞机上——造出来也没地方停；若现有基地全在敌防空/战斗机范围外够不到目标，先修前指机场/造航母，否则空军零贡献。",
+      "tools": [
+        "get_units",
+        "inspect_city",
+        "get_district_advisor",
+        "get_map_area"
+      ],
+      "refs": [
+        "s20",
+        "s24",
+        "s45",
+        "s46"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "war-fighter-patrol",
+      "title": "战斗机只有升空巡逻（Patrol）才会拦截，停在机场不拦",
+      "topic": "military",
+      "signals": [
+        "战斗机",
+        "巡逻",
+        "patrol",
+        "拦截",
+        "制空",
+        "fighter"
+      ],
+      "advice": "战斗机停在城市/机场/航母时不拦截；要把它们部署到基地 Moves 范围内的格子上进入 Patrol，才会自动拦截进入其 1 格拦截半径的敌机。多架巡逻机同时覆盖时，取最强的一架拦截，其余每架再提供约 +5 支援；战斗机可多次拦截但每次会吃伤害，之后要回基地修。防空任务要提前布好巡逻圈，而不是等看到轰炸机才起飞。",
+      "stop": "若敌机航程覆盖你的机场、而你的战斗机只能在本土巡逻且机场会被装甲/远程威胁，别把战斗机留在最前线被地面打；退到后方机场，或等能抢制空权再推进。",
+      "tools": [
+        "get_units",
+        "get_unit_reach",
+        "advisor_front"
+      ],
+      "refs": [
+        "s23",
+        "s22",
+        "s19"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "war-air-defense-net",
+      "title": "防空网：防空炮、防空舰、巡逻战斗机多层叠加",
+      "topic": "military",
+      "signals": [
+        "防空",
+        "AA",
+        "mobile sam",
+        "防空炮",
+        "防空舰",
+        "战斗机拦截",
+        "air defense"
+      ],
+      "advice": "空军不是无解的：防空炮（Anti-Air Gun）/移动 SAM 等陆军防空会拦截进入范围的飞机，驱逐舰/战列舰/导弹巡洋舰等带防空强度的舰船也会，巡逻战斗机更是一层。拦截发生时，同一拦截类别里最强的单位出手，相邻同类巡逻/防空单位可各给 +5 支援。注意地形防御（丘陵/树林/堡垒）不加成被空袭单位，所以地面部队要靠随行防空车、防空舰和提前布置战斗机巡逻圈；进攻方则应先清防空再上轰炸机。",
+      "stop": "若你的目标上空敌防空密集、又没有能力在 2 回合内点掉防空车/舰，别把轰炸机全压上去送；换方向或先打掉防空单位。地面部队在没有防空时不要在敌轰炸机半径内堆成一团。",
+      "tools": [
+        "advisor_front",
+        "get_units",
+        "get_unit_targets"
+      ],
+      "refs": [
+        "s19",
+        "s22"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "war-carrier-role",
+      "title": "航母是浮动机场，不是战列舰；别让它单独冲",
+      "topic": "military",
+      "signals": [
+        "航母",
+        "aircraft carrier",
+        "舰载机",
+        "海上机场",
+        "制海"
+      ],
+      "advice": "航母（Aircraft Carrier）可载 2 架飞机（晋升可加），GS 下不需要战略资源，自己也能近战并占沿海城市，但近战战力远低于同期战舰；它的价值是把战斗机/轰炸机的作战半径投送到海外。航母最脆弱的是本体：一旦被击沉，机上飞机全损，所以要配护航舰、远离敌战列舰/潜艇/轰炸机，用舰载机在敌人够不到的距离出手。它不能与航母合成编队，靠多艘分工。",
+      "stop": "若海区还有敌方潜艇/战列舰未被清，别把航母前推；没有护航或航母血量被压到一半以下先退。陆地目标在内陆超出舰载机作战半径时，别派航母单独深入，改修前进机场或抢陆基基地。",
+      "tools": [
+        "get_units",
+        "get_map_area",
+        "get_unit_targets"
+      ],
+      "refs": [
+        "s24",
+        "s20",
+        "s19"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "war-naval-ranged-siege",
+      "title": "海上远程：打沿海城市不吃 -17，但拆墙照吃减伤",
+      "topic": "military",
+      "signals": [
+        "海战",
+        "护卫舰",
+        "战列舰",
+        "导弹巡洋舰",
+        "海上攻城",
+        "naval siege"
+      ],
+      "advice": "海军远程（Frigate/Battleship/Missile Cruiser 等）攻击城市不承受陆地远程的 -17 惩罚，但它们仍按远程类吃城墙减伤，并非直接满伤拆墙；优势是射程长（战列舰 3 格可站城防外）和可沿岸机动，能持续轰击。打沿海城通常先用海军远程磨墙/压守军，再由海军近战（Destroyer等）或运上岸的陆军占城；配轰炸机更快。海军远程自己也是潜艇和轰炸机的目标，需要驱逐舰反潜与战斗机掩护。",
+      "stop": "如果一波齐射后墙血不降或对方岸防/空军能持续点掉你的战舰，先撤到射程外，补摧毁/压制防空和反潜再回来；不要用战列舰贴脸挡城防炮。",
+      "tools": [
+        "get_units",
+        "get_siege_panel",
+        "advisor_front"
+      ],
+      "refs": [
+        "s3",
+        "s7",
+        "s4"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "war-naval-melee-capture",
+      "title": "只有海军近战职业能占沿海城市",
+      "topic": "military",
+      "signals": [
+        "海军近战",
+        "占城舰",
+        "destroyer",
+        "caravel",
+        "ironclad",
+        "海上占城"
+      ],
+      "advice": "海军单位中只有近战类（Galley/Caravel/Ironclad/Destroyer）能进入被打破防御的沿海城市并占城；海军远程和袭击者（Privateer/Submarine）都占不了。它们通常还负责船队护航、挡敌方袭击者和最后收人头。海上入侵时先让远程舰/舰载机拆墙清守军，近战舰和陆军登陆艇一起靠近，由近战完成夺城。",
+      "stop": "若城市不靠海、或内陆目标隔着海峡/港口不可直达，海军近战无贡献，别让它们停城下挨港口/岸防射；把活交给陆军。城市墙太厚时先别让近战船吃城射。",
+      "tools": [
+        "get_units",
+        "get_siege_panel",
+        "get_unit_targets"
+      ],
+      "refs": [
+        "s3"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "war-naval-raider",
+      "title": "袭击舰：隐身、海岸掠夺、两次攻击，但占不了城",
+      "topic": "military",
+      "signals": [
+        "私掠船",
+        "潜艇",
+        "核潜艇",
+        "袭击舰",
+        "privateer",
+        "coastal raid",
+        "掠夺海岸"
+      ],
+      "advice": "海军袭击者（Privateer/Submarine/Nuclear Submarine）天然隐身、无视 ZOC、能海岸掠夺，部分晋升后一回合可攻击两次，后期核潜艇还能发射核弹。它们是反舰/破交截杀的刺客：专挑落单战舰、航母、运兵船和沿海改良/区域下手；对城市城墙仍按远程吃减伤，也不能自己占城。行动后尽量停在对方视野外，用其他舰队当佯动。",
+      "stop": "若敌方驱逐舰等反潜舰成群、你的潜艇已暴露或没有退路，别为多刮一块海岸地产停；占领城市交给近战舰/陆军。",
+      "tools": [
+        "get_units",
+        "get_map_area",
+        "get_unit_targets"
+      ],
+      "refs": [
+        "s3",
+        "s7"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "war-embark-escort",
+      "title": "渡海登陆：上岸前-10攻，运输船不能还手",
+      "topic": "military",
+      "signals": [
+        "登陆",
+        "渡海",
+        "两栖攻击",
+        "embarked",
+        "海上运输",
+        "护航"
+      ],
+      "advice": "搭载在海上的陆军不能攻击海上的其它陆军，防御时不会反击，而且基础防御强度只按时代给（古典/中世纪约 15，文艺复兴 30，工业 35，现代 50，原子后 55）。从船上直接攻击陆地是两栖攻击，攻击者 -10 CS，除非有 Amphibious 晋升（如近战）。所以渡海要有海军护航和先行火力，海军远程先清岸防/城防，陆军尽量找无人据点上岸再以正常状态进攻；不要用运输船硬冲已有舰队的海域。",
+      "stop": "若制海权还在对方手里、你的护航舰队打不过对方主力，别把整支陆军装船出海；先造海军/抢制海权或等海运线安全，否则一次海战全灭。",
+      "tools": [
+        "get_pathing_estimate",
+        "get_units",
+        "advisor_front",
+        "get_unit_targets"
+      ],
+      "refs": [
+        "s3"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "war-barb-scout-intercept",
+      "title": "蛮族斥候：放它回家就等于签下3–6个单位的袭击波",
+      "topic": "military",
+      "signals": [
+        "蛮族",
+        "蛮族斥候",
+        "野蛮人",
+        "barbarian scout",
+        "侦察兵",
+        "防守"
+      ],
+      "advice": "蛮族前哨会派斥候/战船找城市；斥候一旦发现城市并成功活着回到前哨，前哨会在随后数回合持续爆出 3–6 个单位（随难度提高）的袭击波，直扑该城。最高效的防御不是等兵来，而是在斥候回程路上截杀它：开局留一两个远程/近战在城边，看到斥候进了视野就优先点掉。探图时在首都周围留视野，尤其苔原/雪地边缘的哨站常晚出；若没拦住，立刻转守城、出反骑和远程，别分兵四处追。",
+      "stop": "若斥候已靠近前哨且你追进去要吃前哨守军，不要为杀它把城市守军全拉走；回城防守并清掉来犯波次，之后再回来拔营。",
+      "tools": [
+        "get_map_area",
+        "get_notifications",
+        "advisor_front",
+        "get_units"
+      ],
+      "refs": [
+        "s34",
+        "s40"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "war-barb-camp-clear",
+      "title": "清蛮族前哨：先清守军，再让陆地单位踩进营地",
+      "topic": "military",
+      "signals": [
+        "清哨站",
+        "蛮营",
+        "barbarian outpost",
+        "围剿",
+        "清理营地",
+        "扫荡"
+      ],
+      "advice": "前哨通常由一名驻扎的反骑类守军（矛兵/长枪等）和一个会乱跑的斥候组成；先集火打死守军，再让任一陆地单位（或海军袭击者海岸突袭）进入营地格即可清掉，拿金币、时代分，并永久断掉该点刷兵。前哨清掉后，同属该营的残余蛮兵会变得非常激进、见谁打谁，所以清营前先确保自己能接住残兵或家里有防守。开局用勇士+投石/弓手两三轮可清近处营地。",
+      "stop": "若守军已是当前时代精锐（如长枪/铁剑）而你还只有几个远古兵，别单个去送；回家出克制兵/等升级，先守住城市。最该优先清的是离首都近、已有斥候转悠的营地。",
+      "tools": [
+        "get_map_area",
+        "get_units",
+        "get_unit_targets"
+      ],
+      "refs": [
+        "s34",
+        "s40"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "war-barb-cav-naval",
+      "title": "马寨和海盗寨：一个用长枪扎，一个用护航舰清",
+      "topic": "military",
+      "signals": [
+        "马寨",
+        "骑兵蛮族",
+        "海盗寨",
+        "蛮族海军",
+        "四段帆船",
+        "horse camp",
+        "naval camp"
+      ],
+      "advice": "靠马的蛮族前哨会出高移动的骑兵/骑射，普通步兵追不上，反骑（矛兵/长枪）对它们有 +10 战力，是对策；发现马寨优先升反骑、清掉再往外发展。海岸/小岛上的海军前哨会刷四段帆船等战船，沿岸掠夺、打登陆队；如果你还没海军，可以暂时不主动去打，先造海军/远程守岸，等有 3 艘左右桨帆/四段或足够远程再集火，别单船冲群舰。",
+      "stop": "海军不够时别为了拔一个孤岛海盗营把船一艘艘填进去；先清掉能威胁你海岸的近处船只、守住登陆点，等能一次带够舰队再端营。",
+      "tools": [
+        "get_map_area",
+        "get_units",
+        "get_unit_targets"
+      ],
+      "refs": [
+        "s34",
+        "s40"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "war-defensive-line",
+      "title": "防守反击：把城防当第三个队友",
+      "topic": "military",
+      "signals": [
+        "防守",
+        "守城",
+        "反击",
+        "堡垒",
+        "阵地",
+        "劣势"
+      ],
+      "advice": "当对方兵多或你科技没领先时，别出城对攻：退到城墙/军营射程内，前排上丘陵树林+驻扎，反骑贴城防侧，远程放二线，让城市和营地每回合白嫖射击；军事工程师在路口丘陵修 Fort，占位单位直接拿 +4 CS 且算两回合工事，常在门口多撑一轮。等对方攻城单位/前排被磨残，再用骑兵/预备队截杀它落单的炮和补给；守方在自己领土交战厌战倍率也更低。",
+      "stop": "若对方已经把你的可通行邻格全封成围城，城市不能回血且墙即将破，不要继续在城里等死；要么集中突围换掉对方攻城械，要么在更后面的河边/丘陵第二道防线再守。",
+      "tools": [
+        "get_map_area",
+        "advisor_front",
+        "get_siege_panel"
+      ],
+      "refs": [
+        "s40",
+        "s3",
+        "s29",
+        "s39",
+        "s45",
+        "s47"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "war-early-scouting",
+      "title": "开局侦察：10回合内找到第二城与邻居，再决定打谁",
+      "topic": "military",
+      "signals": [
+        "开局",
+        "探图",
+        "侦察",
+        "scout",
+        "第二城",
+        "邻居",
+        "蘑菇"
+      ],
+      "advice": "开局先用勇士+侦察兵沿螺旋线/丘陵探首都周边 6–10 格：优先见城邦（送使者）、踩部落村、发现自然奇观（尤里卡/时代分），并找到 10 回合内能坐的第二城位置和最可能的近邻。看到蛮族营地就标为首要威胁。社区常见的开局分流是纯科技/扩张（侦察+投石+纪念碑）或军事开局（投石+投石+勇士），如果你准备早战，优先出能打的前排而不是先修满内政。",
+      "stop": "若你探到邻居的首都已被丘陵+墙+反骑护着，不要因为“已经出了兵”就硬打；回头坐第二城、清蛮营，等下一个发力科技。",
+      "tools": [
+        "get_map_area",
+        "advisor_expansion",
+        "get_settle_advisor",
+        "get_units"
+      ],
+      "refs": [
+        "s40",
+        "s39",
+        "s38"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "war-science-mix",
+      "title": "征服也要补科研：别打完一家就把自己拖成落后科技",
+      "topic": "military",
+      "signals": [
+        "征服科研",
+        "种田",
+        "科技落后",
+        "平衡",
+        "补学院"
+      ],
+      "advice": "纯爆兵打赢第一波后要立刻补科技：占下来的城往往已有学院/商业区/街道，保留并修复；在自己高产城补 campus、commercial hub，把科技追上时代，下一个 timing window（如大炮/轰炸机）才握得住。反过来，别在开局就把所有产能砸学院，导致解锁关键兵种时手里没有可升级的老兵、也没钱升级。征服目标可成为滚雪球：打仗抢城，再用新城的科研反过来支撑下一轮战争。",
+      "stop": "如果你为了补科研连续十几回合没有任何新兵/升级，而邻居的部队在往你城下集结，先停种田造防御；如果你一直在爆兵但科研已落后一个时代，先停战修学院/商业区，否则下一场会被代差反过来碾。",
+      "tools": [
+        "get_tech_civics",
+        "get_cities",
+        "advisor_turn"
+      ],
+      "refs": [
+        "s39",
+        "s40"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "war-capture-civilians",
+      "title": "骑兵抓工人/移民：比杀兵更痛的经济打击",
+      "topic": "military",
+      "signals": [
+        "抓工人",
+        "抢移民",
+        "俘获平民",
+        "capture civilian",
+        "骑兵",
+        "掠夺"
+      ],
+      "advice": "军事单位只要移动到敌方平民（移民、工人等可俘获者；商人不会被俘，只能掠夺其商路）所在格就能俘获它；平民/支援单位不能反过来俘获，登船的陆军也不能在海里抓人。骑兵有高机动又无视 ZOC，最容易冲进敌后抓落单移民/工人并抢回家当自己的劳动力；俘虏的工人保留正常修改良能力，但技能随你的科技限制。前期抢到一个移民/工人等于省下大把产能。",
+      "stop": "别为了追一个工人把骑兵冲进城市/营地+反骑的包围；若目标后面有枪兵蹲着或敌骑能反包，先撤。后期工人太便宜时，优先拆区域/断矿脉而不是见人就抓。",
+      "tools": [
+        "get_unit_targets",
+        "get_unit_reach",
+        "advisor_front"
+      ],
+      "refs": [
+        "s3",
+        "s40"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "war-encampment-xp",
+      "title": "练级基础设施：军营/兵营让新兵起步更快",
+      "topic": "military",
+      "signals": [
+        "兵营",
+        " barracks",
+        "armory",
+        "军事学院",
+        "经验",
+        "练级"
+      ],
+      "advice": "军营、港口和航空港里的建筑会给在该城生产出的单位额外经验，让他们更快拿到第一批晋升；铁剑/马镫这类升级前的低阶兵先在有兵营的城市出，打完小战斗升到晋升，再升级成高级兵保留晋升。晋升不仅加属性，还能立刻回 50 血，因此老兵比同科技白板兵多一条命。注意打蛮族/自由城市只在 2 级（拿到第一个晋升）以前按正常经验算，之后每场只给 1 点经验，别想靠无限刷蛮营练到满级。",
+      "stop": "若你当前最缺的是成军数和升级金币，不要先为了练级把每座城都塞军营；在关键出兵城造一两个即可。为练级故意拖长战争不值得，厌战和战损会反噬。",
+      "tools": [
+        "get_cities",
+        "get_unit_promotions",
+        "advisor_city"
+      ],
+      "refs": [
+        "s3",
+        "s17",
+        "s40"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "war-supply-convoy",
+      "title": "补给车队：+20相邻回血、+1回合初移动，还能让攻城单位移后开火",
+      "topic": "military",
+      "signals": [
+        "补给",
+        "补给车队",
+        "supply convoy",
+        "军医",
+        "medic",
+        "续航",
+        "回血光环"
+      ],
+      "advice": "现代支援单位 Supply Convoy（由 Medic 升级）给相邻静止单位每回合额外 +20 回复，并让相邻单位在回合开始时 +1 移动力；多个补给车队的 +20 回血不叠加。最重要的战术用法是跟攻城单位编在同一格：+1 移动让投石车/大炮能先移入射程再开火（省一回合），同时让敌境中只有 5 点基础回复的前线也能回血；它也能让舰船在非友方海域回血、给驻扎飞机加速恢复。把车队放在阵型中心，残血单位主动靠过去，别让它上前线被骑兵踩掉。",
+      "stop": "若车队已经暴露在敌方骑兵/空袭范围内，不要为了蹭回复让伤兵和车队一起停在火线上；退回安全格或先清威胁。多个车队同时贴着也不会叠回血，别浪费产能造一队。",
+      "tools": [
+        "get_units",
+        "advisor_front",
+        "get_unit_reach"
+      ],
+      "refs": [
+        "s48",
+        "s3"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "war-ranged-first-finish",
+      "title": "先远程破血、再近战收割：受伤单位会掉战力",
+      "topic": "military",
+      "signals": [
+        "集火",
+        "先远程后近战",
+        "破血",
+        "收割",
+        "弓箭手",
+        "残血掉战力"
+      ],
+      "advice": "同一目标先用远程/轰炸火力削血（远程攻击不吃反击），敌军掉血后最终战力下降，再让近战单位收尾，交换比最好；近战能吃到侧翼+2/个的加成，也可以先让远程把守军打软再让近战破格。打城时同样让攻城/远程先压墙和驻军，最后由能进城的近战落城，别让远程去占最后一格。",
+      "stop": "若远程已经削血但你的近战仍会大亏，或目标城市还有厚墙、进去会被城防火力反杀，不要为收人头把近战送进去；保持距离等下一轮或先清墙。",
+      "tools": [
+        "get_unit_targets",
+        "get_unit_reach",
+        "advisor_front"
+      ],
+      "refs": [
+        "s49",
+        "s3",
+        "s5"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "war-steady-advance",
+      "title": "稳步推进：别让一个残血单位走进AI的集火圈",
+      "topic": "military",
+      "signals": [
+        "稳步推进",
+        "冒进",
+        "送兵",
+        "阵型",
+        "AI集火",
+        "残血撤退"
+      ],
+      "advice": "文明6的战斗更吃兵力和阵型，不要把一个单位单独冲进敌城/敌远程射程：AI会集中攻击最好杀的残血单位，你冲得太前的先头兵往往一回合被集火掉，退回去又浪费两回合。每回合只推进能被支援/侧翼掩护的部队，保持远程在近战后面，残血先退到掩体/驻扎回血；原则是“宁可当前少走一步，也别丢掉整队”。",
+      "stop": "稳步推进不是磨洋工：如果连续几回合没有实际推进、敌方在补墙/加驻军，而你的厌战在涨，就要停止添油，集中兵力打一个突破口或先和谈。",
+      "tools": [
+        "advisor_front",
+        "get_unit_targets",
+        "get_units"
+      ],
+      "refs": [
+        "s49",
+        "s40",
+        "s3"
+      ],
+      "rules": "GS"
+    }
+  ]
+}

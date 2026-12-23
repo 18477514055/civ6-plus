@@ -1,0 +1,1706 @@
+{
+  "sources": {
+    "s1": {
+      "title": "Diplomatic Victory: Earning and Spending Favor | Civilization 6 Planner",
+      "url": "https://civilization6planner.com/en/guides/diplomatic-victory-favor",
+      "lang": "en"
+    },
+    "s2": {
+      "title": "Civ 6: Tips On How To Get A Diplomacy Victory | Game Rant",
+      "url": "https://gamerant.com/civilization-6-diplomacy-victory-game-guide/",
+      "lang": "en"
+    },
+    "s3": {
+      "title": "Diplomatic Favor (Civ6) | Civilization Wiki | Fandom",
+      "url": "https://civilization.fandom.com/wiki/Diplomatic_Favor_(Civ6)",
+      "lang": "en"
+    },
+    "s4": {
+      "title": "World Congress (Civ6) | Civilization Wiki | Fandom",
+      "url": "https://civilization.fandom.com/wiki/World_Congress_(Civ6)",
+      "lang": "en"
+    },
+    "s5": {
+      "title": "Espionage (Civ6) | Civilization Wiki | Fandom",
+      "url": "https://civilization.fandom.com/wiki/Espionage_(Civ6)",
+      "lang": "en"
+    },
+    "s6": {
+      "title": "City-state (Civ6) | Civilization Wiki | Fandom",
+      "url": "https://civilization.fandom.com/wiki/City-state_(Civ6)",
+      "lang": "en"
+    },
+    "s7": {
+      "title": "Trade Route (Civ6) | Civilization Wiki | Fandom",
+      "url": "https://civilization.fandom.com/wiki/Trade_Route_(Civ6)",
+      "lang": "en"
+    },
+    "s8": {
+      "title": "Governor (Civ6) | Civilization Wiki | Fandom",
+      "url": "https://civilization.fandom.com/wiki/Governor_(Civ6)",
+      "lang": "en"
+    },
+    "s9": {
+      "title": "Policy card (Civ6) | Civilization Wiki | Fandom",
+      "url": "https://civilization.fandom.com/wiki/Policy_card_(Civ6)",
+      "lang": "en"
+    },
+    "s10": {
+      "title": "文明6总督怎么用 文明6七位总督能力与派驻策略_18183专区",
+      "url": "https://m.18183.com/gonglue/202606/inq5j0f6.html",
+      "lang": "zh"
+    },
+    "s11": {
+      "title": "文明6政体怎么选 文明6政体与政策卡搭配攻略_18183专区",
+      "url": "https://m.18183.com/gonglue/202606/gpogbi3m.html",
+      "lang": "zh"
+    },
+    "s12": {
+      "title": "文明6怎么提升每回合金币_九游手机游戏",
+      "url": "https://9game.cn/news/12222785.html",
+      "lang": "zh"
+    },
+    "s13": {
+      "title": "文明6贸易介绍_游戏问答_九游手游官网",
+      "url": "https://www.9game.cn/wenda/374629.html",
+      "lang": "zh"
+    },
+    "s14": {
+      "title": "文明6最适合城邦的奇观有什么_九游手机游戏",
+      "url": "https://9game.cn/news/10985308.html",
+      "lang": "zh"
+    },
+    "s15": {
+      "title": "Civilization 6: How to Use Governors | Game Rant",
+      "url": "https://gamerant.com/civilization-6-how-to-use-governors/",
+      "lang": "en"
+    },
+    "s16": {
+      "title": "Magnus (Steward) (Civ6) | Civilization Wiki | Fandom",
+      "url": "https://civilization.fandom.com/wiki/Magnus_(Steward)_(Civ6)",
+      "lang": "en"
+    },
+    "s17": {
+      "title": "Pingala (Educator) (Civ6) | Civilization Wiki | Fandom",
+      "url": "https://civilization.fandom.com/wiki/Pingala_(Educator)_(Civ6)",
+      "lang": "en"
+    },
+    "s18": {
+      "title": "Liang (Surveyor) (Civ6) | Civilization Wiki | Fandom",
+      "url": "https://civilization.fandom.com/wiki/Liang_(Surveyor)_(Civ6)",
+      "lang": "en"
+    },
+    "s19": {
+      "title": "Reyna (Financier) (Civ6) | Civilization Wiki | Fandom",
+      "url": "https://civilization.fandom.com/wiki/Reyna_(Financier)_(Civ6)",
+      "lang": "en"
+    },
+    "s20": {
+      "title": "Amani (Diplomat) (Civ6) | Civilization Wiki | Fandom",
+      "url": "https://civilization.fandom.com/wiki/Amani_(Diplomat)_(Civ6)",
+      "lang": "en"
+    },
+    "s21": {
+      "title": "Victor (Castellan) (Civ6) | Civilization Wiki | Fandom",
+      "url": "https://civilization.fandom.com/wiki/Victor_(Castellan)_(Civ6)",
+      "lang": "en"
+    },
+    "s22": {
+      "title": "Moksha (Cardinal) (Civ6) | Civilization Wiki | Fandom",
+      "url": "https://civilization.fandom.com/wiki/Moksha_(Cardinal)_(Civ6)",
+      "lang": "en"
+    },
+    "s23": {
+      "title": "Aid Request (Civ6) | Civilization Wiki | Fandom",
+      "url": "https://civilization.fandom.com/wiki/Aid_Request_(Civ6)",
+      "lang": "en"
+    },
+    "s24": {
+      "title": "Envoy (Civ6) | Civilization Wiki | Fandom",
+      "url": "https://civilization.fandom.com/wiki/Envoy_(Civ6)",
+      "lang": "en"
+    },
+    "s25": {
+      "title": "Competition (Civ6) | Civilization Wiki | Fandom",
+      "url": "https://civilization.fandom.com/wiki/Competition_(Civ6)",
+      "lang": "en"
+    },
+    "s26": {
+      "title": "Alliance (Civ6) | Civilization Wiki | Fandom",
+      "url": "https://civilization.fandom.com/wiki/Alliance_(Civ6)",
+      "lang": "en"
+    },
+    "s27": {
+      "title": "Government (Civ6) | Civilization Wiki | Fandom",
+      "url": "https://civilization.fandom.com/wiki/Government_(Civ6)",
+      "lang": "en"
+    },
+    "s28": {
+      "title": "Urban Planning (Civ6) | Civilization Wiki | Fandom",
+      "url": "https://civilization.fandom.com/wiki/Urban_Planning_(Civ6)",
+      "lang": "en"
+    },
+    "s29": {
+      "title": "Colonization (Civ6) | Civilization Wiki | Fandom",
+      "url": "https://civilization.fandom.com/wiki/Colonization_(Civ6)",
+      "lang": "en"
+    },
+    "s30": {
+      "title": "Machiavellianism (Civ6) | Civilization Wiki | Fandom",
+      "url": "https://civilization.fandom.com/wiki/Machiavellianism_(Civ6)",
+      "lang": "en"
+    },
+    "s31": {
+      "title": "Non-State Actors (Civ6) | Civilization Wiki | Fandom",
+      "url": "https://civilization.fandom.com/wiki/Non-State_Actors_(Civ6)",
+      "lang": "en"
+    },
+    "s32": {
+      "title": "Merchant Confederation (Civ6) | Civilization Wiki | Fandom",
+      "url": "https://civilization.fandom.com/wiki/Merchant_Confederation_(Civ6)",
+      "lang": "en"
+    },
+    "s33": {
+      "title": "Wisselbanken (Civ6) | Civilization Wiki | Fandom",
+      "url": "https://civilization.fandom.com/wiki/Wisselbanken_(Civ6)",
+      "lang": "en"
+    },
+    "s34": {
+      "title": "Kilwa Kisiwani (Civ6) | Civilization Wiki | Fandom",
+      "url": "https://civilization.fandom.com/wiki/Kilwa_Kisiwani_(Civ6)",
+      "lang": "en"
+    },
+    "s35": {
+      "title": "Apadana (Civ6) | Civilization Wiki | Fandom",
+      "url": "https://civilization.fandom.com/wiki/Apadana_(Civ6)",
+      "lang": "en"
+    },
+    "s36": {
+      "title": "Országház (Civ6) | Civilization Wiki | Fandom",
+      "url": "https://civilization.fandom.com/wiki/Országház_(Civ6)",
+      "lang": "en"
+    },
+    "s37": {
+      "title": "Civilization 6: How to Get Spies and Steal Great Works, Gold, and More | Game Rant",
+      "url": "https://gamerant.com/civilization-6-spies-steal-great-works-gold/",
+      "lang": "en"
+    },
+    "s38": {
+      "title": "Civilization 6: Should You Trade Diplomatic Favor | Game Rant",
+      "url": "https://gamerant.com/civilization-6-diplomatic-favor-sell-trade-ai-should/",
+      "lang": "en"
+    },
+    "s39": {
+      "title": "Civilization 6: How to Become Suzerain and What It Does | Game Rant",
+      "url": "https://gamerant.com/civilization-6-suzerain/",
+      "lang": "en"
+    },
+    "s40": {
+      "title": "Civilization 6: Best Early Game Strategies | TheGamer",
+      "url": "https://www.thegamer.com/civilization-6-best-early-game-strategies/",
+      "lang": "en"
+    }
+  },
+  "cards": [
+    {
+      "id": "politics-favor-income-mix",
+      "title": "外交支持先算每回合净收入",
+      "topic": "diplomacy",
+      "signals": [
+        "外交支持不够",
+        "favor per turn",
+        "每回合外交支持",
+        "票不够"
+      ],
+      "advice": "先把外交支持当成第二金币：稳定来源是政体层级（每层每回合1点）、每个城邦宗主国每回合1点、每项同盟按级别每回合1点，以及外交区按派驻外国的代表团/使馆数量每回合加1点。奥尔斯扎格把城邦宗主国收益翻倍到每个每回合2点，适合已能稳定守住多个城邦的帝国；宗主国频繁易手时不要按满额做预算。先核算净收入与库存，再决定本周期能买几票。",
+      "stop": "若当前库存与净收入合起来仍明显落后领先者，不要每周期把库存打光；保留至少下一周期关键票的储备，并转向援助/竞赛等可锁定分数。",
+      "tools": [
+        "get_game_overview",
+        "get_diplomacy",
+        "get_victory_progress"
+      ],
+      "refs": [
+        "s1",
+        "s3"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "politics-favor-cost-curve",
+      "title": "额外票越买越贵，普通决议要省票",
+      "topic": "diplomacy",
+      "signals": [
+        "票太贵",
+        "怎么投票",
+        "favor vote cost",
+        "世界议会投票"
+      ],
+      "advice": "每个文明对每项决议的首票免费，之后同一项追加票的实际花费依次为10、20、30……外交支持，赢票靠相对投入而非免费票数量。普通决议只在能保住明显收益时低投入；把库存留给现代起的外交胜利决议，以及针对自己的禁运、奢侈品禁令。失败时按规则可退票，但不要假设退票能让你赢回已经失去的投票时机。",
+      "stop": "为一场普通决议的胜负把库存压到无法参与下一次外交胜利决议竞价的水平时，立即停手并让该普通决议过去。",
+      "tools": [
+        "get_world_congress",
+        "get_diplomacy",
+        "get_victory_progress"
+      ],
+      "refs": [
+        "s4",
+        "s1"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "politics-favor-negative-flow",
+      "title": "外交支持负增长先排三项罚款",
+      "topic": "diplomacy",
+      "signals": [
+        "外交支持负数",
+        "每回合扣外交支持",
+        "占原首都",
+        "怨念惩罚",
+        "CO2 penalty"
+      ],
+      "advice": "GS更新后外交支持可为负流：怨念、相对平均排放过高的CO2、以及占据外国原首都都会扣每回合外交支持；资料给出占首个原首都约-5/回合，且忠诚翻转拿到的原首都也可能计入。外交路线应避免吞并原首都；若已被罚款，先止损占领与排放，再用同盟、宗主国和稳定政体把净流拉回正数，别只靠买票补洞。",
+      "stop": "若既成事实的原首都占领使净流长期深度为负，不要把库存不断投入普通决议；评估退回/解放或其他胜利路线，避免用外交胜利硬拖。",
+      "tools": [
+        "get_diplomacy",
+        "get_climate_state",
+        "get_victory_progress",
+        "get_game_overview"
+      ],
+      "refs": [
+        "s3",
+        "s1"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "politics-dvp-sources-ledger",
+      "title": "外交胜利点数分账：锁分、会议分、赔分",
+      "topic": "victory",
+      "signals": [
+        "怎么赢外交胜利",
+        "20点外交胜利",
+        "外交胜利点数",
+        "diplomatic victory points"
+      ],
+      "advice": "把点数分三类记：①世界议会普通决议中，投中最终通过的『结果+目标』组合得1点；②现代起固定出现的第三项外交胜利决议，通过给目标+2或扣目标-2（给目标+2本身不是自动获胜，累积到20才赢）；③援助、部分竞赛与奇观等非议会票数。先拿不会被议会一票投票掉的分数，再在会议中用库存收尾；点数领先越多，越要预判全世界集中投扣分。",
+      "stop": "不要看到自己20点以下就以为安全；若多数对手能合力在下一轮执行扣2，而你没有票数或外部锁定分兜底，需提前改变投票或加快锁定分。",
+      "tools": [
+        "get_world_congress",
+        "get_victory_progress",
+        "get_diplomacy"
+      ],
+      "refs": [
+        "s4",
+        "s1"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "politics-vote-negative-self",
+      "title": "领先时被集火：投自己扣分选项会净亏1点",
+      "topic": "victory",
+      "signals": [
+        "被投扣分",
+        "投自己扣分",
+        "take away victory points",
+        "外交胜利被针对"
+      ],
+      "advice": "外交胜利决议结果为扣目标2点时，若自己也投这个获胜结果，本人仍按『投中结果』拿回1点，所以实际净-1，而不是-1之外再扣2。被集火时先确认目标是不是自己、两选项谁领先；如果扣分结果必过且目标锁定自己，单纯蒸发了的票不会改变结果为时该考虑分散对支持结果的投入或直接放弃该轮争议票，保留库存给下一轮。",
+      "stop": "当你的票无论怎么加都不足以改变扣分结果时，不要继续追加无望的反对票；把库存留下用于下一轮或防守其他针对自己的决议。",
+      "tools": [
+        "get_world_congress",
+        "get_victory_progress"
+      ],
+      "refs": [
+        "s4"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "politics-aid-request-project",
+      "title": "求援竞赛：高产出城预留生产，别与被援助国开战",
+      "topic": "victory",
+      "signals": [
+        "援助请求",
+        "Send Aid",
+        "救灾项目",
+        "aid competition",
+        "援助竞赛"
+      ],
+      "advice": "援助请求由自然灾害与特别会议触发。计分为每捐1金币得1分、每个完成的Send Aid城市项目得200分；与受援国交战每回合约-30分，另受CO2外交支持罚款等负项。奖励：最高分2外交胜利点；前25%得100外交支持，下一档25%得50。平时留一座高产能城市在短项目间机动，灾情出现后集中项目与闲置金币；别签会把多国拖入对受援国战争的协议。",
+      "stop": "若你无力争夺最高分且投入会挤占关键防守/生产，不要为一个注定拿不到的金档烧光金币和产能；转保银/铜档或跳过。",
+      "tools": [
+        "get_game_overview",
+        "get_diplomacy",
+        "get_trade_routes",
+        "get_cities"
+      ],
+      "refs": [
+        "s23",
+        "s1"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "politics-competition-eligibility",
+      "title": "只报与现有产能引擎同向的计分竞赛",
+      "topic": "victory",
+      "signals": [
+        "世界议会竞赛",
+        "Competition",
+        "竞赛值得吗",
+        "计分竞赛"
+      ],
+      "advice": "常规计分竞赛从现代起出现，每个持续30回合，结束时结算；不打算参加可以投反对；如果决议仍通过而同你投反对或未参与，该竞赛就不会让你得分。多数常规竞赛金档给1外交胜利点，援助/军事援助/气候协议给2；顶25%另有银档、次25%有铜档。挑与当前高产出、军力或科研自然方向一致的竞赛，在项目开始时已具备能力；无关竞赛不要硬追。",
+      "stop": "若竞赛开始后对手分数已形成难以弥补的领先，不要把全国产能继续砸进去；保住前25%的次级奖励或退出。",
+      "tools": [
+        "get_world_congress",
+        "get_victory_progress",
+        "get_game_overview"
+      ],
+      "refs": [
+        "s25",
+        "s1"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "politics-alliance-favor-and-points",
+      "title": "同盟不只是票：级别越高，每回合外交支持越多",
+      "topic": "diplomacy",
+      "signals": [
+        "同盟加外交支持",
+        "Alliance favor",
+        "同盟等级",
+        "联盟点数"
+      ],
+      "advice": "GS每项活跃同盟每回合按其级别提供外交支持（1级1点、2级2点、3级3点），因此同时经营不同类型的同盟可叠加收入。同盟点数来自保持同盟、互派商路、双方民主政体/相关加成等，达到80点升2级、再160点升3级（标准速度）。经济同盟的互派商路还直接产金；用可续签的友谊维持同盟，在到期前安排好续签。",
+      "stop": "不要为凑同盟类型去和会把你拖进多方战争的扩张型邻国结盟；若盟友战争或敌意会切断商路并带来怨念，宁可少一项同盟。",
+      "tools": [
+        "get_diplomacy",
+        "get_trade_routes",
+        "get_trade_options",
+        "get_victory_progress"
+      ],
+      "refs": [
+        "s26",
+        "s3",
+        "s1"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "politics-congress-defend-economy",
+      "title": "议会防御：只花重金挡针对自己经济的决议",
+      "topic": "diplomacy",
+      "signals": [
+        "禁运我的贸易",
+        "奢侈品被禁",
+        "世界议会针对我",
+        "embargo",
+        "luxury ban"
+      ],
+      "advice": "世界议会常规决议先按结果汇总票，再在通过的结果内决定目标；效果通常持续到下次常规会议（标准速度30回合）。AI常会禁掉它没有而强者主打的奢侈品或贸易。会前查看对手资源与当前法案；若预计某项禁令会让你的核心奢侈品/商路亏损很大，就集中票压该结果或目标；普通增益法案可用1-2张便宜票。",
+      "stop": "对不影响核心收入的禁令、或已不可能翻转的针对经济法案，停止追加；把库存留到外交胜利决议。",
+      "tools": [
+        "get_world_congress",
+        "get_empire_resources",
+        "get_trade_routes"
+      ],
+      "refs": [
+        "s1",
+        "s4",
+        "s2"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "politics-diplomatic-quarter-embassies",
+      "title": "外交区吃使馆数量：先铺代表团再让它收租",
+      "topic": "diplomacy",
+      "signals": [
+        "外交区",
+        "Diplomatic Quarter",
+        "Consulate",
+        "Chancery",
+        "使馆"
+      ],
+      "advice": "GS的 Diplomatic Quarter 每有一个派驻到外国的代表团/使馆，每回合+1外交支持；其 Consulate/Chancery 还提供影响点并强化使者层数收益。适合已经与多个主流文明互设代表团、并且能持续派人出使的和平路线；建在能及时吃满收益且安全的城市。与 Gamerant 的建议一致，使者应优先铺到能开2/3级收益的城邦，而不是全堆给看不顺眼的对手。",
+      "stop": "若使团常被宣战清除，或还没见到足够多文明，先别为外交区牺牲早期关键区域产能；只把它当长期外交投资的加成，不是保底赢法。",
+      "tools": [
+        "get_cities",
+        "get_city_production",
+        "get_city_states",
+        "get_diplomacy"
+      ],
+      "refs": [
+        "s3",
+        "s1",
+        "s6"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "politics-early-favor-sale",
+      "title": "中世纪前的外交支持可换钱，中后期别卖票权",
+      "topic": "economy",
+      "signals": [
+        "卖外交支持",
+        "买外交支持",
+        "favor trade",
+        "前期换金币",
+        "不冲外交胜利要不要卖外交支持",
+        "早期卖favor"
+      ],
+      "advice": "先分路线：若明确不追求外交胜利，早期外交支持对你只是可交易商品，AI常愿出大笔金币购买，Gamerant主张尽量卖给急需资金发展的情况；若可能转外交胜利，前几次世界议会先观察，早期适度卖也不亏，因为议会要到中世纪才开。到中后期你决定冲分后，票权比那点金币重要，不再出售。卖时比较不同AI报价，别把对方养到反过来压你的关键票。",
+      "stop": "进入外交胜利竞赛后，尤其是自己已接近20点或主要对手接近20点时，不再出售净外交支持。",
+      "tools": [
+        "get_trade_options",
+        "propose_trade",
+        "get_diplomacy",
+        "get_victory_progress"
+      ],
+      "refs": [
+        "s1",
+        "s3",
+        "s38"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "politics-victory-dual-track",
+      "title": "联盟网络与外交支持库存双轨",
+      "topic": "victory",
+      "signals": [
+        "外交胜利怎么稳",
+        "外交胜利太慢",
+        "票和点怎么分"
+      ],
+      "advice": "把收入侧和胜负侧分开优化：收入侧先稳政体层级、同盟等级、宗主国与外交区；胜负侧优先拿竞赛/援助等固定分，在常规议会只买低成本的胜票，保留大额库存用于现代以后的外交胜利决议。Gamerant 的补充是积极面对高分竞争者，必要时用同盟与外交博弈孤立或削弱他们，而不是只做老好人。",
+      "stop": "不要在第一、二次世界议会前就把全部外交支持卖空到无法试探性投票；gamerant 建议先观察前几次会议再决定是否锁定外交胜利。一旦锁定，就把库存留给锁定分与最后票战，不要在已接近20分时还出售票权。",
+      "tools": [
+        "get_victory_progress",
+        "get_world_congress",
+        "get_diplomacy",
+        "get_great_people"
+      ],
+      "refs": [
+        "s1",
+        "s2",
+        "s4",
+        "s38"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "politics-governor-titles-timing",
+      "title": "总督头衔花在瓶颈上，别被“冷却5回合”误导",
+      "topic": "economy",
+      "signals": [
+        "总督怎么选",
+        "总督头衔不够",
+        "总督派驻要几回合",
+        "总督点数"
+      ],
+      "advice": "总督头衔是有限投资：解锁任命或升级都消耗1枚；主要来自市政树（资料列13个各给1），政府广场区及其三座建筑合计4枚，另有卡斯德孔特拉塔西翁、部分大商人等来源。多数总督就任需5回合，维克多只需3回合；就任期间拿不到专业加成，但+8忠诚从派驻当下就生效。重新派驻的代价主要是重新就任的空窗，不是某些二手攻略写的固定5回合冷却。先看城市正缺产能、文化、金币还是忠诚，再决定是开新总督还是升已有核心。",
+      "stop": "不要让已任命的总督闲置在宫廷；但如果当前没有城市需要某人的专业加成，也不要仅为凑人头花头衔。",
+      "tools": [
+        "get_governors",
+        "get_policies",
+        "get_cities",
+        "get_tech_civics"
+      ],
+      "refs": [
+        "s8",
+        "s15"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "politics-governor-loyalty-umbrella",
+      "title": "忠诚先手：总督到任即+8，邻近城市看维克多",
+      "topic": "economy",
+      "signals": [
+        "城市要叛变",
+        "忠诚度低",
+        "刚打下的城",
+        "总督加忠诚"
+      ],
+      "advice": "任何派到本公司城市的总督都让该城每回合+8忠诚，且任命当回合即生效，可先用来压住刚征服或远离首都的城市。维克多的驻防司令还让你其他9格内城市每回合+4忠诚，适合作为区域忠诚伞；阿玛尼的使者线则能在9格内降低外国城市忠诚，是另一套玩法。不要为忠诚把关键经济总督从核心城抽走而不算就任空窗。",
+      "stop": "若城市忠诚缺口远超总督能补的幅度，先解决战争疲劳、宜居度或人口压力；仅靠总督可能只是延迟叛乱。",
+      "tools": [
+        "get_cities",
+        "get_governors",
+        "get_dramatic_ages_status"
+      ],
+      "refs": [
+        "s8",
+        "s21",
+        "s20"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "politics-governor-magnus-harvest",
+      "title": "马格努斯：落地砍一刀，移民与砍树各有分工",
+      "topic": "economy",
+      "signals": [
+        "马格努斯",
+        "Magnus",
+        "砍树",
+        "收获资源",
+        "无人口移民"
+      ],
+      "advice": "基础 Groundbreaker 让所在城砍树、收获资源与清除地貌所得产出+50%，应放到有大量树林/雨林/加成资源的城市打爆发，而不是常年挂首都。要连续出移民且不想掉人口，就升 Provision（GS：移民不消耗人口）；要养小城，则在最大城市放 Magnus 并升 Surplus Logistics：让以 Magnus 所在大城为终点的小城商路给起点+2食物，同时该大城自身增长+20%。GS 的 Industrialist 改为强化煤/油/核电站每份资源的供电并加产能，旧攻略的“每战略资源+1产能”不可照搬。",
+      "stop": "高价值地貌清完后 Magnus 的初始价值骤降；若没有移民、供电或内圈工业区需求，别让他占着核心城不下来。",
+      "tools": [
+        "get_governors",
+        "get_cities",
+        "get_trade_destinations",
+        "get_city_production"
+      ],
+      "refs": [
+        "s16",
+        "s7"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "politics-governor-pingala-science",
+      "title": "平伽拉：高人口配研究者，缺伟人时点 Grants",
+      "topic": "economy",
+      "signals": [
+        "平伽拉",
+        "Pingala",
+        "科技总督",
+        "伟人点数翻倍"
+      ],
+      "advice": "基础 Librarian 让主管城科技与文化产出各+15%。GS 升级 Researcher/Connoisseur 分别按市民数每人+1科技/每回合+1文化，适合人口多的大城；Grants 让该城伟人点数翻倍，是冲关键大科学家/大作家时的高杠杆升级。后期 Space Initiative 给太空项目产能+30%，应在他已经产能很高的城市才值得；文化线 Curator 改为让城中巨作旅游业绩翻倍，和旧版不同。",
+      "stop": "若城市人口小、区域与伟人点基数都低，先别把平伽拉当万能经济总督；早期扩张吃紧时优先选能立刻增加基础产出的总督。",
+      "tools": [
+        "get_governors",
+        "get_cities",
+        "get_great_people",
+        "get_city_production"
+      ],
+      "refs": [
+        "s17",
+        "s15"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "politics-governor-liang-builders",
+      "title": "梁：新城市与工人爆发，防洪是保险不是万能",
+      "topic": "economy",
+      "signals": [
+        "梁",
+        "Liang",
+        "总督工人",
+        "区域+20%产能",
+        "防洪"
+      ],
+      "advice": "梁的基础 Guildmaster 使该城训练的建造者+1使用次数，配农奴制类加次数的经济政策/金字塔可叠更高；适合低产能新城靠工人改良起家。升级 Zoning Commissioner 使该城区域生产+20%，适合铺区域的钱不够时用产能硬推；Water Works 给每座邻里/引水渠+2住房、水渠/大坝+1宜居；Reinforced Materials 让该城改良、建筑与区域不受环境效应损坏，但火山仍可能移除资源或地貌。Aquaculture 渔业与城市公园多在后期才体现价值。",
+      "stop": "不要为了早期渔业或娱乐建筑远离梁最核心的+1工人次数与区域产能；不靠海岸新城时 Aquaculture 不优先。",
+      "tools": [
+        "get_governors",
+        "get_cities",
+        "get_city_production",
+        "get_purchasable_tiles"
+      ],
+      "refs": [
+        "s18",
+        "s15"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "politics-governor-reyna-gold",
+      "title": "瑞娜：过境商路即收租，财政链尽头是金币买区域",
+      "topic": "economy",
+      "signals": [
+        "瑞娜",
+        "Reyna",
+        "总督赚钱",
+        "金币买区域",
+        "商业中心总督"
+      ],
+      "advice": "GS 的 Reyna 初始 Land Acquisition 除加速扩地外，还让每条经过或终止于她所在城市的外国商路+3金币；把她放在地图中央、商路汇集的城市就有一笔过路财。升 Harbormaster 可让该城商业中心与港口相邻加成翻倍，港口城带高相邻时最值；走 Tax Collector（每市民每回合+2金币）后再升 Contractor，便可用金币直接买区域。她也适合在富裕、地盘已平整的新城用 Contractor 抢基建。",
+      "stop": "Harbormaster 在相邻加成很低时收益小；金币买区域也要看购买价与维护费，现金流不足以连续买时不要把她当印钞机。",
+      "tools": [
+        "get_governors",
+        "get_trade_destinations",
+        "get_cities",
+        "inspect_city",
+        "get_purchasable_tiles"
+      ],
+      "refs": [
+        "s19",
+        "s7"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "politics-governor-amani-envoys",
+      "title": "阿玛尼：+2使者的流动票仓；控城邦或压间谍",
+      "topic": "diplomacy",
+      "signals": [
+        "阿玛尼",
+        "Amani",
+        "城邦总督",
+        "宗主国抢不过",
+        "Puppeteer"
+      ],
+      "advice": "Amani 的 Messenger 让她在城邦就任时视为2名使者，前期第一个接触且没人插手的城邦常可借此建立宗主国；她可被派到城邦而不是本公司城市。Puppeteer 会把她所在城邦中你的使者数翻倍，是争夺高使者数城邦的杀手锏；Affluence 让你在就任期间复制该城邦奢侈品，Foreign Investor 让你积累其战略资源、当宗主时翻倍。GS 的 Emissary/Local Informants 线还能降邻城忠诚并让敌方间谍在该城降3级；关键城市看情况改走这条。",
+      "stop": "早期拿到宗主后不要无脑把点数全投给她；若没有关键城邦、使者差太远也无竞争，优先投资能改善帝国瓶颈的总督。",
+      "tools": [
+        "get_governors",
+        "get_city_states",
+        "get_levy_options",
+        "get_empire_resources"
+      ],
+      "refs": [
+        "s20",
+        "s6"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "politics-governor-victor-frontline",
+      "title": "维克多：3回合到任的守城与忠诚总督",
+      "topic": "economy",
+      "signals": [
+        "维克多",
+        "Victor",
+        "边境城守不住",
+        "总督守城"
+      ],
+      "advice": "Victor 是唯一只需3回合就任的总督（Ibrahim 同）；Redoubt 提高城市驻防战斗力，Defense Logistics 让该城无法被围困并让积累中的战略资源每回合额外+1。Garrison Commander 使城内防守单位+5战斗力，并为9格内其他城市+4忠诚；Embrasure 让有远程攻击的城区多一次城防射击，且在该城训练的军事单位获得一个免费晋升。适合最靠近强硬邻居的边境要地、刚被征服仍不稳的前线城；他是防守与稳定器，不加速城市产能。",
+      "stop": "若城市安全且没有忠诚危机，不要把 Victor 放在人口与区域稀少的首都吃灰；他的价值集中在可能失守的城市。",
+      "tools": [
+        "get_governors",
+        "get_cities",
+        "get_dramatic_ages_status"
+      ],
+      "refs": [
+        "s21",
+        "s15"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "politics-governor-moksha-faith",
+      "title": "莫克沙：有信仰经济再养，后期用信仰买区域",
+      "topic": "economy",
+      "signals": [
+        "莫克沙",
+        "Moksha",
+        "信仰总督",
+        "用信仰买区域",
+        "宗教经济"
+      ],
+      "advice": "Moksha 的基础 Bishop 让该城向邻城的宗教压力+100%，并按特色区域每座+2信仰，主城多区域时收入不错。GS 的 Laying on Hands 让己方单位在城中一回合回满血，可用于前线宗教/军事维持；Citadel of God 让城市免疫异教压力并获得完成建筑成本25%的信仰返还；随后 Divine Architect 才允许用信仰购买区域。若你不走宗教胜利，只把他作为信仰购买区域的经济工具时，要确认信仰净收入足够且城市值得。",
+      "stop": "不重视宗教、没有高信仰产出时，不要为莫克沙分配多个总督头衔；若只想要一两个城信仰买区域，先算机会成本。",
+      "tools": [
+        "get_governors",
+        "get_cities",
+        "get_religion_beliefs",
+        "get_religion_spread",
+        "get_empire_resources"
+      ],
+      "refs": [
+        "s22",
+        "s15"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "politics-governor-promotion-depth",
+      "title": "总督头衔别雨露均沾：先打穿一个核心流派",
+      "topic": "economy",
+      "signals": [
+        "总督升级顺序",
+        "总督头衔分配",
+        "总督全开吗"
+      ],
+      "advice": "是否开新总督取决于：是否还有足够多的高价值城市、是否有忠诚危机、以及某个现有总督的下一级是否直接改变瓶颈。开局走移民潮时，Magnus 的 Provision 或 Pingala 的 Grants、Reyna 的 Contractor、Amani 的关键城邦翻倍都可能是转折级升级；只开一堆1级总督往往得到一堆小加成。资料也指出7位不必全都重点培养，集中资源可在更早回合解锁顶尖能力。",
+      "stop": "若下一级只是锦上添花（如安全城市的防御晋升），而新城正缺任、忠诚正掉，就应该先换人而非继续深挖。",
+      "tools": [
+        "get_governors",
+        "get_cities",
+        "get_city_production",
+        "get_great_people"
+      ],
+      "refs": [
+        "s8",
+        "s15",
+        "s10"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "politics-envoy-thresholds",
+      "title": "使者1/3/6层的收益，不是到处撒1个就赚",
+      "topic": "diplomacy",
+      "signals": [
+        "使者怎么分",
+        "城邦奖励",
+        "3个使者",
+        "6个使者"
+      ],
+      "advice": "当前含外交区重平衡的GS规则把使者层数收益挂到对应建筑：1名=首都与该类区域第一座建筑有少量产出；3名=第二座建筑与外交区Consulate更高产出；6名=第三座建筑与Chancery最高档；商业城邦的金币收益约为其他类两倍。要拿实收益，就把使者送到你已建相应区域/建筑类型的城邦；科技走学院、文化走剧院、宗教走圣地、工业走工业区/建筑产能、军事走军营、商业走商业中心/港口。若未启用埃塞俄比亚包而沿用旧层数，请以本局科技树/城邦面板为准，不要把两套阈值收益混算。",
+      "stop": "若关键区域尚未建成，先用少量使者争首都尾奖或留给能即时生效的城邦；别为凑6名在一个你完全没建筑的类别上烧光使者。",
+      "tools": [
+        "get_city_states",
+        "get_cities",
+        "get_tech_civics",
+        "get_city_production"
+      ],
+      "refs": [
+        "s6",
+        "s24",
+        "s2"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "politics-city-state-suzerain",
+      "title": "宗主国要至少3名且严格多于所有对手；平票无宗主",
+      "topic": "diplomacy",
+      "signals": [
+        "抢宗主国",
+        "使者平票",
+        "宗主奖励",
+        "城邦被抢"
+      ],
+      "advice": "城邦宗主国条件：至少派3名使者，并且比任何一个其他文明都多；并列最高则谁都不是宗主。宗主国通常提供独有特色加成并可在被攻击时获得保护性宣战理由，GS攻击城邦还会得罪所有有使者在那里的文明。争关键城邦前先看对手使者数与Amani位置，计算需要再投入多少，而不是自己数字过线就停。",
+      "stop": "若关键城邦对手已有压倒性使者数且你抢夺成本高于其收益，转向其他城邦或保留使者等下一轮变化；平票投入不能让任何一方宗主。",
+      "tools": [
+        "get_city_states",
+        "get_diplomacy",
+        "get_governors",
+        "get_levy_options"
+      ],
+      "refs": [
+        "s6",
+        "s20",
+        "s24",
+        "s39"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "politics-city-state-quests",
+      "title": "城邦任务是免费使者：按世界时代刷新，能顺手就做",
+      "topic": "diplomacy",
+      "signals": [
+        "城邦任务",
+        "免费使者",
+        "送贸易路线任务",
+        "城邦要我造区域"
+      ],
+      "advice": "认识城邦时会给一个任务，完成得1名与该城邦直接绑定的免费使者；世界时代切换会重新给新任务。任务可能要求训练某兵种、造指定区域、触发某科技尤里卡/市政鼓舞、招特定伟人、传教、向该城邦派商路或清掉5格内蛮族哨站。出发前把这些放到国家计划里：比如本来要派商路就顺手收一个使者。目标过期会失败；与城邦开战后取消。",
+      "stop": "不要为了一个不值的城邦任务去研究反方向的科技/市政或招无关伟人；若任务耗掉的机会成本高于1名使者，放弃等下一轮。",
+      "tools": [
+        "get_city_states",
+        "get_trade_destinations",
+        "get_research_choices",
+        "get_tech_civics",
+        "get_great_people"
+      ],
+      "refs": [
+        "s6",
+        "s24"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "politics-city-state-liberation",
+      "title": "丢掉的关键城邦打回来要选择解放，使者按时代大返还",
+      "topic": "diplomacy",
+      "signals": [
+        "城邦被灭",
+        "解放城邦",
+        "Protectorate War",
+        "保护战争"
+      ],
+      "advice": "GS残局城邦被对手吞并会永久削弱你的宗主收益；若夺回并 Liberate，自由使者数量随时代升高（远古2，古典/中世纪3，文艺复兴/工业6，之后9），且通常直接重获宗主。解锁Protectorate War后，宗主国保护被攻击城邦可宣战且不背侵略温；但别把保护战争当无成本，仍要看军力和盟友。已解放城邦也会获得大量免费使者，足以翻转控制权。",
+      "stop": "若城邦已被AI直接夷为平地就无法解放；若远征会拖垮本国防线或让你失去更强盟友，接受损失并把资源转向其他可守的城邦。",
+      "tools": [
+        "get_city_states",
+        "get_diplomacy",
+        "get_units",
+        "get_world_congress"
+      ],
+      "refs": [
+        "s6",
+        "s24"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "politics-apadana-envoy-engine",
+      "title": "阿帕达纳：靠相邻首都反复造奇观，把使者变成自由现金流",
+      "topic": "economy",
+      "signals": [
+        "阿帕达纳",
+        "Apadana",
+        "使者奇观",
+        "奇观给使者"
+      ],
+      "advice": "阿帕达纳必须建在首都旁。完成时给2名使者与2个任意类型巨作槽，且此后每当在这座城（包括阿帕达纳本身）建成奇观时再给2名使者。它的价值不只奇观本身，而是把首都的奇观产能持续转为使者、配合基尔瓦/阿帕达纳的使者收益放大。若走首都奇观产线，可把它排在你能持续完成的便宜奇观之前，让后续奇观先吃收益。",
+      "stop": "如果帝国没有后续可完成奇观、又正被邻居威胁，优先防守与基础区域；只为初始2使者造它通常回本太慢。",
+      "tools": [
+        "get_cities",
+        "get_city_production",
+        "get_city_states",
+        "get_great_works"
+      ],
+      "refs": [
+        "s35",
+        "s24",
+        "s14"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "politics-kilwa-yield-engine",
+      "title": "基尔瓦：一类型两座宗主国才点亮全国+15%",
+      "topic": "economy",
+      "signals": [
+        "基尔瓦",
+        "Kilwa",
+        "奇观选什么",
+        "城邦宗主增益"
+      ],
+      "advice": "基尔瓦必须建在邻海平原，完成给3名使者。它的效果按城邦类型结算：你是一类城邦的宗主时，基尔瓦所在城获得该城邦类型收益+15%；若你是同一类型至少2座城邦的宗主，全国其他城市也获得该类型收益+15%。因此它的上限不是单城奇观，而是用两座同类型关键城邦解锁全帝国产出加成；科学线找两座科技城邦，工业线两座工业城邦，商业线两座商业城邦。",
+      "stop": "如果你只拿得到1座科学城邦或全图没有第二座同类型可争，基尔瓦的全国加成不会点亮；此时只按它给的3使者与单城加成估价值，别把它当必抢。",
+      "tools": [
+        "get_city_states",
+        "get_cities",
+        "get_city_production",
+        "get_governors"
+      ],
+      "refs": [
+        "s34",
+        "s14"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "politics-orszaghaz-favor",
+      "title": "奥尔斯扎哈兹：把每个宗主国的外交支持从1翻倍到2",
+      "topic": "diplomacy",
+      "signals": [
+        "奥尔什扎格",
+        "Orszaghaz",
+        "匈牙利议会大厦",
+        "外交支持奇观"
+      ],
+      "advice": "Országház 沿河建造，给+4文化与一条简单但强的效果：每回合开始时你是其宗主的城邦，其提供的外交支持+100%，即每个宗主城邦从每回合1变2。适合已经能同时守住3个以上关键城邦、且走外交胜利的帝国；它让每个已控制的宗主国成为稳定票款。",
+      "stop": "若你宗主国经常换手、只有一两个且守不住，先投资使者、同盟或Amani而不是奇观；没有稳定宗主国时它每回合外交支持增量为零。",
+      "tools": [
+        "get_city_states",
+        "get_city_production",
+        "get_game_overview",
+        "get_governors"
+      ],
+      "refs": [
+        "s36",
+        "s1",
+        "s3"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "politics-spy-unlock-cap",
+      "title": "间谍从外交部门市政开始；上限靠情报局与领袖特色",
+      "topic": "diplomacy",
+      "signals": [
+        "怎么造间谍",
+        "没有间谍",
+        "间谍上限",
+        "情报局",
+        "Diplomatic Service"
+      ],
+      "advice": "GS同样要研究文艺复兴时期的外交部门市政，才能训练第一名间谍；后续市政与电脑科技逐步扩展。RF以后基础上限为6，需建政府广场的情报局 Intelligence Agency；凯瑟琳·德·美第奇与武则天上限各+1，猫头鹰学会可再+2（资料给总上限到8/9）。造间谍吃城市产能且可被削弱，优先在安全高产能城安排；别把六名都当早期开局可得。",
+      "stop": "若当前外交重点在建设而非对抗，不必一解锁就停产关键区域造满间谍；但关键科技/太空城被偷时，应先建情报局与防护而不是继续无视。",
+      "tools": [
+        "get_spies",
+        "get_tech_civics",
+        "get_policies",
+        "get_cities",
+        "get_city_production"
+      ],
+      "refs": [
+        "s5",
+        "s21",
+        "s37"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "politics-spy-gain-sources-listening",
+      "title": "先做零风险准备：Gain Sources加2级，Listening Post偷能见度",
+      "topic": "diplomacy",
+      "signals": [
+        "间谍成功率低",
+        "Gain Sources",
+        "Listening Post",
+        "间谍先做什么"
+      ],
+      "advice": "在城市中心执行 Gain Sources 100%成功且不会被发现，使在该城行动的间谍24回合内视为高2级，成功率提高但不改变任务结果数值；同城中心 Listening Post 也100%成功/无风险，按间谍级别提升对目标文明的外交能见度（基础+1级，Secret Agent以上+2）。要对高难度目标如偷科技、偷巨作下手，先用 Gain Sources 铺路；需要知道AI下一步计划或战争预警时，先派驻监听站。",
+      "stop": "Gain Sources有时效，别提前几十回合浪费；低价值城市偷钱不要为+2级多耗一回合，直接干或换目标。",
+      "tools": [
+        "get_spies",
+        "get_diplomacy",
+        "get_cities"
+      ],
+      "refs": [
+        "s5",
+        "s37"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "politics-spy-siphon-funds",
+      "title": "偷钱先侦察富商业中心；目标是积累金币而不是全国收入",
+      "topic": "economy",
+      "signals": [
+        "间谍偷钱",
+        "Siphon Funds",
+        "金币不够用",
+        "商业中心被偷"
+      ],
+      "advice": "Siphon Funds 需要目标城有商业中心，收益是该商业中心已积累的金币而非全国每回合总收入，因此城市越富、区域越久未收，任务越值钱；可先用外交能见度或看目标商业区判断。行动前同城先Gain Sources加成功率，专精偷钱的间谍可吃Con Artist（按高2级结算）和Linguist（全任务时间-25%）。适合自己现金流紧、对手又富裕时补充，但被发现会给对方对你开战的理由。",
+      "stop": "若对手对你已有怨恨、你还需要维护同盟或外交胜利人情，或目标商业中心收益很低，就别为一点金币损害外交关系；改走监听/防守。",
+      "tools": [
+        "get_spies",
+        "get_diplomacy",
+        "get_game_overview",
+        "get_trade_routes"
+      ],
+      "refs": [
+        "s5",
+        "s37"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "politics-spy-sabotage-science",
+      "title": "科技/太空线反制：偷尤里卡、烧工业建筑、瘫痪太空港",
+      "topic": "diplomacy",
+      "signals": [
+        "偷科技",
+        "Steal Tech Boost",
+        "破坏太空港",
+        "阻止科技胜利",
+        "间谍烧产能"
+      ],
+      "advice": "Steal Tech Boost 在学院城执行，只偷一个你尚未掌握的科技尤里卡；若任务途中你自己先研究出该科技会失败，所以优先偷你必须补但不想绕路的支线。Sabotage Production 需要工业区，会同时掠夺该区所有建筑（区域本身不动），对产能核心是重创；Disrupt Rocketry 需要太空港，能掠夺该区域并使正在进行的太空胜利项目延期直到太空港修好。针对科技领先者的组合通常是科研值上偷未解锁的尤里卡，工业城烧建筑，最后用Demolitions/Rocket Scientist专精瘫痪太空港。",
+      "stop": "如果你只落后一两点科技且正常研究就能追上，不要为此树敌；太空港多数已被防守或对手已快完成时，偷窃的时间窗可能太慢，转防守或直接竞争。",
+      "tools": [
+        "get_spies",
+        "get_diplomacy",
+        "get_tech_civics",
+        "get_cities"
+      ],
+      "refs": [
+        "s5",
+        "s37"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "politics-spy-loyalty-governor-scandal",
+      "title": "不攻城也能搞事：煽动骚乱、瘫痪总督、在城邦削减使者",
+      "topic": "diplomacy",
+      "signals": [
+        "降低忠诚",
+        "Foment Unrest",
+        "Neutralize Governor",
+        "Fabricate Scandal",
+        "城邦间谍"
+      ],
+      "advice": "Foment Unrest 在城市中心执行，基础使该城忠诚下降20再按间谍等级每级+5，适合配合邻近城市忠诚压力逼叛；Neutralize Governor 只在有总督的城市可用，基础瘫痪7回合、每级+1，会移除总督并令其暂时无法再任命，适合开战前或关键城；Fabricate Scandal 在城邦执行，削减该城邦当前排名第一文明的外交使者，基础3每级+1，可用来翻关键城邦。注意这些任务被发现同样给目标宣战理由或停止间谍要求，城邦任务还会影响其宗主。",
+      "stop": "若对方帝国稳定、宜居高、忠诚压力不足，单次煽动翻不了城；总督瘫痪到期即恢复，别把它当永久移除。关键城邦若使者差距太大，伪造丑闻也削不完时转向其他城邦。",
+      "tools": [
+        "get_spies",
+        "get_cities",
+        "get_city_states",
+        "get_governors"
+      ],
+      "refs": [
+        "s5"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "politics-spy-counterspy",
+      "title": "反间谍别只蹲市中心：按区域与相邻格布防",
+      "topic": "diplomacy",
+      "signals": [
+        "防间谍",
+        "反间谍",
+        "Counterspy",
+        "巨作被偷",
+        "科技被偷"
+      ],
+      "advice": "把间谍派驻本公司城市即为反间谍，可选市中心或具体区域；间谍所在区域及其相邻区域都会受到他的警戒覆盖，敌间谍在这些区域行动被发现的概率大幅提高。因此优先守敌方会下手的富商业中心、重要学院/太空港、放高价值巨作的剧院广场；一个反间谍可兼顾相邻另一个区域。升级方面：Polygraph 让本国境内敌间谍视为低1级，Seduction 让你反间谍视为高2级，Surveillance 让全市区域都被防守且1格内区域再有+1级；若敌方特工在城中活跃，Amani的Local Informants还能让该城敌间谍降3级。",
+      "stop": "如果只有一个低价值城市被窥探，不要全国部署反间谍而浪费进攻位；但当对手招了多名特工、在你关键城出现敌方间谍活动提示，应立即集中防守该城。",
+      "tools": [
+        "get_spies",
+        "get_cities",
+        "get_governors",
+        "get_great_works"
+      ],
+      "refs": [
+        "s5",
+        "s22"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "politics-spy-escape-captured",
+      "title": "被发现后选逃生方式：快而危险，慢但安全；被抓仍占名额",
+      "topic": "diplomacy",
+      "signals": [
+        "间谍被抓",
+        "间谍被发现",
+        "间谍怎么逃跑",
+        "救人"
+      ],
+      "advice": "间谍任务后可能被警方发现并选择逃离：飞机需目标城有机场，1回合回总部但非常危险；船需港口，2回合且相当危险；车辆需商业中心，3回合且有些危险；步行总是可行，4回合但不很危险。选快方式等于用存活率换回岗时间；资料还提到即使任务中断，成功逃离仍可能带回赃款或破坏成果。被抓的间谍仍占你的最大上限，可尝试与扣留方谈判换回；所以派出前评估对方侦测与你的情报局，不要把唯一高级特工派去必被抓的任务。",
+      "stop": "若该间谍等级低而目标高风险、且你正需要席位训练替补，不要为救他付出过高外交/金币代价；等和平时可再谈。",
+      "tools": [
+        "get_spies",
+        "get_diplomacy",
+        "get_trade_options"
+      ],
+      "refs": [
+        "s5"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "politics-spy-promotions-pipeline",
+      "title": "特工培养：进攻/抓敌升级，晋升选择随机的要靠 Non-State Actors",
+      "topic": "diplomacy",
+      "signals": [
+        "间谍升级",
+        "间谍晋升",
+        "Non-State Actors",
+        "特工培养"
+      ],
+      "advice": "间谍从Recruit起，成功完成进攻任务或反间谍抓获敌间谍可升到Agent、Secret Agent、Master Spy，每级得一次晋升；通常每次从随机三项里选，Master Spy最多三次晋升。GS挂 Non-State Actors（万能政策）后，新任务/新升级的间谍可从全部可用晋升中自选，适合定向养成偷科技、烧太空港或反间谍专家；注意政策生效前已待升级的间谍仍按旧随机三项。情报局提高任务成功概率但不改结果；兵马俑给所有间谍一次免费晋升，甚至能让满级特工拿到第四次。",
+      "stop": "如果你没有培养高级间谍的计划、也缺乏反间谍需求，Non-State Actors的万能槽可能比不过直接给产能/伟人的卡；晋升不是越多越好，专精比杂学有用。",
+      "tools": [
+        "get_spies",
+        "get_policies",
+        "get_great_people",
+        "get_city_production"
+      ],
+      "refs": [
+        "s5",
+        "s31"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "politics-trade-origin-yields",
+      "title": "商路收益看终点，回报进起点：先选把产物送到哪座城",
+      "topic": "economy",
+      "signals": [
+        "商路收益给谁",
+        "国内商路",
+        "贸易路线起点",
+        "商路怎么选"
+      ],
+      "advice": "商路收益主要归出发点城市，具体取决于终点城的区域；终点建造新区域/建筑后，这条路线每回合产出会自动提高，不用频繁重派。国内路线主要给起点食物与生产力，适合小城或正在抢奇观的大城；国际路线总是给金币，并可按目的地区域附带科技、文化、信仰、产能或食物，还提高对目标文明的外交能见度和旅游业绩。派商人前先把商人调到想要收益的起点城。",
+      "stop": "若同一对城市已有商路就不能反向再开一条；不要把一条低收益路线长期占着名额，也不要为派路线而反复搬商人却不看起点是否正确。",
+      "tools": [
+        "get_trade_routes",
+        "get_trade_destinations",
+        "get_cities",
+        "inspect_city"
+      ],
+      "refs": [
+        "s7"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "politics-trade-capacity",
+      "title": "商路容量一城一条：市场/灯塔是门槛，商业中心+港口不叠加",
+      "topic": "economy",
+      "signals": [
+        "商路容量",
+        "商人不够",
+        "怎么增加商路",
+        "商业中心港口都造"
+      ],
+      "advice": "开始有对外贸易市政给1条；此后每座拥有商业中心或港口（RF以后为市场或灯塔）的城市+1容量，同城两者都有也只算1，不是各+1。巨像、大津巴布韦、若干大商人/海军统帅及GS贸易决议也能加容量。增加容量后确认有足够商人；若容量因区域被掠夺/城市丢失而下降，已有路线可暂时超额外运行，但商人结束后无法续开直到容量恢复。",
+      "stop": "不要只为商路容量在同一城硬造商业中心与港口；若该城海岸/港口相邻收益很高或Reyna Harbormaster能翻倍可另算经济原因。",
+      "tools": [
+        "get_trade_routes",
+        "get_cities",
+        "inspect_city",
+        "get_trade_destinations"
+      ],
+      "refs": [
+        "s7",
+        "s13"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "politics-domestic-route-nursery",
+      "title": "新城用国内商路输血：终点越发达，起点粮锤越多",
+      "topic": "economy",
+      "signals": [
+        "新城怎么发展",
+        "国内商路收益",
+        "食物生产力商路",
+        "小城养不起来"
+      ],
+      "advice": "把新城的商人派往自己最发达的大城：终点城市中心、学院等会给起点食物，工业区/商业中心/港口等给生产力；这条路线同时帮你铺路。若大城由Magnus坐镇并有Surplus Logistics，进该城的内向路线再给小城起点+2食物，和小城高增长政策相性佳；终盘Collectivization（GS需先采用共产主义）给国内路线+4食物。",
+      "stop": "当小城已能靠自身区域循环时把商路让给金币或旅游目标；别把高产出大城的商人反向派给小城浪费金币机会。",
+      "tools": [
+        "get_trade_routes",
+        "get_trade_destinations",
+        "get_cities",
+        "get_governors"
+      ],
+      "refs": [
+        "s7",
+        "s16",
+        "s19"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "politics-international-tourism-visibility",
+      "title": "国际商路一石三鸟：金币、能见度、+25%旅游",
+      "topic": "economy",
+      "signals": [
+        "国际商路",
+        "商路加旅游",
+        "商路情报",
+        "文化旅游商路"
+      ],
+      "advice": "对主要文明开国际商路总是给金币，并按目的地区域加文化/科技/信仰等；每条对另一主要文明的国际商路给+1外交能见度、使对其旅游业绩+25%。文化胜利时把路线留给最顽固的高文化文明，再用Online Communities叠到对该目标+50%旅游；经济线则看金币预览选高产出终点。对城邦的国际商路给相似基础产出，但没有对主要文明的旅游/能见度社交收益。",
+      "stop": "若目标文明正在与你交战或商路可被其单位轻易掠夺，旅游再高也送不到；不要为了对即将被征服的文明加旅游而浪费路线。",
+      "tools": [
+        "get_trade_destinations",
+        "get_trade_routes",
+        "get_diplomacy",
+        "get_culture_victory"
+      ],
+      "refs": [
+        "s7",
+        "s13"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "politics-trade-route-efficiency",
+      "title": "GS商路优先水面与基建：贸易站、铁路、运河吃距离效率",
+      "topic": "economy",
+      "signals": [
+        "商路金币少",
+        "贸易站",
+        "水路商路",
+        "海商陆商",
+        "铁路商路"
+      ],
+      "advice": "路线每经过一个属于你的贸易站+1金币，所以更远但串起多个贸易站可能更赚。GS中所有商路经过水域地块得基础金币加成，经运河/铁路/山隧道再按效率/距离计算，最高+100%；这些百分比只放大目的地基础金币，不放大政策卡或特色附加。海路通常易堆效率但对海军掠夺更敏感；陆路可穿隧道但要清蛮族。实际用每回合收益与风险比较，而不是只看地图直线距离。",
+      "stop": "路线沿途有蛮族、敌方私掠舰或即将对它宣战会中断商路；为了长路线绕行而暴露商人时，改走较短安全路线。",
+      "tools": [
+        "get_trade_destinations",
+        "get_trade_routes",
+        "get_map_area",
+        "get_strategic_map"
+      ],
+      "refs": [
+        "s7"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "politics-trade-gold-policy-stack",
+      "title": "商路金币政策别混用旧版数字：按目标路线插卡",
+      "topic": "economy",
+      "signals": [
+        "商路政策卡",
+        "商路加金币",
+        "三角贸易",
+        "电子商务",
+        "贸易联盟"
+      ],
+      "advice": "按路线类型配卡：Caravansaries所有商路+2金币；Triangular Trade所有商路+4金币+1信仰；GS Ecommerce给+2产能+5金币（所有路线，旧版外国路线+5产能+10金币是另一套）；Trade Confederation只给国际路线+1文化+1科技；Market Economy按终点已改良奢侈品/战略资源加金币并给国际路线+2文化+2科技。前期共享卡百搭，后期科学/文化/金币目标各取所需，卡位有限别把不再用的旧卡一直插着。",
+      "stop": "某张卡只对特定方向生效（如国际商路卡）且你当前没相应路线就换掉；市政进阶后卡牌过时自动失效，别按旧数字规划预算。",
+      "tools": [
+        "get_trade_routes",
+        "get_trade_destinations",
+        "get_policies",
+        "get_tech_civics"
+      ],
+      "refs": [
+        "s7",
+        "s13"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "politics-merchant-confederation-envoys",
+      "title": "商人联盟：每名使者+1金币，使者越多越像稳定基金",
+      "topic": "economy",
+      "signals": [
+        "商人联盟",
+        "Merchant Confederation",
+        "使者换金币",
+        "外交卡赚钱"
+      ],
+      "advice": "Merchant Confederation是外交政策卡：你每拥有1名使者，每回合+1金币；不论该城邦当前是否由你宗主，甚至与它开战仍计已派使者。使者累积到10+时是可靠金币卡，后期可上40+金币/回合。它不改变使者归属，所以可与城邦影响力政策并存但抢同一外交政策槽；多数政体只有1个外交槽，后期民主/数字民主才多槽。",
+      "stop": "若某关键外交卡（如Machiavellianism或能守住使者的卡）在同一槽且战略价值更高，别为+10金币就把它挤出；需要爆发军备/基建时金币卡也可临时让位。",
+      "tools": [
+        "get_policies",
+        "get_city_states",
+        "get_game_overview",
+        "get_diplomacy"
+      ],
+      "refs": [
+        "s32",
+        "s13"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "politics-wisselbanken-democracy-ally",
+      "title": "汇款同盟卡与民主政体：给盟友和己方宗主城邦双向送粮锤",
+      "topic": "economy",
+      "signals": [
+        "Wisselbanken",
+        "汇款同盟",
+        "民主商路",
+        "盟友商路",
+        "商路加粮锤"
+      ],
+      "advice": "Wisselbanken（外交卡）让通往盟友的商路给双方城市+2食物+2生产力，并使同盟点数增长快25%；GS还把可享受对象扩到你任宗主国的城邦。GS的民主政体自带给盟友的商路双方+4食物+4生产力与同盟点数加速（旧版Arsenal of Democracy卡效果已并入民主）。这使你的联盟商路既养自己又养朋友、还能加速同盟升级与外交支持收入。",
+      "stop": "仅当路线目的地是盟友或你宗主城的城邦才生效；若你正因盟友关系而树敌或被拖入战争且商路不安全，别为这些加成得罪关键中立国。",
+      "tools": [
+        "get_policies",
+        "get_diplomacy",
+        "get_trade_destinations",
+        "get_city_states"
+      ],
+      "refs": [
+        "s33",
+        "s7",
+        "s26"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "politics-online-communities-tourism",
+      "title": "网络社区卡：把国际商路变成对文化对手的旅游专线",
+      "topic": "economy",
+      "signals": [
+        "网络社区",
+        "Online Communities",
+        "旅游业绩商路",
+        "文化胜利商路"
+      ],
+      "advice": "Online Communities 使你有国际商路连着的目标文明受到你+50%旅游业绩；叠加国际商路本身的+25%基础旅游输出，对文化胜利是定向突破。给每个尚未超过你游客数的文化强敌各留一条安全国际商路，尤其高文化/国内游客多的对手；若目标文明对你关闭边境或处于战争，商路无法建立。",
+      "stop": "若你已对某文明游客领先很多、真正反对者只剩另一家，就把商路和卡位集中到顽固对手；对已征服或无法通商的文明不要占路线。",
+      "tools": [
+        "get_trade_routes",
+        "get_trade_destinations",
+        "get_culture_victory",
+        "get_diplomacy"
+      ],
+      "refs": [
+        "s7",
+        "s13"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "politics-gold-commercial-harbor",
+      "title": "金币基建：沿河商业或海岸港口，先算相邻再选Reyna",
+      "topic": "economy",
+      "signals": [
+        "金币收入低",
+        "商业中心",
+        "港口",
+        "经济区",
+        "怎么赚钱"
+      ],
+      "advice": "商业中心和港口是金币与商路容量的双底座：沿河宜商业中心，海岸宜港口；建相应市场/灯塔解锁容量，后续银行/大商等让金币滚动。金币用于升级、买区域/建筑与维持军队，所以要先看现金流不能只看库存。Reyna的Harbormaster可让该城商业中心与港口相邻加成翻倍，配高相邻的商业中心/港口收益最明显；但同城两者只贡献一份商路容量。",
+      "stop": "相邻加成平平的城市不要为凑双经济区拖慢关键区域；若金库已连续为负，先砍高维护单位或停建暂用不上的建筑，而不是继续举债扩军。",
+      "tools": [
+        "get_game_overview",
+        "get_cities",
+        "inspect_city",
+        "get_city_production",
+        "get_governors"
+      ],
+      "refs": [
+        "s7",
+        "s19",
+        "s12"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "politics-gold-maintenance-control",
+      "title": "现金流管理：先看净金币，别让闲置军队和过度建造吃掉国库",
+      "topic": "economy",
+      "signals": [
+        "回合金负",
+        "金币不够",
+        "维护费",
+        "养不起军队"
+      ],
+      "advice": "每回合金币是收入减维护后的净额：尽量让城市区域/建筑在能回本时再建，别让过时或闲置单位长期领工资；需要军备时用政策卡降单位维护、升级费用或军事产能，不需要时把部队停在安全处或精简冗余兵力。贸易结盟与商业城邦可放大小费收入，但前提是商路安全。每回合先看净金币与金库储备，再决定买兵还是买建筑。",
+      "stop": "不要为避免负金币把必要防守军全解散，或停止医院/大学等长期收益；若现金流恶化来自过度扩张，先停止新增高维护项目并暂停买单位。",
+      "tools": [
+        "get_game_overview",
+        "get_cities",
+        "get_units",
+        "get_policies",
+        "get_trade_routes"
+      ],
+      "refs": [
+        "s12",
+        "s7",
+        "s27"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "politics-resource-sell-surplus",
+      "title": "资源换现金：卖多余奢侈品与富余战略资源，但留足自用库存",
+      "topic": "economy",
+      "signals": [
+        "卖奢侈品",
+        "卖战略资源",
+        "缺钱卖什么",
+        "换金币"
+      ],
+      "advice": "奢侈品的第一份提供宜居度，最多惠及4座城市；额外副本通常不给你更多宜居度，最适合卖给缺少该奢侈品的AI换金币或换其他资源。战略资源则在AI稀缺且出价高时卖富余，但先留足自己升级、造关键单位和发电所需库存；资源协议通常持续30回合，别为一次性现金卖掉自己马上要用的唯一来源。用交易界面对比各国报价与对方金币，贸易对象越多越不容易被单一强国压价。",
+      "stop": "不要为了让AI拿不到战略资源而自己屯着永远不用；也不要在争分夺秒的关键升级前卖光唯一战略资源。",
+      "tools": [
+        "get_empire_resources",
+        "get_trade_options",
+        "propose_trade",
+        "get_game_overview"
+      ],
+      "refs": [
+        "s40",
+        "s12",
+        "s7"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "politics-government-tiers-slots",
+      "title": "政体等级决定槽数、影响点和GS外交支持底薪",
+      "topic": "economy",
+      "signals": [
+        "政体怎么选",
+        "政体等级",
+        "一级政体",
+        "四级政体",
+        "政策槽多重要"
+      ],
+      "advice": "政体按等级给槽位：1级4槽、2级6槽、3级8槽、GS信息时代4级10槽（其中5个万能槽）。等级越高，影响力点积累越快，GS还按等级给每回合外交支持；同时每个政体有自身强项与机会成本。未解锁前先用当前政体；选择时优先看本阶段最缺的卡槽类型与是否匹配胜利路线，而不是只追最高级名称。",
+      "stop": "不要为了升一档去选与当前核心产出冲突的政体；若新政体导致关键政策卡无处放、或不得不在几项正在进行的建设间取舍，先维持能完成当前计划的配置。",
+      "tools": [
+        "get_policies",
+        "get_tech_civics",
+        "get_game_overview",
+        "get_cities"
+      ],
+      "refs": [
+        "s27",
+        "s9"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "politics-government-anarchy-return",
+      "title": "换代先从新：回到曾用过的政体会无政府数回合",
+      "topic": "economy",
+      "signals": [
+        "换政体无政府",
+        "无政府状态",
+        "政体掉回合",
+        "换回旧政体"
+      ],
+      "advice": "每次改政体时通常可连政策卡一起重排，但回到以前用过的政体，公民视为开倒车，会进入数回合无政府；资料给的基础是2回合，并且每多采用过一次该政体再多1回合。首次采用一个刚解锁的新政体不触发这项回头惩罚。战时、关键奇观/项目冲刺或忠诚危机中，别为了省一点政策收益切回旧政体导致停摆。",
+      "stop": "若当前政体没有严重阻碍，别频繁来回横跳；等有免费或可承受的切换窗口、且新政体能带来明确阶段收益时再换。",
+      "tools": [
+        "get_policies",
+        "get_tech_civics",
+        "get_cities",
+        "get_world_congress"
+      ],
+      "refs": [
+        "s27"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "politics-policy-change-windows",
+      "title": "政策卡不是想换就换：盯住市政/时代/建筑给的窗口",
+      "topic": "economy",
+      "signals": [
+        "政策卡换不了",
+        "怎么改政策",
+        "政策切换",
+        "政策锁住"
+      ],
+      "advice": "政体与已插入的政策通常不可随时改动；发现新市政（或获得类似市政奖励）时有一次重排机会；可用槽数量变化或卡过时也会给机会；也可付金币更换。RF/GS还在世界时代变化、政府广场建筑完成时给机会。把要临时上的产能/殖民/间谍卡与这些窗口对齐；每个槽必须填满卡。切换政体时也能同时改卡，别把两者分开算。",
+      "stop": "不要为了换一张小卡反复付金币；如果不能马上换卡，就先按现有卡安排生产，把关键槽位变动留到下一个免费窗口。",
+      "tools": [
+        "get_policies",
+        "get_tech_civics",
+        "get_dramatic_ages_status",
+        "get_game_overview"
+      ],
+      "refs": [
+        "s27",
+        "s9"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "politics-policy-urban-planning",
+      "title": "城市规划是远古万用产能卡，但会过时；别把它当永久+1",
+      "topic": "economy",
+      "signals": [
+        "城市规划",
+        "Urban Planning",
+        "远古经济卡",
+        "开局政策"
+      ],
+      "advice": "Urban Planning 是开局可用的经济政策之一，给所有城市+1生产力，不挑城市类型；对早期造单位、开拓者、工人扩张与低产能新城都稳定。它到启蒙时代会过时且无直接同效替代；若你爆铺后大量小城仍低产能，可以评估短期是否值得拖后该市政，但走征服或急需后续高级军事市政时不要为这张卡卡科技/市政。",
+      "stop": "启蒙邻近或已有更好专用产能卡时换掉；如果首都本身高产能而其他经济卡更缺，早期也可选别的起点而非无脑锁死。",
+      "tools": [
+        "get_policies",
+        "get_cities",
+        "get_tech_civics",
+        "get_city_production"
+      ],
+      "refs": [
+        "s28",
+        "s9"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "politics-policy-colonization",
+      "title": "殖民卡只在爆移民窗口挂：+50%移民产能，但每移民掉1人口",
+      "topic": "economy",
+      "signals": [
+        "殖民卡",
+        "Colonization",
+        "爆铺政策",
+        "移民掉人口"
+      ],
+      "advice": "Colonization是经济政策卡，对生产开拓者给+50%产出效率；适合连续出多个移民的扩张窗口。普通移民完成会让来源城人口-1，所以没有Magnus Provision时别在同一低人口城无限连造；把高人口大城与Colonization/Magnus Provision配合，用完一队移民就换成其他经济卡。",
+      "stop": "土地已抢完、或核心城人口已逼近住房/宜居瓶颈时立刻撤卡；不要把这张只在出移民时有效的卡留到和平发展期占槽。",
+      "tools": [
+        "get_policies",
+        "get_cities",
+        "get_city_production",
+        "get_governors",
+        "get_tech_civics"
+      ],
+      "refs": [
+        "s29",
+        "s16",
+        "s11"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "politics-policy-democracy-diplomacy",
+      "title": "民主政体：给盟友商路双向+4粮锤，还多一个外交卡槽",
+      "topic": "diplomacy",
+      "signals": [
+        "民主政体",
+        "Democracy",
+        "政体外交",
+        "双外交卡槽",
+        "盟友贸易"
+      ],
+      "advice": "GS的Democracy是三级政体、8槽，其一个亮点是给你通向盟友的商路双方+4食物+4生产力，并让同盟点数每回合再+0.25；资料还指出民主是少数有2个外交政策槽的政体（另一个是数字民主）。因此走和平外交/同盟经济时，它同时提升盟友关系、城市增长和外交卡位：可同时挂Merchant Confederation与Machiavellianism等，而不用只选一张。",
+      "stop": "若你当前没有可靠盟友或商路会被战争切断，民主的贸易/同盟加成打折；战争紧迫且需要军事卡槽时，别只因外交胜利标签硬留民主。",
+      "tools": [
+        "get_policies",
+        "get_diplomacy",
+        "get_trade_destinations",
+        "get_governors"
+      ],
+      "refs": [
+        "s27",
+        "s26",
+        "s32"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "politics-policy-communism-collectivization",
+      "title": "国内商路+4食物要配合共产主义：集体化不是任何政体都能挂",
+      "topic": "economy",
+      "signals": [
+        "集体化",
+        "Collectivization",
+        "国内商路食物",
+        "共产主义商路"
+      ],
+      "advice": "GS中Collectivization这张经济/ Wildcard? 实际为经济卡效果：国内商路+4食物，但只在采用Communism后解锁可用；Fandom商路页也注明它仅共产主义可用。若你要用多条国内商路喂小城人口，先确认已转共产主义并在可改卡窗口插卡；共产主义本身也给有总督城市按人口加产能等经济收益（以本局面板为准），适合大面积核心城都有总督的后期帝国。",
+      "stop": "若你只有一两条国内商路，+4食物总量很小，为它转共产主义而丢掉民主/合成专家的关键加成不值；优先升人口更快的其他手段。",
+      "tools": [
+        "get_policies",
+        "get_trade_routes",
+        "get_trade_destinations",
+        "get_governors",
+        "get_tech_civics"
+      ],
+      "refs": [
+        "s7",
+        "s27"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "politics-policy-machiavellianism",
+      "title": "马基雅维利主义卡：任务开始前插，开跑后可撤",
+      "topic": "diplomacy",
+      "signals": [
+        "马基雅维利",
+        "Machiavellianism",
+        "间谍生产加速",
+        "间谍任务时间"
+      ],
+      "advice": "Machiavellianism是外交政策卡，同时给训练间谍的产能加成并缩短间谍任务时间。关键是它只影响插卡后发起的任务：已开始的任务不变。因此先插卡并把要做的任务派出，再视需要撤卡；新间谍生产也可以在挂卡时安排，任务耗时下降配合Linguist（全任务-25%）适合快节奏窃取。",
+      "stop": "若任务已经在你插卡前开始，别为它继续占卡；政策槽若更急需维持外交收入/关键同盟，等空槽窗口再开间谍行动。",
+      "tools": [
+        "get_policies",
+        "get_spies",
+        "get_cities",
+        "get_city_production"
+      ],
+      "refs": [
+        "s30",
+        "s5"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "politics-policy-merchant-republic-old",
+      "title": "旧攻略说商人共和国+2商路？GS不要按这条规划容量",
+      "topic": "economy",
+      "signals": [
+        "商人共和国",
+        "Merchant Republic +2 trade routes",
+        "旧版商路容量",
+        "文明6旧攻略还能用吗"
+      ],
+      "advice": "不少旧版表把商人共和国政体的+2贸易路线容量写成通用效果；维基商路页明确标注那是原版only，在GS里不能把它当成凭空多两条路，也常被后期政府替换。规划商路容量应回到：对外贸易、每城市场/灯塔、巨像/大津巴布韦、特定伟人和GS贸易决议。二手中文清单若仍用商人共和国作为容量主要来源，只能当旧版参考。",
+      "stop": "如果你在GS已经建了商人却显示没有容量，先检查容量来源与当前政体，不要按旧攻略继续等一个不存在的+2。",
+      "tools": [
+        "get_trade_routes",
+        "get_policies",
+        "get_tech_civics",
+        "get_cities"
+      ],
+      "refs": [
+        "s7",
+        "s27"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "politics-policy-choose-by-bottleneck",
+      "title": "政策组队思路：先锁定瓶颈，再选升产能/金币/科研/外交",
+      "topic": "economy",
+      "signals": [
+        "政策卡怎么配",
+        "政策搭配",
+        "政策卡推荐",
+        "不知道插什么卡"
+      ],
+      "advice": "每张卡只在其条件存在时有用：造奇观才有奇观产能卡，有商业中心才吃Free Market类相邻加成，造移民只在那几回合吃Colonization，有间谍任务才吃外交卡。每回合或每个建设窗口问：现在最缺的是产能、金币、科研、伟人、忠诚还是外交票？先放能改变当前生产队列/现金流的那一张，其余槽再用通用稳定收益填充；新卡不一定比旧卡强，比较机会成本。",
+      "stop": "当某卡条件已消失（无相关建设、无相应区域、任务已完成）就视为空槽并尽快在窗口换掉；不要因“强度榜”把不生效的高阶卡留着。",
+      "tools": [
+        "get_policies",
+        "get_cities",
+        "get_city_production",
+        "get_trade_routes",
+        "get_game_overview"
+      ],
+      "refs": [
+        "s9",
+        "s28",
+        "s29",
+        "s32"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "politics-luxury-duplicates",
+      "title": "奢侈品副本怎么用：首份管宜居，冗余卖AI，别被议会禁令收割",
+      "topic": "economy",
+      "signals": [
+        "奢侈品有什么用",
+        "重复奢侈品",
+        "多余奢侈品怎么处理",
+        "宜居度奢侈品"
+      ],
+      "advice": "同一种奢侈品只需保留第一份来提供宜居度；资料说首份最多服务4座城市，后续副本通常不再增加宜居度，所以2-3份同种奢侈品常见的最佳用途是卖给没有它的邻国换金币（或换战略资源/另一个奢侈品）。也可用世界议会决议争取让副本额外宜居，但这种议案AI更常倾向禁止某奢侈品，通常不易通过；因此更需要会前防对手盯上你独有的奢侈品。",
+      "stop": "若你城市宜居度已紧缺，先别把影响自己城市的那份卖掉；只在确认首份覆盖足够、且交易不造成对手拿到关键战略后出售副本。",
+      "tools": [
+        "get_empire_resources",
+        "get_trade_options",
+        "propose_trade",
+        "get_cities",
+        "get_world_congress"
+      ],
+      "refs": [
+        "s40",
+        "s12"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "politics-trade-route-security",
+      "title": "商路能加金币也能被掠夺：先清沿途蛮族，重点路段留机动兵",
+      "topic": "economy",
+      "signals": [
+        "商路被掠夺",
+        "商人被杀",
+        "保护商路",
+        "蛮族骚扰商路"
+      ],
+      "advice": "商业路线是移动的收益，也会被蛮族或交战文明掠夺并中断。开局探明目的地与路径后，先清掉路线附近蛮族营地，尤其现金商路别穿过未清营地；对长路线可在中途靠道路布一支机动单位，借助商人自动铺出的道路快速增援。若某方向即将开战，就别把高收益商人派过去，提前改道或撤回容量。",
+      "stop": "若某条高账面收益路线需要长期驻军才能保、而驻军维护费抵消额外金币，换更短安全路线或等战后重开；不必为每条路线牵制主力野战军。",
+      "tools": [
+        "get_trade_routes",
+        "get_trade_destinations",
+        "get_map_area",
+        "get_strategic_map",
+        "get_units"
+      ],
+      "refs": [
+        "s40",
+        "s7"
+      ],
+      "rules": "GS"
+    }
+  ]
+}

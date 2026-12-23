@@ -1,0 +1,1587 @@
+{
+  "sources": {
+    "s1": {
+      "title": "How To Win A Culture Victory In Civilization 6",
+      "url": "https://www.thegamer.com/civilization-6-how-to-get-a-culture-victory/",
+      "lang": "en"
+    },
+    "s2": {
+      "title": "Religion (Civ6) | Civilization Wiki | Fandom",
+      "url": "https://civilization.fandom.com/wiki/Religion_(Civ6)",
+      "lang": "en"
+    },
+    "s3": {
+      "title": "Pantheon (Civ6) | Civilization Wiki | Fandom",
+      "url": "https://civilization.fandom.com/wiki/Pantheon_(Civ6)",
+      "lang": "en"
+    },
+    "s4": {
+      "title": "Theming bonus (Civ6) | Civilization Wiki | Fandom",
+      "url": "https://civilization.fandom.com/wiki/Theming_bonus_(Civ6)",
+      "lang": "en"
+    },
+    "s5": {
+      "title": "List of beliefs in Civ6 | Civilization Wiki | Fandom",
+      "url": "https://civilization.fandom.com/wiki/List_of_beliefs_in_Civ6",
+      "lang": "en"
+    },
+    "s6": {
+      "title": "Theological combat (Civ6) | Civilization Wiki | Fandom",
+      "url": "https://civilization.fandom.com/wiki/Theological_combat_(Civ6)",
+      "lang": "en"
+    },
+    "s7": {
+      "title": "How to win a religious victory on Deity (step by step guide) | CivFanatics Forums",
+      "url": "https://forums.civfanatics.com/threads/how-to-win-a-religious-victory-on-deity-step-by-step-guide.611163/",
+      "lang": "en"
+    },
+    "s8": {
+      "title": "Religious Victory for the Diplomatic Warmonger | CivFanatics Forums",
+      "url": "https://forums.civfanatics.com/threads/religious-victory-for-the-diplomatic-warmonger.650296/",
+      "lang": "en"
+    },
+    "s9": {
+      "title": "Religion mechanics in Civ 6 GS | CivFanatics Forums",
+      "url": "https://forums.civfanatics.com/threads/religion-mechanics-in-civ-6-gs.674834/",
+      "lang": "en"
+    },
+    "s11": {
+      "title": "Where Does Tourism Come From? | CivFanatics Forums",
+      "url": "https://forums.civfanatics.com/threads/where-does-tourism-come-from.646802/",
+      "lang": "en"
+    },
+    "s12": {
+      "title": "Explain National Parks to me... | CivFanatics Forums",
+      "url": "https://forums.civfanatics.com/threads/explain-national-parks-to-me.667268/",
+      "lang": "en"
+    },
+    "s13": {
+      "title": "Do I still need rock bands for Culture Victory? | CivFanatics Forums",
+      "url": "https://forums.civfanatics.com/threads/do-i-still-need-rock-bands-for-culture-victory.663141/",
+      "lang": "en"
+    },
+    "s14": {
+      "title": "Tourism guide? | CivFanatics Forums",
+      "url": "https://forums.civfanatics.com/threads/tourism-guide.668130/",
+      "lang": "en"
+    },
+    "s16": {
+      "title": "【文明6手把手教你过神】我想大家都搞错了，最容易的胜利方式其实是宗教胜利 - 哔哩哔哩",
+      "url": "https://www.bilibili.com/opus/662928696095539250",
+      "lang": "zh"
+    },
+    "s17": {
+      "title": "文明6宗教胜利详解__17173新网游频道_17173.com中国游戏第一门户站",
+      "url": "https://newgame.17173.com/content/08242022/105825468.shtml",
+      "lang": "zh"
+    },
+    "s18": {
+      "title": "文明6文化胜利过神经验分享__17173新网游频道_17173.com中国游戏第一门户站",
+      "url": "https://newgame.17173.com/content/08242022/164822971.shtml",
+      "lang": "zh"
+    },
+    "s19": {
+      "title": "Introduction - Civilization VI",
+      "url": "https://www.civilopedia.net/en-US/gathering-storm/concepts/tourism_1/",
+      "lang": "en"
+    },
+    "s20": {
+      "title": "Great Works, Relics, and Artifacts - Civilization VI",
+      "url": "https://www.civilopedia.net/en-US/gathering-storm/concepts/tourism_2/",
+      "lang": "en"
+    },
+    "s21": {
+      "title": "Seaside Resorts - Civilization VI",
+      "url": "https://www.civilopedia.net/en-US/gathering-storm/concepts/tourism_3/",
+      "lang": "en"
+    },
+    "s22": {
+      "title": "National Parks - Civilization VI",
+      "url": "https://www.civilopedia.net/en-US/gathering-storm/concepts/tourism_4/",
+      "lang": "en"
+    },
+    "s23": {
+      "title": "Themes and Theming - Civilization VI",
+      "url": "https://www.civilopedia.net/en-US/gathering-storm/concepts/tourism_5/",
+      "lang": "en"
+    },
+    "s24": {
+      "title": "Cultural Dominance - Civilization VI",
+      "url": "https://www.civilopedia.net/en-US/gathering-storm/concepts/tourism_6/",
+      "lang": "en"
+    },
+    "s25": {
+      "title": "Rock Band - Civilization VI",
+      "url": "https://www.civilopedia.net/en-US/gathering-storm/units/unit_rock_band/",
+      "lang": "en"
+    },
+    "s26": {
+      "title": "Glam Rock - Civilization VI",
+      "url": "https://www.civilopedia.net/en-US/gathering-storm/unitpromotions/promotion_glam_rock/",
+      "lang": "en"
+    },
+    "s27": {
+      "title": "Music Festival - Civilization VI",
+      "url": "https://www.civilopedia.net/en-US/gathering-storm/unitpromotions/promotion_music_festival/",
+      "lang": "en"
+    },
+    "s28": {
+      "title": "Album Cover Art - Civilization VI",
+      "url": "https://www.civilopedia.net/en-US/gathering-storm/unitpromotions/promotion_album_cover_art/",
+      "lang": "en"
+    },
+    "s29": {
+      "title": "Goes to 11 - Civilization VI",
+      "url": "https://www.civilopedia.net/en-US/gathering-storm/unitpromotions/promotion_goes_to/",
+      "lang": "en"
+    },
+    "s30": {
+      "title": "Arena Rock - Civilization VI",
+      "url": "https://www.civilopedia.net/en-US/gathering-storm/unitpromotions/promotion_arena_rock/",
+      "lang": "en"
+    },
+    "s31": {
+      "title": "Space Rock - Civilization VI",
+      "url": "https://www.civilopedia.net/en-US/gathering-storm/unitpromotions/promotion_space_rock/",
+      "lang": "en"
+    },
+    "s32": {
+      "title": "Religious Rock - Civilization VI",
+      "url": "https://www.civilopedia.net/en-US/gathering-storm/unitpromotions/promotion_religious_rock/",
+      "lang": "en"
+    },
+    "s33": {
+      "title": "Reggae Rock - Civilization VI",
+      "url": "https://www.civilopedia.net/en-US/gathering-storm/unitpromotions/promotion_reggae_rock/",
+      "lang": "en"
+    },
+    "s34": {
+      "title": "Indie - Civilization VI",
+      "url": "https://www.civilopedia.net/en-US/gathering-storm/unitpromotions/promotion_indie/",
+      "lang": "en"
+    },
+    "s35": {
+      "title": "Tourism (Civ6) | Civilization Wiki | Fandom",
+      "url": "https://civilization.fandom.com/wiki/Tourism_(Civ6)",
+      "lang": "en"
+    },
+    "s36": {
+      "title": "Religious Units and Pressure - Civilization VI",
+      "url": "https://www.civilopedia.net/en-US/gathering-storm/concepts/faith_6/",
+      "lang": "en"
+    },
+    "s37": {
+      "title": "Theological Combat - Civilization VI",
+      "url": "https://www.civilopedia.net/en-US/gathering-storm/concepts/faith_7/",
+      "lang": "en"
+    },
+    "s38": {
+      "title": "Ski Resort - Civilization VI",
+      "url": "https://www.civilopedia.net/en-US/gathering-storm/improvements/improvement_ski_resort/",
+      "lang": "en"
+    }
+  },
+  "cards": [
+    {
+      "id": "faith-pantheon-terrain-match",
+      "title": "万神先看地形与圣地落点，不追通用排名",
+      "topic": "religion",
+      "signals": [
+        "选万神",
+        "万神殿",
+        "极光之舞",
+        "沙漠民俗",
+        "神圣道路",
+        "大地女神"
+      ],
+      "advice": "标准速度攒到25信仰即可立万神。先决定第一、第二座圣地实际能吃到哪种相邻加成，再在极光之舞、沙漠民俗、神圣道路等相邻型万神中选与地形、改良与后续分城一致的一个；河神、神兵、丰产等通用项是在地形不配合时的备选，不要为了万神硬改本来不合适的城市落点。",
+      "stop": "脚本只示范神级宗教胜利选择，不是所有对局的固定答案；如果目标只是宗教辅助飞天或文化，优先选能立即兑现的生产、文化、信仰或住房，不必把万神当胜利前置。",
+      "tools": [
+        "advisor_religion",
+        "get_pantheon_beliefs",
+        "advisor_city"
+      ],
+      "refs": [
+        "s3",
+        "s16"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "faith-pantheon-survives-conversion",
+      "title": "万神与宗教分开算：丢教不等于丢万神",
+      "topic": "religion",
+      "signals": [
+        "万神被洗",
+        "没抢到先知",
+        "宗教辅助",
+        "万神保留吗"
+      ],
+      "advice": "万神是创教前的独立层，外来宗教把城市改为多数信仰时不会替换掉你的万神加成；追随者、创始人与强化等信条的效果则按你是否为创始者、以及该城当前多数宗教结算。已购买或建成的第三层礼拜建筑会实体留在圣地，不会随城市改宗而消失，但这不等于你还保有该宗教的全部效应。因而没发到教也能靠合适的万神做半宗教路线，或把原本的创教投入降级为生产力、信仰与文化的补充。",
+      "stop": "如果核心收益来自已选定宗教的信条或礼拜建筑，那么对方洗掉你的多数宗教就会停掉它；不要把万神仍在误判成宗教仍在。",
+      "tools": [
+        "advisor_religion",
+        "get_pantheon_beliefs",
+        "get_religion_spread"
+      ],
+      "refs": [
+        "s2",
+        "s3"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "faith-found-religion-race",
+      "title": "抢先知：圣地、神社与圣地祈祷的停手点",
+      "topic": "religion",
+      "signals": [
+        "抢不到先知",
+        "大预言家",
+        "发教太慢",
+        "圣地祈祷",
+        "神级宗胜"
+      ],
+      "advice": "首发占星术后尽早落下圣地，并用神社、圣地祈祷项目和大预言家点政策推动第一个先知。单城速发教与先补移民再铺多个圣地各有代价：前者快但容易忽视防蛮与近邻，后者产能稳却可能错过低价先知。根据侦察到的邻居、蛮族压力与被抢风险在两者间切换；圣地祈祷是买时间，不等于完整宗教基建已经成型。",
+      "stop": "标准图宗教名额有限且大预言家不可被俘获，界面显示名额将满时应先完成发教，不要继续按平时节奏补经济；若最后一位先知已落入他手，立刻停止为创教投项目，转向万神辅助路线。",
+      "tools": [
+        "advisor_religion",
+        "get_great_people",
+        "get_cities"
+      ],
+      "refs": [
+        "s7",
+        "s2"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "faith-work-ethic-holy-site-production",
+      "title": "职业道德把高相邻圣地变成生产力引擎",
+      "topic": "religion",
+      "signals": [
+        "职业道德",
+        "Work Ethic",
+        "圣地相邻",
+        "宗辅飞天",
+        "信仰不够锤"
+      ],
+      "advice": "Gathering Storm 的追随者信条「职业道德」让圣地提供等同于其信仰相邻加成的生产力。若已有稳定的高相邻圣地或能靠相邻万神、政策把圣地拉高，它能把本来只买宗教单位的信仰基建转成补学院、补兵和抢奇观的生产力；对刚创教、周边圣地只有低相邻的局，收益通常不如直接补文化的选项。",
+      "stop": "圣地被掠夺或人口／归属变化会削弱相邻，别把它当恒常工业区；要拿它补生产，就先保护圣地与所在边界，并留出区域相邻政策与工人改良的预算。",
+      "tools": [
+        "advisor_religion",
+        "advisor_city",
+        "get_cities"
+      ],
+      "refs": [
+        "s5",
+        "s16"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "faith-choral-music-culture-road",
+      "title": "合唱圣歌：用神社和寺庙同时铺文化",
+      "topic": "religion",
+      "signals": [
+        "合唱圣歌",
+        "Choral Music",
+        "文化不够",
+        "宗辅文化",
+        "没剧院"
+      ],
+      "advice": "「合唱圣歌」让神社与寺庙按本地产信仰提供等量文化，是 Religious Victory 之外也很实用的追随者信条：早期省下一部分剧院需求，更快开市政与政体；做文化胜利时也能把信仰基建直接接上文化引擎。若开局能确认会大量建神社、寺庙，且文化缺口比纯净信仰或产能更紧迫，优先拿它。",
+      "stop": "它不直接给旅游业绩，也不替代博物馆、伟人和末期乐队；如果宗教建筑本来就不准备普及，或更早就被 AI 抢走，不要为了它推迟时代关键市政或拿低效城市硬造寺庙。",
+      "tools": [
+        "advisor_religion",
+        "advisor_turn",
+        "advisor_city"
+      ],
+      "refs": [
+        "s5",
+        "s8"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "faith-reliquaries-relic-economy",
+      "title": "圣物箱只兑现遗物，不是通用旅游信条",
+      "topic": "religion",
+      "signals": [
+        "圣物箱",
+        "Reliquaries",
+        "遗物流",
+        "遗物旅游",
+        "圣米歇尔山"
+      ],
+      "advice": "「圣物箱」把遗物的信仰与旅游业绩乘三，故应和稳定产出遗物的机制一起选：圣米歇尔山给使徒殉道、使徒在神学战斗中阵亡生成遗物，波兰等遗物协同领袖更有价值。没有遗物槽与产出手段时，先拿合唱圣歌、职业道德或耶稣会教育更稳。",
+      "stop": "遗物不是即得旅游：槽位不足会暂存，启蒙及异教修正会压低对外宗教旅游，圣物箱也不修这些对手修正。若既没有坟山、孔提或遗物来源，也不准备围绕遗物建文化胜利，就不要单挂这个信条。",
+      "tools": [
+        "advisor_religion",
+        "advisor_wonder",
+        "get_religion_beliefs"
+      ],
+      "refs": [
+        "s5",
+        "s1"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "faith-jesuit-education-faith-buildings",
+      "title": "耶稣会教育：把信仰直接花成学院和剧院建筑",
+      "topic": "religion",
+      "signals": [
+        "耶稣会教育",
+        "Jesuit Education",
+        "信仰买建筑",
+        "宗辅",
+        "剧院建筑"
+      ],
+      "advice": "若信仰每回合高、又缺金币买建筑，耶稣会教育可用信仰购买学院与剧院广场内的建筑。对文化胜利特别顺：早期剧场、博物馆等若能用信仰补上，便少受金币和产能限制，同时保留高信仰城继续出伟人点。它适合产能或金币不足但圣地多的局，并不强迫每个城市都转宗教胜利。",
+      "stop": "购买建筑仍要先建区域，且花掉的是本来可购买传教士、使徒、自然学家或乐队的信仰；若已进入冲刺阶段，先计算这些终局买家的机会成本，别把最后一笔信仰提前锁进边际收益低的建筑。",
+      "tools": [
+        "advisor_religion",
+        "advisor_victory",
+        "advisor_city"
+      ],
+      "refs": [
+        "s5",
+        "s16"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "faith-founder-belief-scaling",
+      "title": "创教信条按结算方向选：什一税、朝圣、世界教会",
+      "topic": "religion",
+      "signals": [
+        "什一税",
+        "朝圣",
+        "世界教会",
+        "跨文化对话",
+        "创教信条",
+        "选信条"
+      ],
+      "advice": "创教信条决定你从追随者规模回收什么：什一税偏金币，朝圣按皈依城市返信仰，世界教会与跨文化对话分别把海外追随者变成文化和科技。要纯宗教胜利，优先评价朝圣对持续买与涨价宗教单位的续航；多线发展则看当前最缺的产出，别只背「最强信条」排行。",
+      "stop": "这些是创始人收益，不会给普通追随者同样回报，也需足够多城或信徒才回本；若只打算用万神不创教，按追随者与国家贡献选信条不是你的主线。",
+      "tools": [
+        "advisor_religion",
+        "get_religion_beliefs",
+        "advisor_victory"
+      ],
+      "refs": [
+        "s5",
+        "s16"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "faith-mosque-extra-spread-charge",
+      "title": "清真寺的价值在额外传教次数，且要尽早补上",
+      "topic": "religion",
+      "signals": [
+        "清真寺",
+        "Mosque",
+        "传教次数",
+        "礼拜建筑",
+        "圣索菲亚"
+      ],
+      "advice": "清真寺让在拥有它的城市里购买／建立的传教士和使徒多一次传教次数。它只需先在宗教里有这个礼拜信条，再在有圣地的城实际建出或买下清真寺才生效，所以创教时可以早点锁定，但别急着在没有可用单位的早期空烧信仰；若建筑已被抢占，则转向会议厅的生产、佛塔的宜居等实际能补短的选择。",
+      "stop": "AI 也会抢礼拜建筑，烟雾型攻略所谓「必拿、放心最后选」不是可保证的规则。若首选已被拿走，不要等待或换教，直接按现有选项补生产、宜居或传教机动。",
+      "tools": [
+        "advisor_religion",
+        "get_religion_beliefs",
+        "advisor_city"
+      ],
+      "refs": [
+        "s5",
+        "s7"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "faith-missionary-vs-apostle-contested",
+      "title": "传教士洗孤城，使徒打有争议的城",
+      "topic": "religion",
+      "signals": [
+        "买传教士还是使徒",
+        "使徒传教",
+        "uncontested",
+        "洗小城",
+        "宗教单位搭配"
+      ],
+      "advice": "传教士便宜、可买得早，适合在竞争少的地方洗小城、补本国空缺；使徒更贵，但能顶住神学战斗、选晋升，并在重压区靠胜仗成片转化。推进前先看整文明城市数是否过半，优先拿易洗小城冲过半多数，不要先啃人口最多、圣地最密且能不断补使徒的首都。",
+      "stop": "若对手有能力在你要塞重兵反洗，纯传教士队会被拦杀；反之，在没有神学威胁、只差偏远孤城时继续爆昂贵使徒就是浪费。你的单位全是你购买城市当刻的多数宗教，在已失守的城市补兵会买成别人的教。",
+      "tools": [
+        "advisor_religion",
+        "get_units",
+        "get_pathing_estimate",
+        "get_cities"
+      ],
+      "refs": [
+        "s2",
+        "s16"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "faith-apostle-translator-proselytizer-debater",
+      "title": "使徒晋升三条主线：译员、传道者、辩士",
+      "topic": "religion",
+      "signals": [
+        "译员",
+        "传道者",
+        "辩士",
+        "使徒晋升",
+        "Translator",
+        "Proselytizer",
+        "Debater"
+      ],
+      "advice": "晋升按任务挑：要跨文明主动洗大城，优先能放大对外城传教强度的译员与削减原有异教压力的传道者；要在敌方单位群面前护队、反杀和打开局面，优先辩士的宗教战斗力。城邦叶尔温作为宗主可挑全部候选晋升，配合莫斯科主教给使徒双晋升，才方便做极端组合；没有这些条件时，先拿一项能立即执行的晋升，不追理论完美搭配。",
+      "stop": "同一个城若用传道者一次就已过半，就别连叠第二次浪费次数；神学战斗队要保留晋升与最后一点价值，别把辩士拿去当最后一个一次性传教动作。晋升是购买后的有限选择，不能靠经验刷满。",
+      "tools": [
+        "advisor_religion",
+        "get_units",
+        "get_empire_resources",
+        "get_governors"
+      ],
+      "refs": [
+        "s8",
+        "s16"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "faith-theological-combat-area-swing",
+      "title": "神学战斗是范围压力交换，不只是杀一个单位",
+      "topic": "religion",
+      "signals": [
+        "神学战斗",
+        "宗教胜负",
+        "宗教辩论",
+        "杀使徒",
+        "宗教压力"
+      ],
+      "advice": "使徒或审判官主动接战，传教士与上师只能挨打；仅在邻接且攻击方有足够移动力接手目标格时能打。单位死亡会在10格内让胜者宗教获大量压力，并削减败者等量压力，其价值常高于浪费一次传教次数。把敌使徒引到你占优_场地、先削对方血量，再让我方强单位收尾；战场上的宗教单位还可吃夹击／支援。",
+      "stop": "若战损会让我方在敌方下一回合反杀，就后撤而不是硬换；不要用无战力传教士送给对手当经验。商路、邻近城被动传播和范围战斗胜负不是同一个数值，别把某次大胜当成整图自动获胜。",
+      "tools": [
+        "advisor_religion",
+        "get_units",
+        "get_unit_targets",
+        "get_religion_spread"
+      ],
+      "refs": [
+        "s6",
+        "s9"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "faith-combat-stacking-and-holy-ground",
+      "title": "神学战力先叠来源：神权、宗教修会、主场与晋升",
+      "topic": "religion",
+      "signals": [
+        "神学战力",
+        "不够打",
+        "神权政体",
+        "宗教修会",
+        "辩士",
+        "保卫信仰"
+      ],
+      "advice": "神学战斗力是双方修正比大小：辩士给普遍战斗加成，神权政体与宗教修会政策也直接加；在信奉该教的城市防守还有圣地／圣城类主场优势，审判官在本方领土特别强。若数值不足，先补政体、政策与晋升，再选择在己方圣地附近打；不要只看单位面板的固定宗教强度。",
+      "stop": "地形与防御改良的通常战力修正不照搬到神学战斗，真正能靠的是宗教归属、领地、晋升、夹击已适用的规则与重伤惩罚；若己方单位已经残血、又不能在领土内补血，换政策也救不了这次冒险，应退回圣地或城中。",
+      "tools": [
+        "advisor_religion",
+        "get_units",
+        "get_policies"
+      ],
+      "refs": [
+        "s6",
+        "s16"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "faith-guru-field-healing-escort",
+      "title": "上师是移动补给，使徒要成队而非送单",
+      "topic": "religion",
+      "signals": [
+        "上师",
+        "Guru",
+        "使徒残血",
+        "回复宗教单位",
+        "阵型"
+      ],
+      "advice": "本国或领土内靠近圣地能恢复宗教单位，远征敌境则通常要靠上师在野外治疗周围友方宗教单位；上师和残血使徒不要裸冲。编成时让强力使徒站前排或包住上师，至少两三个单位相互支援，进敌境后保留退路和水面不能作战这一地形限制来护住伤员。",
+      "stop": "上师治疗次数有限且自身不能主动神学攻击，队伍已安全、只差最后洗城时不要再添置；面对数倍敌使徒的包围，先分批撤回圣地区域补血，比把整队留在敌境换命稳。",
+      "tools": [
+        "advisor_religion",
+        "get_units",
+        "get_unit_targets",
+        "get_pathing_estimate"
+      ],
+      "refs": [
+        "s16",
+        "s6"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "faith-apostles-hold-final-charge",
+      "title": "战斗型使徒留住最后一次传教，但不要为保次数输掉战争",
+      "topic": "religion",
+      "signals": [
+        "使徒别用最后一次",
+        "传教次数",
+        "神学战争",
+        "使徒什么时候传教"
+      ],
+      "advice": "使徒一般三次传教机会。若它承担辩士、护卫或群战任务，通常不要把次数全部花光：耗完次数单位会消失，保留一点即可在打赢范围战斗时继续转化周边城市。只在胜负将近或该传教士的角色已完成时把末次用掉；晋升和当前血量决定它是否该退回防守。",
+      "stop": "这不是硬性禁令：某次末次传教就能让一个文明过半，或马上结束整场，当然直接兑现。把每只使徒都永久留作战斗储备也会让信仰变成僵尸单位，超过需要的战斗队就该转传教或停止购买。",
+      "tools": [
+        "advisor_victory",
+        "get_units",
+        "get_religion_spread",
+        "advisor_religion"
+      ],
+      "refs": [
+        "s8",
+        "s9"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "faith-inquisition-timing",
+      "title": "先发宗教裁判所，还是先强化宗教？",
+      "topic": "religion",
+      "signals": [
+        "宗教裁判所",
+        "审判官",
+        "Inquisition",
+        "对手在洗我",
+        "先强化还是先审判"
+      ],
+      "advice": "发完教后，你未必能马上凑齐理想的全部信条。若附近敌人已经连续派传教士、使徒入境，先用已有使徒发起宗教裁判所：这个动作只需一次且永久有效，有资格的城市即可用信仰购买审判官，以较低成本清除外来压力、守住圣地基建；若没有即时洗教威胁，则可先找合适时机强化完宗教，拿到想要的第二组信条并解锁下一步。",
+      "stop": "若你忘记购买城市当前多数宗教是谁，补充的可能是对手的异教单位。裁判所是防守选项，不是自动胜利：敌军大军压境时仍要配合神学战斗与单位站位，不能只买一个审判官就觉得城稳了。",
+      "tools": [
+        "advisor_religion",
+        "get_units",
+        "get_religion_spread",
+        "get_pending_decisions"
+      ],
+      "refs": [
+        "s9",
+        "s6"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "faith-defend-early-with-held-missionaries",
+      "title": "创教后先守家与扩张，别急着把第一波传教士送出国",
+      "topic": "religion",
+      "signals": [
+        "早期被洗",
+        "创教后干什么",
+        "传教士守家",
+        "神级邻居",
+        "宗教防御"
+      ],
+      "advice": "新宗教刚起时通常缺兵力、缺使徒、城市人口低。先把自己关键城改回多数宗教并留少量传教士应急、补防务，等能买到使徒、有上师或神权加成才发动大规模外传；中文实战帖常用先备数只传教士守城、再攒使徒一波下山作为节奏模板。",
+      "stop": "「先囤五六个使徒一定稳」是经验，不是硬性保修。若周边没人施压而胜利在望，提前洗无争议小城更快；若强敌已准备把全部城洗掉，纯等待会被拆基建，必须更早转防守反制。",
+      "tools": [
+        "advisor_turn",
+        "advisor_religion",
+        "get_units",
+        "get_religion_spread"
+      ],
+      "refs": [
+        "s16",
+        "s17"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "faith-yerevan-moksha-promotion-combo",
+      "title": "叶尔温与莫斯科的晋升组合，不是宗教胜利的前提",
+      "topic": "religion",
+      "signals": [
+        "叶尔温",
+        "莫斯科教主",
+        "使徒双晋升",
+        "Yerevan",
+        "宗教城邦"
+      ],
+      "advice": "叶尔温宗主让使徒能从完整晋升池中挑，而不是只看随机三项；莫斯科主教的最终晋升让该城买到的使徒多一个晋升，适合把译员、传道者、辩士或保留战斗的角色组合起来。若同时掌控两者，可以把宗教采购与使徒队集中在那座城；没有宗主也不等于宗胜不可行，只是更依赖普通使徒、传教士和团队作战。",
+      "stop": "不要为一城宗主长期投错远距离环保卫、法律或文化城邦，尤其当AI已拿下同名宗主在打宗教拉锯时；如果莫斯科未升到双晋升、或主要买兵城并未奉你的多数教，凑组合没有意义。",
+      "tools": [
+        "advisor_religion",
+        "get_empire_resources",
+        "get_city_states",
+        "get_governors"
+      ],
+      "refs": [
+        "s8",
+        "s9"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "faith-majority-count-small-cities",
+      "title": "宗教胜利数的是城，不是人口：先挑小城过半",
+      "topic": "religion",
+      "signals": [
+        "宗教胜利条件",
+        "过半城市",
+        "小城好洗",
+        "还差一城",
+        "怎么赢宗教"
+      ],
+      "advice": "宗教胜利要求你的宗教在每个其他主要文明都成为多数，即该文明超过一半的城市奉它为多数，不是全图过半人口，也不把城邦算入对手。若目标有十城，先让五座中小城归顺比死磕大城快；同回合让剩余多数城达标即可结束。神权政体、清真寺和译员／传道者组合，是把一次远征变为多城过半的手段。",
+      "stop": "已转换城市若被敌方审判官或使徒一次翻回，城数会立刻倒退；在全图未稳定前不要把领先当胜利。标准速度下科技／文化胜利竞争同样存在，冲刺宗教胜利时也要定期看其他胜利进度。",
+      "tools": [
+        "advisor_victory",
+        "advisor_religion",
+        "get_cities",
+        "get_religion_spread"
+      ],
+      "refs": [
+        "s2",
+        "s17"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "faith-holy-order-unit-discount",
+      "title": "圣秩：宗教单位七折，和神权折上折",
+      "topic": "religion",
+      "signals": [
+        "圣秩",
+        "Holy Order",
+        "宗教单位太贵",
+        "使徒越来越贵",
+        "神权政体折扣"
+      ],
+      "advice": "强化信条里的圣秩让传教士与使徒购买价降低30%，与神权政体对信仰购买的折扣叠加，且单位死亡后照样能持续享受，属于宽宗教局最稳的长期省信仰。若你的痛点正是使徒随购买次数涨价、需要长期持续补队，这比一次性多几次传教更值。",
+      "stop": "圣秩只打折传教士与使徒，不优惠上师、审判官、自然学家或乐队，也不降低建筑价格。若你主要买这些、或宗教队已足够，优先对比宗教修会的战斗加成、巡回传教的覆盖或修道隔离的防守价值。",
+      "tools": [
+        "advisor_religion",
+        "get_policies",
+        "get_cities"
+      ],
+      "refs": [
+        "s5",
+        "s6"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "faith-inquisitor-home-turf",
+      "title": "审判官是本土反击牌，不要拿去远国传教",
+      "topic": "religion",
+      "signals": [
+        "审判官怎么用",
+        "Inquisitor",
+        "异教翻回",
+        "自家城被洗",
+        "主场神学战斗"
+      ],
+      "advice": "发起裁判所后，审判官的价值偏向防守：在本方领土神学战斗特别强，并可从自己城市移除其他宗教。让敌军使徒或传教士先把次数耗在你城上，再用本土审判官应战，地点、回血与单位类型都对你有利；若需要远国扩张，仍应靠使徒和传教士，不要把有限信仰耗在审判官远征。",
+      "stop": "审判官在外土没有同样的＋35主场优势，也不是高效扩张的传教工具；若某座城已归敌且不在你手，单派审判官不能解决，仍需使徒、范围战斗或先处理敌方部队。",
+      "tools": [
+        "advisor_religion",
+        "get_units",
+        "get_unit_targets",
+        "get_religion_spread"
+      ],
+      "refs": [
+        "s36",
+        "s6"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "faith-evangelize-beliefs-before-spending-apostle",
+      "title": "使徒还可传道开发信条：别只会点神学攻击",
+      "topic": "religion",
+      "signals": [
+        "使徒还有什么用",
+        "强化宗教",
+        "Evangelize Belief",
+        "选崇拜信条",
+        "开发信条"
+      ],
+      "advice": "使徒除了传教，还能执行传播新的宗教信条：先发教得到初始信条后，后续用使徒补上崇拜建筑与强化信条。开局就应把想要的礼拜建筑和关键强化列成优先序，拿到可用使徒时先看界面能否补到目标，别在看到想要的强化前就把所有使徒斥候当一次性传教器；AI 也会抢礼拜建筑。",
+      "stop": "正面宗教压力已威胁圣地时，先发裁判所保单位与基建，可能比贪最后一组信条更重要；如果目标信条早已被抢，就接受次优，不要为一个已不可得的选项长期囤着不开发的使徒。",
+      "tools": [
+        "advisor_religion",
+        "get_religion_beliefs",
+        "get_units",
+        "get_pending_decisions"
+      ],
+      "refs": [
+        "s36",
+        "s5"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "faith-monastic-isolation-combat-insurance",
+      "title": "修道隔离：只保战斗赔掉的压力，不保被洗的城",
+      "topic": "religion",
+      "signals": [
+        "修道隔离",
+        "Monastic Isolation",
+        "神学打输了",
+        "防守信条",
+        "压力被减"
+      ],
+      "advice": "修道隔离让你在神学战斗败北时不承受败者的那部分宗教压力损失，因此适合前线会输少量单位、但城很多且不想一个使徒阵亡就连累十格城的情况。它是防守保险，不增加胜率或传教量，也不阻止敌方使徒直接用次数洗城。",
+      "stop": "若你的战略是主动靠战斗翻转大片城市，拿修道隔离不会让你更容易赢，远不如增加战斗力的宗教修会、保卫信仰或节省军费的圣秩；城市腹地很小、没有失地风险时也不需要买这份保险。",
+      "tools": [
+        "advisor_religion",
+        "get_religion_beliefs",
+        "get_religion_spread"
+      ],
+      "refs": [
+        "s5",
+        "s6"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "faith-scripture-versus-itinerant",
+      "title": "经文还是巡回传教士：先看城市距与地图形状",
+      "topic": "religion",
+      "signals": [
+        "经文",
+        "巡回传教士",
+        "Scripture",
+        "Itinerant Preachers",
+        "自动传播强化",
+        "距离传播"
+      ],
+      "advice": "经文让你的宗教从邻近城市压力传播更强（并随印刷术解锁再提高），偏密铺、城挨城的本土扩散；巡回传教士把被动传播距离拉远约三成，适合城距较大、希望覆盖边界外的稀疏空间。被动压力只是低维护的底噪，前期低压力时更显著，对重点大城仍需主动单位。",
+      "stop": "对手在自家城市能用审判官清掉外来宗教，单靠接通邻城被动传播并不能替代使徒；地图若本来密到几乎每城都摸得到，拉距离的收益会明显低于提高压力强度。",
+      "tools": [
+        "advisor_religion",
+        "get_religion_spread",
+        "get_cities"
+      ],
+      "refs": [
+        "s5",
+        "s7"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "faith-condemn-heretics-vs-theological-combat",
+      "title": "战争时可用军事单位铲除异教使者，但不要当普遍手段",
+      "topic": "religion",
+      "signals": [
+        "Condemn Heretic",
+        "审判异端",
+        "踩死传教士",
+        "军事杀宗教单位",
+        "防止被洗"
+      ],
+      "advice": "与某文明开战时，普通军事单位能踩死其宗教单位；这能移除对方未来传教次数，适合已有战争且不想拿自己宝贵使徒换命的局面。但它只在相应战争或世界议会授权等条件下可用，且对败者宗教的压力削减远小于神学战斗、也不给己方加宗教压力，所以不能替代使徒推进。",
+      "stop": "和平时不能随意用军事单位清除宗教单位，为踩传教士主动宣战还要付出生产、外交与战争疲劳成本；若你目标是宗教胜利而非征服，先评估战争会不会破坏更需要的防守节奏与被其他AI趁虚而入。",
+      "tools": [
+        "advisor_religion",
+        "get_diplomacy",
+        "get_world_congress",
+        "get_units"
+      ],
+      "refs": [
+        "s6",
+        "s37"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "faith-grow-population-to-resist",
+      "title": "大城市更难洗：增长与食物就是宗教防线",
+      "topic": "religion",
+      "signals": [
+        "防被洗",
+        "人口抵抗传教",
+        "城市越大越好洗吗",
+        "宗教防御",
+        "增长反制"
+      ],
+      "advice": "市民按各宗教累计压力占比分配，城市人口越多，敌传教士要推过你的多数门槛就需要更多次数。对手宗教攻势强时，补住房、宜居与食物让关键城成长，常比只追建一个审判官更能拖慢连续洗教；尤其高产粮领袖可用人口堆出天然抗性。",
+      "stop": "增长不是万能盾：人口增长也会给当前多数宗教加压力，若城市已落入敌教，继续增长反而会强化对方的多数。先夺回多数，再以增长守；城界被切、圣地被占或对手用传道者削压力时，单纯加人口仍挡不住重兵。",
+      "tools": [
+        "advisor_religion",
+        "advisor_city",
+        "inspect_city"
+      ],
+      "refs": [
+        "s2",
+        "s36"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "faith-religious-city-state-envoys",
+      "title": "宗教城邦优先看耶路撒冷、叶尔温与信仰收益",
+      "topic": "religion",
+      "signals": [
+        "宗教城邦",
+        "叶尔温宗主",
+        "耶路撒冷",
+        "使者给谁",
+        "怎么涨信仰"
+      ],
+      "advice": "使者投给宗教类城邦可换信仰收益并争求宗主：耶路撒冷直接增强信仰；叶尔温更关键，宗主后使徒能自由挑选晋升而不只抽三项，配合莫斯科双晋升能做出译员、传道者或辩士专精。你的信仰产出高但缺单位质变时，宗教城邦使者往往比一个普通文化小加成更值得。",
+      "stop": "若你发教已成问题、信仰基数很小或根本买不起使徒，先投外交/科技等即时收益更稳；叶尔温的晋升自由只在你准备反复购买使徒时兑现，单纯买传教士的局不必为其All-in，也不应忽略其他AI会派使者抢宗主。",
+      "tools": [
+        "advisor_religion",
+        "get_city_states",
+        "get_empire_resources",
+        "send_envoy"
+      ],
+      "refs": [
+        "s2",
+        "s8"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "faith-generation-benchmark",
+      "title": "信仰预算：把信仰增速与单位支出放在同一张表",
+      "topic": "religion",
+      "signals": [
+        "信仰每回合多少",
+        "鸽产能不够",
+        "宗教经济",
+        "信仰预算",
+        "买不起使徒"
+      ],
+      "advice": "宗教胜利的瓶颈是能否持续购买越来越贵的单位。用当前每回合信仰对照当前回合数作一个粗略压力测试（标准速度、纯宗胜路线），低于这个节奏通常要尽早多补圣地、宗教建筑和信仰政策，或减少无关支出。信仰来自圣地、神社寺庙、城邦、万神与追随者信条，应尽早把它当第二生产线，而不是等到想买使徒时才临时造。",
+      "stop": "这个对照是社区经验，不是引擎公式，不同难度、地图、文明与胜负方式不能照抄；如果你信储已足够买完目标城，继续囤到每回合数字漂亮却不去亲自洗教就是边际收益为零，应转成传教士、使徒、上师与必要的文化胜利对冲。",
+      "tools": [
+        "advisor_religion",
+        "get_game_overview",
+        "get_cities",
+        "advisor_turn"
+      ],
+      "refs": [
+        "s2",
+        "s7"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "faith-culture-victory-tourism-race",
+      "title": "文化胜利是旅游业绩的竞赛，不是文化值排行榜",
+      "topic": "victory",
+      "signals": [
+        "文化胜利条件",
+        "文化高为什么没赢",
+        "旅游业绩和文化值区别",
+        "国内游客",
+        "外国游客"
+      ],
+      "advice": "文化值累积主要抬高你方国内游客，是抵御别人文化胜利的防守盘；旅游业绩才是主动吸引外国游客、向其他文明输出文化压力的引擎。获胜看自己的外国游客是否超过任一对国内游客最高者。所以文化产出要用来解锁更强市政、奇观和政策，但每回合旅游业绩的来源与对每个对手的实际修正才是冲线指标；只爆剧院文化而缺旅游来源会长时间不赢。对单个文明取得文化支配还会让通往其城市的商路多产金币、间谍任务更快、你的忠诚压力更强，可作为额外战略红利，但胜利仍需对所有剩余主要文明取得支配。",
+      "stop": "一旦你已成为对更多文明的压倒性文化优势，不必继续为了文化值而错过直接旅游；同时别只看总旅游，要翻到文化胜利页看最高文化对手的国内游客与对其修正，必要时把资源转去针对最强者。",
+      "tools": [
+        "advisor_victory",
+        "get_culture_victory",
+        "advisor_turn"
+      ],
+      "refs": [
+        "s1",
+        "s35",
+        "s19",
+        "s24"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "faith-meet-civs-early-for-tourism",
+      "title": "越早遇到所有文明，越早开始累积对他们的旅游",
+      "topic": "victory",
+      "signals": [
+        "需要探索吗",
+        "为什么旅游不加给某国",
+        "早遇文明",
+        "侦察兵",
+        "海图探索"
+      ],
+      "advice": "旅游业绩从你与该文明相遇那一刻才开始对它施加累积压力；越早遇到更多主要文明，就越早吃满后期旅游产出并拉动胜利进度。侦察兵、桨帆船及和平地缘探索因此不只是抢村子，也是在开旅游账户；中期也要主动找出地图上尚未谋面的孤岛或内陆文明，不要等卫星时代才想起他们。",
+      "stop": "探索要服务于生存与胜利：若蛮族或近邻已威胁圣地、分城，先把资源用在防卫和必要单位，再补探索；遇到更多AI同时会扩大需要影响的对象，别误以为多认识人就自动更快赢。",
+      "tools": [
+        "advisor_victory",
+        "get_diplomacy",
+        "get_game_overview"
+      ],
+      "refs": [
+        "s1",
+        "s35"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "faith-tourism-open-borders-trade",
+      "title": "逐国谈旅游：开放边界与商路各＋25%，先打开对的目标",
+      "topic": "victory",
+      "signals": [
+        "开放边界旅游",
+        "商路加旅游",
+        "旅游修正",
+        "对某国旅游低",
+        "不同政体旅游"
+      ],
+      "advice": "Gathering Storm 中旅游对每个文明分别结算，开放边界和一条国际商路各提供＋25%，彼此相加；再叠加政策、伟人、联盟等。对文化胜利来说，应与尽可能多、尤其是你拿到旅游来源的对手维持开放边界及至少一条往返商路，并在文化胜利概览里逐国检查为何某强国旅游低。不同政体会按双方组合给旅游惩罚（最高可达约四成），末期可把政体差异纳入权衡；和平关系比盲目改政体更能稳住这些加成。",
+      "stop": "开放边界需要对方同意，战争、谴责或过高厌战会切断条件；为了刷旅游而反复革命换政体通常损失更大，先算已获得的加成与失去的奇观/政策产出。旅游修正只影响当前输出，不等于自动弥补内容来源不足。",
+      "tools": [
+        "advisor_victory",
+        "get_culture_victory",
+        "get_diplomacy",
+        "get_trade_routes"
+      ],
+      "refs": [
+        "s35",
+        "s1"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "faith-online-communities-trade-tourism",
+      "title": "在线社区：让既有国际商路再多带＋50%旅游",
+      "topic": "victory",
+      "signals": [
+        "Online Communities",
+        "在线社区",
+        "商路旅游政策",
+        "后期挂什么卡",
+        "旅游政策卡"
+      ],
+      "advice": "后期市政政策「在线社区」在国际商路存在时额外＋50%旅游业绩，对该对手是相加的修正。若你已经铺出多条对外商路、与目标维持和平和开放边界，把它与商路数量一起兑现，能把常规旅游输出显著推高；这是把贸易网络转成文化胜利的典型杠杆。",
+      "stop": "若只有一条商路、连不到高文化对手，或你正缺使者/伟人/生产等其他关键政策槽，就按当前每回合实际收益比较，不要为挂它放弃更紧迫的唯一加成；它也无法弥补没有开放边界或商路被战争切断。",
+      "tools": [
+        "advisor_victory",
+        "get_policies",
+        "get_trade_routes",
+        "get_culture_victory"
+      ],
+      "refs": [
+        "s35",
+        "s1"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "faith-great-work-multipliers-pingala",
+      "title": "巨作旅游靠堆倍数：平伽拉的策展人与政策集中兑现",
+      "topic": "victory",
+      "signals": [
+        "巨作旅游少",
+        "平伽拉",
+        "Curator",
+        "策展人",
+        "伟人安排",
+        "旅游倍数"
+      ],
+      "advice": "巨作基础旅游先由槽位、时代与科技决定，再被总督、政策和伟人放大。把平伽拉派到集中最多艺术、音乐、文学槽的城市并升出策展人类别，使该城巨作旅游翻倍；再配合印刷术强化著作、相应政策强化艺术/文物/音乐，把有限巨作放大。多巨作城应优先承接高产出作品，别把伟大作品空置在无加成小城。",
+      "stop": "策展人只强化所在城的巨作，不是全帝国自动生效；如果城里槽少、作品分散，先迁作品或改派总督，别只升头衔却留在空城。强化政策占槽有成本，要根据哪些来源已存在来挂，不押在没有作品可加成的倍率上。",
+      "tools": [
+        "advisor_victory",
+        "get_governors",
+        "get_great_works",
+        "advisor_city"
+      ],
+      "refs": [
+        "s14",
+        "s35"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "faith-great-writers-early-but-slots-first",
+      "title": "著作滚雪球早，但先确认有槽位再接大作家",
+      "topic": "victory",
+      "signals": [
+        "大作家",
+        "著作旅游",
+        "早期文化胜利",
+        "槽位不够",
+        "大作家刷不起来"
+      ],
+      "advice": "Gathering Storm 中每件著作基础少量旅游业绩，研究印刷术后翻倍，且大作家较早、花费伟人点较低，可迅速塞满早期剧场。想在工业前结束的文化局，应早铺有剧场与著作槽的城市、用伟人点与剧场区项目拿大作家，让每件著作赶在印刷后吃满收益；但只招募不建槽会让后到的大作家无家可归。",
+      "stop": "若你没有坎帕蛮多剧场或宫殿等槽位，先补槽与剧院，不要盲目抢大作家到伟人栏溢出；若计划走宗教遗物或公园路线，政府采购伟人的信仰可优先给能立刻落地的艺术/文物而非边际收益越来越低的作品。",
+      "tools": [
+        "advisor_victory",
+        "get_great_people",
+        "get_great_works",
+        "advisor_city"
+      ],
+      "refs": [
+        "s11",
+        "s35",
+        "s20"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "faith-themed-art-museum",
+      "title": "艺术博物馆主题化：同类型、不同伟大艺术家三件套",
+      "topic": "victory",
+      "signals": [
+        "艺术馆怎么主题化",
+        "主题化条件",
+        "Art Museum",
+        "画作类型",
+        "艺术品组合"
+      ],
+      "advice": "艺术博物馆放满三件后，若三件属同一艺术类型（雕刻、肖像、风景、宗教），且来自三位不同的大艺术家，就触发主题化，使该馆所有作品的文化与旅游业绩翻倍。招募大艺术家前就规划类型：不要连续挑同类型却都是同一人，或混搭类型；用交易、调槽把同型异作者集中到一馆，同作者重复作品会拉低该馆收益。",
+      "stop": "主题化必须填满三件精确匹配，不强求也不要硬把非同型作品塞满期待翻倍；普通奇观或其他展馆可作溢出去处。克里斯蒂娜等领袖有自动主题化能力时，优先用有至少三槽的建筑填满，但不是所有文明都能无脑照搬。",
+      "tools": [
+        "advisor_victory",
+        "get_theming_helper",
+        "get_great_works",
+        "get_great_people"
+      ],
+      "refs": [
+        "s4",
+        "s23"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "faith-themed-archaeological-museum",
+      "title": "考古博物馆主题化：同时代、不同文明的三件文物",
+      "topic": "victory",
+      "signals": [
+        "考古博物馆",
+        "文物主题化",
+        "Archeological Museum",
+        "挖坟",
+        "不同文明"
+      ],
+      "advice": "考古博物馆的三件文物需来自同一时代、但属于不同文明，才能触发主题化并翻倍该馆文化与旅游。建造考古学家时先看目标时代已有文物、是否能从多个文明（城邦、自由城市、蛮族都按不同文明计）凑齐；规划数座博物馆，保留同代异源文物，不要把三个同源或跨时代文物硬塞满期待翻倍。文物只能满馆间交换，出土前就要想好分配。",
+      "stop": "如果你的版图没有足够古遗址或来不及建馆、挖出三件，别把文化遗产路线当必胜；此时用艺术博物馆、国家公园或遗物替代。为了凑主题去掠夺或远战并不天然值得，预算与外交代价可能高于额外旅游。",
+      "tools": [
+        "advisor_victory",
+        "get_theming_helper",
+        "get_great_works",
+        "advisor_city"
+      ],
+      "refs": [
+        "s4",
+        "s14"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "faith-hermitage-art-overflow",
+      "title": "主题化之外的画作去冬宫：不浪费每件艺术",
+      "topic": "victory",
+      "signals": [
+        "多余艺术品",
+        "冬宫",
+        "Hermitage",
+        "艺术品放不下",
+        "不主题的画怎么办"
+      ],
+      "advice": "主题化要同型异作者，但大艺术家的产出总会有类型或作者撞车。工业时代冬宫有额外四个艺术槽，且没有博物馆那种同作者叠放就大幅掉产的惩罚，并给大艺术家点数，适合当艺术溢出仓库；把能主题的三件留给博物馆，剩余画作放冬宫、阿帕达纳或百老汇等槽位，仍能变文化、旅游和伟人点。",
+      "stop": "冬宫是奇观，有生产与抢建机会成本，不是每局必造；若你还没凑到足够大艺术家、或主城更缺关键国家公园/奇观，先别为仓库而造仓库。检查实际槽位与产出，不把未主题化的画当主题化。",
+      "tools": [
+        "advisor_victory",
+        "advisor_wonder",
+        "get_great_works",
+        "advisor_city"
+      ],
+      "refs": [
+        "s14",
+        "s1"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "faith-relic-tourism-engine",
+      "title": "遗物流：圣物箱乘三，先有稳定遗物来源再围绕它建馆",
+      "topic": "victory",
+      "signals": [
+        "遗物旅游",
+        "圣物箱",
+        "殉道使徒",
+        "圣米歇尔山",
+        "康提遗物",
+        "宗教旅游"
+      ],
+      "advice": "遗物基础提供信仰与旅游，圣物箱把两者乘三，圣米歇尔山使新造使徒自带殉道并给槽位；让这些使徒在神学战斗阵亡可稳定产出遗物。若再叠圣瓦西里升天大教堂等宗教旅游增幅，单件遗物可贡献可观旅游。适合波兰等有遗物协同的领袖，或愿意用使徒队打神学战、又走文化胜利的信仰强国。",
+      "stop": "这是一条需要多重前置的特殊流派：没有殉道或康提等来源、没有圣物箱与槽位、或对手已研究启蒙且你没建基督像时，遗物旅游会打折，投入可能不如通用巨作/公园。不要把宗教胜利的战斗队伍和旅游遗物队混为一谈，阵亡应是计划产出而非无谓送死。",
+      "tools": [
+        "advisor_victory",
+        "advisor_religion",
+        "get_religion_spread",
+        "advisor_wonder",
+        "get_great_works"
+      ],
+      "refs": [
+        "s35",
+        "s5",
+        "s20"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "faith-religious-tourism-counters",
+      "title": "遗物/圣地旅游的两把削弱刀：异教与启蒙，基督像只解后者",
+      "topic": "victory",
+      "signals": [
+        "遗物旅游减半",
+        "启蒙",
+        "Enlightenment",
+        "基督像",
+        "Cristo Redentor",
+        "对面文化胜利怎么防"
+      ],
+      "advice": "宗教旅游会因两种不同情形减半：你创始的宗教与目标所奉不同（未创教时这条不同宗教惩罚不适用），以及目标已研究启蒙使遗物等受减；建造基督像可忽略启蒙造成的减益，并强化海滨度假区，但不会取消异教那一项。作为文化输出方，要逐项查看；作为文化胜利防守方，若对手明显依赖遗物旅游，优先考虑早开启蒙、传播不同宗教，或阻止其关键宗教奇观。",
+      "stop": "若对手旅游主要是著作、公园、巨作等普通来源，这两把刀完全无效；试图靠改教或追启蒙拖文化胜利，不能替代提升自己文化值、国内游客和保护关键城市。",
+      "tools": [
+        "advisor_victory",
+        "advisor_wonder",
+        "get_culture_victory",
+        "get_religion_spread"
+      ],
+      "refs": [
+        "s35",
+        "s1"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "faith-appeal-planning-for-parks",
+      "title": "公园与海滨度假区先看魅力：定居期就保护高魅力地",
+      "topic": "victory",
+      "signals": [
+        "魅力",
+        "Appeal",
+        "国家公园选址",
+        "树林加魅力",
+        "不能建矿山",
+        "旅游地块"
+      ],
+      "advice": "国家公园旅游等于四格魅力之和，海滨度假区也按魅力给旅游，所以早期应把海岸、山湖、树林、自然奇观旁的连片高魅力地当成未来景区。少在核心景观旁压矿场、采石场和减魅力的工业改良；后期可植林提高相邻魅力、清除雨林/沼泽并建埃菲尔铁塔等全球加魅力奇观。把未来四格先保持无区域无改良，能少走拆改弯路。",
+      "stop": "不必为了每一格魅力牺牲全部产能：只圈真正连片的候选区，其余地照常改良。若地块已经被高价值区域占据、或整张图本来就低魅力且没条件补，改走巨作、遗物、摇滚乐队等其他旅游来源更实际。",
+      "tools": [
+        "advisor_city",
+        "get_map_area",
+        "inspect_tile",
+        "advisor_districts"
+      ],
+      "refs": [
+        "s12",
+        "s14"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "faith-national-park-placement",
+      "title": "国家公园四格菱形：同城、全魅力合格或无改良",
+      "topic": "victory",
+      "signals": [
+        "国家公园怎么造",
+        "自然学家",
+        "四格菱形",
+        "魅力要求",
+        "山可不可以放进公园"
+      ],
+      "advice": "研究保护市政后可用信仰买自然学家，指定四块连续菱形地；四格必须全属同一城，每格须是自然奇观、山，或魅力「迷人」以上，且不能有区域或改良（道路可留）。自然学家至少要能站在一块可进入的地上，选图高亮有效格最省错。自然学家被消耗并给该城及附近城市宜居度；不合适的跨城格可用市民/地块切换先转给同一城。",
+      "stop": "如果四处是低魅力平地、被矿山/区域占满，或城界怎么切都凑不齐菱形，就不要硬刷自然学家，先看能否植树/拆改或改做艺术、乐队；自然学家费用不低，买前用地块工具确认合法菱形。",
+      "tools": [
+        "get_map_area",
+        "inspect_tile",
+        "advisor_city",
+        "advisor_turn",
+        "get_cities"
+      ],
+      "refs": [
+        "s22",
+        "s12"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "faith-eiffel-golden-gate-park-synergy",
+      "title": "埃菲尔塔抬帝国魅力，金门大桥专门引爆一城公园与度假区",
+      "topic": "victory",
+      "signals": [
+        "埃菲尔铁塔",
+        "金门大桥",
+        "国家公园旅游翻倍",
+        "魅力不够",
+        "后期旅游奇观"
+      ],
+      "advice": "埃菲尔铁塔全帝国地块加魅力，能同时把边海度假区和临界国家公园变合格，适合在公园/海岸潜力大但魅力差一口气的旅游帝国后期建。金门大桥集中提高所在城魅力并加成该城的公园与海滨度假区旅游，适合已锁定多组四格景区的一城；别把两者当普通文化值奇观，价值来自你已预留的旅游地。",
+      "stop": "若你没有可转正的公园/度假区地格，塔和金门只是昂贵旅游奇观，优先级下降；金门所在城常因山、海与区域挤占根本没空间放多组公园，先数实际合法菱形与海岸格再决定。",
+      "tools": [
+        "advisor_wonder",
+        "advisor_city",
+        "get_map_area",
+        "advisor_victory"
+      ],
+      "refs": [
+        "s1",
+        "s12"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "faith-seaside-and-ski-resorts",
+      "title": "海滨度假区吃魅力，滑雪场是山地固定旅游与宜居",
+      "topic": "victory",
+      "signals": [
+        "海滨度假区",
+        "滑雪场",
+        "Seaside Resort",
+        "Ski Resort",
+        "后期旅游来源",
+        "没有巨作怎么办"
+      ],
+      "advice": "无线电后可在合格海岸格建海滨度假区，其旅游业绩按该格魅力计算；职业体育后可在山脉建滑雪场，固定提供四点旅游与一点宜居，只能建在山脉、不能与其他滑雪场相邻，且不可被掠夺、工作或移除。前者应中期就预留高魅力海岸，别全改成渔场；后者是稳定但有限的山地补充，不能靠埃菲尔铁塔的魅力加成变成另一座海滨度假区。",
+      "stop": "海滨度假区受海岸地形、魅力和改良空间限制，不是每座城都能铺；若要拆掉高产渔场或港区配套才腾位，先算机会成本。滑雪场只上山、邻接限制且固定产出，无法成片堆叠，也不应为了它放弃真正高魅力的公园与巨作路线。",
+      "tools": [
+        "advisor_city",
+        "get_map_area",
+        "inspect_tile",
+        "advisor_victory"
+      ],
+      "refs": [
+        "s21",
+        "s38"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "faith-walls-tourism-after-conservation",
+      "title": "旧城墙保护学后也产旅游：已建城防不要拆，新建只为旅游通常不值",
+      "topic": "victory",
+      "signals": [
+        "城墙旅游",
+        "保护学",
+        "Conservation",
+        "古代城墙",
+        "旅游小来源"
+      ],
+      "advice": "保护学解锁后，古代、中世纪、文艺复兴城墙会分别提供递增的少量旅游；它们本来为防守而建，后期相当于免费附带旅游，积少成多。如果你已有广泛城墙且走文化胜利，不要因为文化胜利不需要军队就把既有城防拆掉；若还没建，仅为了这点旅游去新建高级城墙通常不如直接建奇观、公园或乐队。",
+      "stop": "把小额城墙旅游当锦上添花，不把它列入主要胜利引擎；战事压力低且生产紧张时，先保证文化胜利核心来源，别把有限回合拿去做边际收益很低的墙。",
+      "tools": [
+        "advisor_victory",
+        "get_culture_victory",
+        "advisor_city"
+      ],
+      "refs": [
+        "s35",
+        "s11"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "faith-rock-band-unlock-faith-burst",
+      "title": "冷战解锁摇滚乐队：提前囤信仰，一波买队冲刺",
+      "topic": "victory",
+      "signals": [
+        "摇滚乐队怎么解锁",
+        "乐队冲文化胜利",
+        "冷战市政",
+        "攒信仰买乐队",
+        "后期文化爆发"
+      ],
+      "advice": "摇滚乐队须完成冷战市政，以信仰购买，基础价不低且逐次上涨；因此文化胜利后期可把高信仰城继续产鸽并在解锁前后集中储备，一波买多支乐队去高文化AI演出。配套思路是早期圣地＋剧院双线：圣地供鸽买乐队、剧院供文化加速到冷战并拿伟人巨作，后期再把积累一次兑现。",
+      "stop": "这不是说必须等冷战：若你的自然学园、公园、遗物或巨作已在赢，没必要重仓可能随机失手的乐队。信仰存量不足、冷战还远、或AI已在你之前文化胜利，就不要把全部预算押在一个后期单位上。",
+      "tools": [
+        "advisor_victory",
+        "advisor_turn",
+        "get_game_overview",
+        "get_units"
+      ],
+      "refs": [
+        "s25",
+        "s18"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "faith-rock-band-venue-selection",
+      "title": "先查目标城的场馆，再决定把哪支乐队派去哪",
+      "topic": "victory",
+      "signals": [
+        "乐队去哪演出",
+        "摇滚乐队场馆",
+        "体育馆",
+        "学院乐队",
+        "演出收益"
+      ],
+      "advice": "摇滚乐队可在奇观、有相应建筑的区域或晋升允许的特殊目标演出，不同场馆给的预期旅游不同：奇观基础高，体育场、广播中心、电影制片厂、水上中心等也高，大学、造船厂、剧场、竞技场等较低。买队后先查看目标是高文化对手的哪类场馆集中，让对应晋升与场馆匹配，避免随机买到专精剧院的队却往没有剧场的国家跑；同一地块不能重复演出。",
+      "stop": "别只挑面板旅游最高而忽略对手文化值或城市防御：目标是增加自己外国游客并压低最难对手的国内游客进度，若高阶场所在遥远危险腹地、队到不了，普通可安全连演多场的场馆可能更实际。",
+      "tools": [
+        "advisor_victory",
+        "get_units",
+        "get_unit_targets",
+        "get_pathing_estimate",
+        "get_cities"
+      ],
+      "refs": [
+        "s25",
+        "s18"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "faith-rock-band-glam-rock-theater",
+      "title": "华丽摇滚专精剧院：给高文化对手来两等级差的演出",
+      "topic": "victory",
+      "signals": [
+        "华丽摇滚",
+        "Glam Rock",
+        "剧院乐队",
+        "剧院的摇滚队",
+        "乐队升什么"
+      ],
+      "advice": "华丽摇滚让乐队在剧院广场区域格演出时视为高两级经验。剧院广场是高文化文明几乎必有的基建，目标是文化强国时命中率高；若能选择晋升，先侦察它有剧院且可顺利到达再拿，或已有剧院专精时优先派往有区域建筑的城市。",
+      "stop": "+2等级只对剧院格生效，若目标主要只堆奇观或你把队派去缺剧院的弱国，晋升几乎白拿；不要为了等剧院而把已经可安全演出的可用乐队闲置到对手胜利。",
+      "tools": [
+        "advisor_victory",
+        "get_units",
+        "get_unit_targets",
+        "get_cities"
+      ],
+      "refs": [
+        "s26",
+        "s25"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "faith-rock-band-music-festival-outdoor",
+      "title": "音乐节晋升：国家公园与自然奇观每场保底可期",
+      "topic": "victory",
+      "signals": [
+        "音乐节",
+        "Music Festival",
+        "乐队国家公园",
+        "自然奇观演出",
+        "户外乐队"
+      ],
+      "advice": "音乐节让乐队可在国家公园和自然奇观演出，预期1000旅游并视为高一级经验；很多文化强国未必有剧院密集，但国家公园常在高魅力边境，部分自然奇观也是现成舞台。若目标有这些场地或你想把旅游往其它对手扩散，可用它补足舞台选择。",
+      "stop": "需求目标是具体有公园/自然奇观的文明；若图小或对手没公园，晋升可能几乎无场可用，不如拿华丽、专辑封面或直接加等级的通用型。音乐节能不等于所有自然奇观一定已探索或可通行。",
+      "tools": [
+        "advisor_victory",
+        "get_units",
+        "get_unit_targets",
+        "get_pathing_estimate"
+      ],
+      "refs": [
+        "s27",
+        "s25"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "faith-rock-band-album-cover-art-wonders",
+      "title": "专辑封面晋升：追着奇观打，但加等级只有一级",
+      "topic": "victory",
+      "signals": [
+        "专辑封面",
+        "Album Cover Art",
+        "摇滚乐队奇观",
+        "打奇观",
+        "乐队晋升"
+      ],
+      "advice": "专辑封面让乐队在奇观格演出视为高一级经验；奇观是几乎所有高文化AI都有的通用舞台，且摇滚乐队在奇观的基础旅游本来就高，因此很省心。适合你的目标文化领先者靠奇观堆旅游、或你没有对应区域晋升却确定对手有可打奇观时。",
+      "stop": "它只加一级，别把旧版+2的效果记到现在；若目标有剧院而你可选华丽（+2等级），通常剧院专精更高，除非奇观基础或晋升组合实际预期更优。先看场馆与预计每场收益，不凭晋升名字盲选。",
+      "tools": [
+        "advisor_victory",
+        "get_units",
+        "get_unit_targets"
+      ],
+      "refs": [
+        "s28",
+        "s13"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "faith-rock-band-goes-to-11-area",
+      "title": "音量爆表：一张票让十格内多个文明一起分旅游",
+      "topic": "victory",
+      "signals": [
+        "音量爆表",
+        "Goes to 11",
+        "一支乐队影响多国",
+        "周边文明旅游",
+        "摇滚乐队群体收益"
+      ],
+      "advice": "音量爆表使本次演出旅游的50%也分给十格内其他文明。核心图或高密度大陆上，一场演出能同时推进多个文化市场，适合对局中多国挤在一起、你难以靠单点旅游赶最高文化对手时；在有多个邻居的场馆安排可放大总体旅游效率。",
+      "stop": "它是分流而非复制全部：离目标十格外或地图地广人稀时，多出的邻居很少，加上同一场50%分配未必比纯强化直接演出对文化领跑者更有效；若只差对单一对手的游客门槛，优先保证该对手每场满额，而非为半径牺牲直接输出。",
+      "tools": [
+        "advisor_victory",
+        "get_units",
+        "get_unit_targets",
+        "get_culture_victory"
+      ],
+      "refs": [
+        "s29",
+        "s25"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "faith-rock-band-space-rock-campus",
+      "title": "太空摇滚：科学强国的大学城是舞台，也是旅游提款机",
+      "topic": "victory",
+      "signals": [
+        "太空摇滚",
+        "Space Rock",
+        "学院乐队",
+        "宇航中心",
+        "科技型对手文化胜利"
+      ],
+      "advice": "太空摇滚让乐队在宇航中心和学院演出增加旅游（约为基础额外数百，学院有大学时更高），并视为高一级经验。科技型强国通常有大量大学和航天城，既可能是有高文化积累的对手，也提供专门舞台；对这类目标可保留此晋升，把原本难啃的科技文明作为旅游突破口。",
+      "stop": "若对手走宗辅、内陆低学力或你只是差一点旅游就胜利，专程等学院晋升会浪费时间；学院没有大学时额外收益较低，且并非每个高文化AI都建宇航中心，先查场馆再选。",
+      "tools": [
+        "advisor_victory",
+        "get_units",
+        "get_cities",
+        "get_unit_targets"
+      ],
+      "refs": [
+        "s31",
+        "s25"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "faith-rock-band-arena-reggae-specialists",
+      "title": "娱乐城与水族馆的专精：竞技摇滚、雷鬼摇滚看目标建筑选",
+      "topic": "victory",
+      "signals": [
+        "竞技摇滚",
+        "Arena Rock",
+        "雷鬼摇滚",
+        "Reggae Rock",
+        "娱乐中心乐队",
+        "水族中心乐队"
+      ],
+      "advice": "竞技摇滚在娱乐中心格视为高两级，雷鬼摇滚在水上乐园格视为高两级。两种都是高倍率但吃特定区域：若高文化AI走精铺娱乐/宜居、或沿海文明水族／水上中心多，可分别保留匹配乐队专攻；不要把这种专精晋升随手给去没有相应区域的国家，否则只剩低效基础场。",
+      "stop": "没有对应区域的目标不值得等，尤其内陆AI基本不会有水族中心、精铺帝国未必建娱乐中心；多数对局这两个是情境备选，通用地标或剧院/奇观晋升更稳。",
+      "tools": [
+        "advisor_victory",
+        "get_units",
+        "get_cities",
+        "get_unit_targets"
+      ],
+      "refs": [
+        "s30",
+        "s33",
+        "s25"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "faith-rock-band-religious-rock-pivot",
+      "title": "宗教摇滚：一场把城市多数教改成我方宗教的文化胜利奇兵",
+      "topic": "victory",
+      "signals": [
+        "宗教摇滚",
+        "Religious Rock",
+        "乐队传教",
+        "文化转宗教",
+        "摇滚乐队冷门晋升"
+      ],
+      "advice": "宗教摇滚是文化胜利与宗教结合的奇兵：若你已创立宗教，带此晋升的乐队在某城演出会把该城多数宗教转为你创始的宗教，旅游收益之外顺手改变宗教版图、强化宗教旅游或阻断对手文化协同。信仰富裕、已创教且走文化胜利时，随机到它不必当垃圾；可用它把高文化对手的圣城/大城市改宗，服务文化或宗教双线。",
+      "stop": "必须你已创立宗教，且对无教、已同教或强审判官防守的国家未必有影响力；它是靠随机晋升和昂贵乐队实现的附加效果，不能当稳定宗教胜利主轴，更别为等这晋升而不花信仰买普通强队。",
+      "tools": [
+        "advisor_victory",
+        "advisor_religion",
+        "get_units",
+        "get_religion_spread"
+      ],
+      "refs": [
+        "s32",
+        "s36"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "faith-rock-band-indie-loyalty",
+      "title": "独立摇滚只削四十忠诚：除非要翻城，否则不是旅游晋升",
+      "topic": "victory",
+      "signals": [
+        "独立摇滚",
+        "Indie",
+        "乐队减忠诚",
+        "忠诚翻城",
+        "摇滚乐队坏晋升"
+      ],
+      "advice": "独立摇滚的演出会让目标城失去40忠诚，但不会像旅游类晋升那样直接提高这场预期旅游，因此纯追文化胜利时通常是低位选择。唯一值得考虑的是目标城本来忠诚就低、旁边有你的高忠诚压力，且你希望以文化演出触发自由城市或配合军事压力；这属于边缘控制玩法。",
+      "stop": "大多数对局应把它视为不理想抽选：若目标是赢文化且对手城稳，40点忠诚往往不足翻城，直接拿旅游晋升或以后买新队更值。不要为了一个低概率翻城机会把整轮信仰都投进去。",
+      "tools": [
+        "advisor_victory",
+        "get_units",
+        "get_cities",
+        "advisor_front"
+      ],
+      "refs": [
+        "s34",
+        "s25"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "faith-rock-band-album-sales-growth",
+      "title": "把新乐队先送到安全高收益舞台养等级，别让经验浪费在死路",
+      "topic": "victory",
+      "signals": [
+        "乐队怎么升级",
+        "专辑销量",
+        "Album Sales",
+        "摇滚乐队越打越强",
+        "乐队等级"
+      ],
+      "advice": "乐队的专辑销量是其下一场演出的预期旅游强度；成功演出后专辑销量与等级可能上升，且有晋升可选，所以早期一场不只是当次旅游，还在养一支会越来越值钱的队。把新队送到可达、场合适配、风险低的目标，优先让它们升等再冲击最难对手的核心演出；高等级乐队的回报比不断买新队更值。",
+      "stop": "乐队仍可能在演出中耗尽而离场，升级不是保底，不能为养一支队把所有信仰压上；当胜利只差最后几场时，应优先现在能把游客推过线的演出，而非长期养成的完美规划。",
+      "tools": [
+        "advisor_victory",
+        "get_units",
+        "get_unit_targets",
+        "advisor_turn"
+      ],
+      "refs": [
+        "s25",
+        "s13"
+      ],
+      "rules": "GS"
+    },
+    {
+      "id": "faith-faith-economy-funds-culture",
+      "title": "文化局也别拆圣地和信仰：后期自然学家与乐队都吃鸽",
+      "topic": "victory",
+      "signals": [
+        "信仰辅助文化",
+        "宗辅文胜",
+        "自然学家太贵",
+        "买不起乐队",
+        "文化胜利信仰"
+      ],
+      "advice": "即使不追宗教胜利，只要计划走文化胜利，圣地仍是高回报长期投资：信仰可买自然学家、摇滚乐队，也能经耶稣会教育买剧院建筑或用信仰投伟人、买遗物相关单位。选择合唱圣歌把神社寺庙转成文化、选择圣物箱强化遗物，都能让宗教投入服务文化胜利；双语实战帖都把圣地+剧院当标准双线。",
+      "stop": "不是每个文化局都该硬转宗教：若早期没圣地或信仰基础、且已错过大预言家，后期才从零补圣地追不上乐队/公园成本，不如专攻巨作、文物、奇观与魅力地块；不要为宗教投入牺牲关键剧院、书院或防务。",
+      "tools": [
+        "advisor_victory",
+        "advisor_religion",
+        "advisor_city",
+        "get_culture_victory"
+      ],
+      "refs": [
+        "s1",
+        "s18",
+        "s5"
+      ],
+      "rules": "GS"
+    }
+  ]
+}

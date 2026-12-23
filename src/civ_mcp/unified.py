@@ -1,0 +1,121 @@
+"""One MCP registry. Plus uses the resident game's ASGI handlers in memory."""
+from __future__ import annotations
+
+import asyncio
+from jsonschema import Draft202012Validator
+from mcp import types
+from mcp.server.fastmcp import FastMCP
+
+from .plus import civ6_mcp as plus
+from .advisor import service
+from .version import VERSION
+from . import perspective as access
+from .plus import plus_map
+from .preferences import VIEW, settings, player
+
+
+class Civ6Plus(FastMCP):
+    def __init__(self, *, lifespan):
+        super().__init__(plus.SERVER, lifespan=lifespan, instructions=(
+            'Single local Civilization VI session. Start with civ6_status and get_session_state. '
+            'Use advisor_turn on player turns, advisor_search for rules, advisor_plan for commitments. '
+            'Advisors do not play for you. Verify the current world and visible targets. '
+            'Do not replay uncertain writes. Keep test grants separate from ordinary play.'
+        ))
+        self._mcp_server.version = VERSION
+        self.extra = {}
+        self.validators = {}
+        self.exclusive = asyncio.Lock()
+        self.register_specs(plus.TOOLS)
+        self.register_specs(service.TOOLS)
+        self.register_specs([access.MODE_TOOL, plus_map.OMNI_TOOL])
+        self.omni_tickets=set()
+
+    def register_specs(self, specs):
+        for spec in specs:
+            item = types.Tool.model_validate(spec)
+            if item.name in self.extra:
+                raise RuntimeError(f'Duplicate MCP tool: {item.name}')
+            self.extra[item.name] = item
+            self.validators[item.name] = Draft202012Validator(item.inputSchema)
+
+    async def list_tools(self):
+        base = await super().list_tools()
+        collision = {t.name for t in base} & self.extra.keys()
+        if collision:
+            raise RuntimeError(f'Conflicting MCP tools: {sorted(collision)}')
+        return [*base, *self.extra.values()]
+
+    @staticmethod
+    def error(message):
+        return types.CallToolResult(isError=True,content=[types.TextContent(type='text',text=message)])
+
+    async def call_tool(self, name, arguments):
+        args={} if arguments is None else arguments
+        if not isinstance(args,dict):return self.error('Invalid arguments')
+        token=VIEW.set(settings()['perspective'])
+        try:
+            if player():
+                if access.restricted(name,args) or str(args.get('ticket','')) in self.omni_tickets:
+                    return self.error('PLAYER_VIEW: 此入口不属于玩家视角。用 ai_play_mode 查看当前设置。')
+                if name=='get_map_view':args={**args,'compare_yields':False}
+                if name not in self.extra and not access.safe_strings(args):
+                    return self.error('PLAYER_VIEW: invalid token or file name')
+            elif name in {'run_lua','get_victory_progress','end_turn','get_diary','get_grand_campaign_state'}:
+                if plus._start_lock.locked() or not access.single(await asyncio.to_thread(plus.API.session)):
+                    return self.error('OMNISCIENT: 当前无法核验本地单人局。')
+            return await self._dispatch(name,args)
+        finally:
+            VIEW.reset(token)
+
+    async def _dispatch(self, name, arguments):
+        # Preserve the community SDK's typed Context and structured output. Do not
+        # run the synchronous launcher on the loop that owns the Tuner stream.
+        if name not in self.extra:
+            if plus._start_lock.locked():
+                return self.error('STARTING: only poll the existing start_standard_game ticket.')
+            if player() and name=='get_victory_progress':
+                try:
+                    text=await asyncio.to_thread(access.standings,plus.API)
+                except Exception as exc:
+                    return self.error('Player standings unavailable: '+type(exc).__name__)
+                return types.CallToolResult(content=[types.TextContent(type='text',text=text)],structuredContent={'result':text})
+            return await super().call_tool(name,arguments)
+        validator=self.validators[name]
+        err=next(validator.iter_errors(arguments),None)
+        if err is not None:
+            return self.error(f'Invalid {name} arguments at {err.json_path}: {err.validator}')
+        if plus._start_lock.locked() and name not in {
+            'start_standard_game','get_session_state','civ6_status','civ6_log_tail','play_action_catalog',
+            'unit_order_catalog','advisor_search','advisor_status','civ6_options','ai_play_mode'}:
+            return self.error('STARTING: wait for the current launch ticket before issuing orders.')
+        if name.startswith('advisor_') or name in {'ai_play_mode','get_omniscient_map'}:
+            try:
+                if name=='ai_play_mode':value=access.report()
+                elif name=='get_omniscient_map':value=await asyncio.to_thread(plus_map.omniscient,arguments,plus.API)
+                else:value=await asyncio.to_thread(service.dispatch,name,arguments,plus.API)
+                if player():value=access.public(value)
+                return types.CallToolResult.model_validate(plus.reply(name,value))
+            except Exception as exc:
+                return self.error(str(exc) if isinstance(exc,ValueError) else f'{name}: {type(exc).__name__}')
+        request={'id':1,'method':'tools/call','params':{'name':name,'arguments':arguments}}
+        if name.startswith('civ6_') or name=='start_standard_game' or name in {'lab_apply','lab_advance'}:
+            if self.exclusive.locked():
+                return self.error('BUSY: previous management operation still in progress; do not replay.')
+            async with self.exclusive:
+                # Wait for the worker to finish if the MCP task is cancelled.
+                work=asyncio.create_task(asyncio.to_thread(plus.handle,request))
+                try:
+                    result=await asyncio.shield(work)
+                except asyncio.CancelledError:
+                    await work
+                    raise
+        else:
+            result=await asyncio.to_thread(plus.handle,request)
+        data=result['result']
+        if player():data=access.filter_result(name,data)
+        elif not data.get('isError') and name in {'preview_play_action','preview_unit_order','manage_city_tile','move_great_work','move_unit','levy_military','start_standard_game'}:
+            import json
+            ticket=json.loads(data['content'][0]['text']).get('ticket')
+            if ticket:self.omni_tickets.add(ticket)
+        return types.CallToolResult.model_validate(data)
