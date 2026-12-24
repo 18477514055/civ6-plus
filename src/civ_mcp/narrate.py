@@ -1319,6 +1319,9 @@ def narrate_district_advisor(
         lines.append(
             f"  #{i} ({p.x},{p.y}) Adj: +{p.total_adjacency} ({adj_str}) — {p.terrain_desc}"
         )
+    lines.append(
+        "Tip: District placement is permanent once queued. Use advisor_districts() to compare multi-city clusters and reserved tiles."
+    )
     return "\n".join(lines)
 
 
@@ -1407,6 +1410,9 @@ def narrate_great_people(gp: list[lq.GreatPersonInfo]) -> str:
             entry += f"\n    Patronize: {' / '.join(costs)}"
         entry += f"\n    (individual_id: {g.individual_id})"
         lines.append(entry)
+    lines.append(
+        "Tip: Use advisor_wonder() to weigh turn cost and opportunity cost before committing."
+    )
     return "\n".join(lines)
 
 

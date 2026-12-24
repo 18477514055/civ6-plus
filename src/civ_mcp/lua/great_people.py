@@ -31,7 +31,7 @@ local function status(entry)
     s.conditions=safe(function()return gp:GetEarnConditionsText(me,id)end)
     local limit=safe(function()return GameInfo.GreatPersonClasses[c].MaxPlayerInstances end)
     local count=safe(function()return gp:CountPeopleReceivedByPlayer(c,me)end)
-    if entry.Claimant and entry.Claimant>=0 then s.reason='CLAIMED'
+    if entry.Claimant and entry.Claimant>=0 and entry.Claimant~=me then s.reason='CLAIMED'
     elseif s.recruit==true then s.reason='CAN_RECRUIT'
     elseif s.recruit~=false then s.reason='UNKNOWN'
     elseif limit and limit>0 and count and count>=limit then s.reason='PLAYER_CLASS_LIMIT'
@@ -237,10 +237,10 @@ local received=safe(function()
     end
     return false
 end)
-if entry and entry.Claimant==me then received=true end
 local cls=entry and entry.Class or safe(function()
     return GameInfo.GreatPersonClasses[GameInfo.GreatPersonIndividuals[id].GreatPersonClassType].Index end)
 local s=status(entry or {{Class=cls}})
+if entry and entry.Claimant==me and s.recruit~=true and s.reject~=true then received=true end
 local quote=s[currency]
 if action=='REJECT' then quote=s.pass elseif action=='RECRUIT' then quote=s.cost end
 local function snapshot()

@@ -523,8 +523,19 @@ class UnitOrders:
                     return parse(lines,which)
                 if mode=='preview':
                     snap=await probe('preview')
-                    if not snap['ok']:return dict(order=order,**snap)
+                    if not snap['ok']:
+                        out=dict(order=order,**snap)
+                        reason=snap.get('reason')
+                        if order['action']=='sleep' and reason=='OPERATION_UNAVAILABLE':
+                            out['hint']='Combat units cannot sleep in Civ6; use fortify, alert, or skip instead.'
+                        elif order['action']=='activate' and reason=='cannot_activate':
+                            out['hint']='Check get_heroes() or get_gp_advisor(unit_id=...) for required district/tile.'
+                        return out
                     result.update(ok=True,status='PREVIEW',before=snap['data'],expires_in=180)
+                    if order['action'] in ATTACKS and (
+                        snap['data'].get('ready') is False or snap['data'].get('queued') not in (None,-1)
+                    ):
+                        result['warning']='Unit is not ready or has a queued posture; check get_unit_targets() or wake before attacking.'
                     self.records[ticket]={'created':now,'order':order,'result':result}
                     return result
                 before=rec['result']['before'];result['before']=before

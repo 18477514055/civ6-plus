@@ -578,8 +578,9 @@ class GameState:
         result = _action_result(lines)
         if "RESEARCHING" in result:
             # Verify InGame actually accepted it by comparing tech INDEX.
-            # RequestPlayerOperation is fire-and-forget — it can silently no-op
-            # while GetResearchingTech() still returns the OLD tech's index (!= -1).
+            # RequestPlayerOperation is fire-and-forget — give the engine a short
+            # tick before reading GameCore, and preserve any mismatch diagnostic.
+            await asyncio.sleep(0.15)
             verify = await self.conn.execute_read(
                 f"local me = Game.GetLocalPlayer(); "
                 f"local idx = nil; "
@@ -592,7 +593,8 @@ class GameState:
             )
             matched = verify and verify[0] == "MATCH"
             if not matched:
-                return 'UNCONFIRMED: check get_tech_civics; no GameCore override'
+                detail = f" ({verify[0]})" if verify else ""
+                return f'UNCONFIRMED: check get_tech_civics; no GameCore override{detail}'
         return result
 
     async def set_civic(self, civic_name: str) -> str:
@@ -601,6 +603,7 @@ class GameState:
         result = _action_result(lines)
         if "PROGRESSING" in result:
             # Verify InGame actually accepted it by comparing civic INDEX.
+            await asyncio.sleep(0.15)
             verify = await self.conn.execute_read(
                 f"local me = Game.GetLocalPlayer(); "
                 f"local idx = nil; "
@@ -613,7 +616,8 @@ class GameState:
             )
             matched = verify and verify[0] == "MATCH"
             if not matched:
-                return 'UNCONFIRMED: check get_tech_civics; no GameCore override'
+                detail = f" ({verify[0]})" if verify else ""
+                return f'UNCONFIRMED: check get_tech_civics; no GameCore override{detail}'
         return result
 
     # ------------------------------------------------------------------

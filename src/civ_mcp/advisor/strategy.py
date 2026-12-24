@@ -88,6 +88,66 @@ fact('original_capitals',function()
     if c:IsOriginalCapital() and c:GetOriginalOwner()~=me and Players[c:GetOriginalOwner()]:IsMajor() then n=n+1 end
   end;return n
 end)
+fact('game_speed_mult',function()
+  local row=GameInfo.GameSpeeds[GameConfiguration.GetGameSpeedType()]
+  return row and row.CostMultiplier or 100
+end)
+fact('idle_great_people',function()
+  local list={}
+  for _,u in player:GetUnits():Members() do
+    local gp=safe(function()return u:GetGreatPerson()end)
+    local d=GameInfo.Units[u:GetType()]
+    if gp and d and d.UnitType~='UNIT_GREAT_PROPHET' and safe(function()return gp:IsGreatPerson()end)==true then
+      local ch=safe(function()return gp:GetActionCharges()end) or safe(function()return u:GetActionCharges()end) or 0
+      list[#list+1]=u:GetID()..':'..d.UnitType..'@'..u:GetX()..','..u:GetY()..'(c'..tostring(ch)..')'
+    end
+  end
+  if #list>0 then return table.concat(list,', ') end
+  return ''
+end)
+fact('promotable_units',function()
+  local list={}
+  local cmd=UnitCommandTypes and UnitCommandTypes.PROMOTE
+  if cmd==nil then return '' end
+  for _,u in player:GetUnits():Members() do
+    if safe(function()return UnitManager.CanStartCommand(u,cmd,false,true)end)==true then
+      list[#list+1]=tostring(u:GetID())
+    end
+  end
+  if #list>0 then return table.concat(list,',') end
+  return ''
+end)
+fact('heroes_low_life',function()
+  local list={}
+  if not UnitPropertyKeys or not UnitPropertyKeys.LifespanRemaining then return '' end
+  for _,u in player:GetUnits():Members() do
+    local d=GameInfo.Units[u:GetType()]
+    if d and d.UnitType and string.find(d.UnitType,'UNIT_HERO_',1,true)==1 then
+      local rem=safe(function()return u:GetProperty(UnitPropertyKeys.LifespanRemaining)end)
+      if type(rem)=='number' and rem<=5 then
+        list[#list+1]=u:GetID()..':'..d.UnitType..'('..tostring(rem)..'t)'
+      end
+    end
+  end
+  if #list>0 then return table.concat(list,', ') end
+  return ''
+end)
+fact('idle_builders',function()
+  local list={}
+  for _,u in player:GetUnits():Members() do
+    local d=GameInfo.Units[u:GetType()]
+    if d and d.UnitType=='UNIT_BUILDER' then
+      local mv=safe(function()return u:GetMovesRemaining()end) or 0
+      local ch=safe(function()return u:GetBuildCharges()end) or 0
+      local ready=safe(function()return u:IsReadyToMove()end)
+      if mv>0 and ch>0 and ready==false then
+        list[#list+1]=u:GetID()..'@'..u:GetX()..','..u:GetY()..'(c'..tostring(ch)..')'
+      end
+    end
+  end
+  if #list>0 then return table.concat(list,', ') end
+  return ''
+end)
 for k,v in pairs({science='TECHNOLOGY',culture='CULTURE',domination='CONQUEST',religion='RELIGIOUS',diplomacy='DIPLOMATIC',score='SCORE'}) do
   read('enabled.'..k,function()return Game.IsVictoryEnabled(GameInfo.Victories['VICTORY_'..v].Index) end)
 end
@@ -97,6 +157,11 @@ for i=0,62 do
     if p and p:IsMajor() and p:IsAlive() then
       local k='known.'..i..'.'
       read(k..'war',function()return player:GetDiplomacy():IsAtWarWith(i)end)
+      read(k..'relation',function()
+        local st=p:GetDiplomaticAI():GetDiplomaticStateIndex(me)
+        local row=st and GameInfo.DiplomaticStates[st]
+        return row and row.StateType or nil
+      end)
       read(k..'science',function()return p:GetTechs():GetScienceYield()end)
       read(k..'culture',function()return p:GetCulture():GetCultureYield()end)
       read(k..'military',function()return p:GetStats():GetMilitaryStrength()end)
@@ -128,7 +193,16 @@ for _,c in player:GetCities():Members() do
     read(k..'project_turns',function()return c:GetBuildQueue():GetTurnsLeft(proj.Hash)end)
   end
   read(k..'production',function()return c:GetYield(GameInfo.Yields.YIELD_PRODUCTION.Index)end)
+  read(k..'pop',function()return c:GetPopulation()end)
   read(k..'housing',function()return c:GetGrowth():GetHousing()end)
+  read(k..'walls',function()
+    local cc=GameInfo.Districts['DISTRICT_CITY_CENTER']
+    if not cc then return nil end
+    for _,d in c:GetDistricts():Members() do
+      if d:GetType()==cc.Index then return d:GetMaxDamage(DefenseTypes.DISTRICT_OUTER) or 0 end
+    end
+    return 0
+  end)
   read(k..'power_ok',function()return c:GetPower():IsFullyPowered()end)
   read(k..'loyalty',function()return c:GetCulturalIdentity():GetLoyalty()end)
   read(k..'danger',function()
@@ -301,10 +375,36 @@ def recommend(row, prior='auto', tasks=None):
         if undermanned:why.append(f'{len(cities)} 城仅 {count} 支战斗单位')
         if superior:why.append(f'已遇对手 {superior} 总军力超过我方约 1.5 倍')
         add(85,'opening-early-defense','；'.join(why),'先核对邻接、关系和威胁方向。边城缺防且敌军到场更快时，优先升级、购买或训练守军，暂停远征和非关键奇观。','get_diplomacy')
+    hostile_neighbors=[pid for pid,p in row.get('known',{}).items()
+                       if not p.get('war') and p.get('relation') in ('DIPLO_STATE_UNFRIENDLY','DIPLO_STATE_DENOUNCED')]
+    unwalled=[c.get('name') or str(cid) for cid,c in cities.items() if c.get('walls')==0]
+    if hostile_neighbors and unwalled and not wars:
+        add(84,'opening-early-defense',f'不友善/谴责邻国 {hostile_neighbors}，且无城墙城市：{", ".join(unwalled[:4])}',
+            '和平窗口期提前给边城补城墙并预备机动远程，切勿等宣战才买墙救火；城心买兵前先清出城心单位防 STACKING_CONFLICT。','get_diplomacy',2)
     if wars:add(88,'military-war-and-peace',f'正在与 {wars} 交战','先比较前线与守城兵力、增援到达、净伤害和撤退条件，再选继续或议和。','get_diplomacy')
     if number(o.get('gold_per_turn')) and o['gold_per_turn']<0 and number(o.get('gold')):
         runway=math.ceil(max(o['gold'],0)/-o['gold_per_turn'])
         add(96 if runway<=3 else 74,'economy-gold-spend',f'按当前净收入，金库约 {runway} 回合耗尽','保留关键升级与守备费用；补商路，核对维护费与交易。','get_trade_routes')
+    faith_bank=o.get('faith')
+    if number(faith_bank) and faith_bank>=400 and (f.get('no_prophet') is True or (number(f.get('religion')) and f['religion']>=0)):
+        add(76 if faith_bank>=800 else 64,'economy-faith-spending',f'信仰储备已达 {int(faith_bank)} 且无创教消耗',
+            '及时转化为雄伟壮丽买移民/工人、召回英雄、赞助关键伟人、买宗教/结社建筑或老兵堂买兵，避免长期闲置。','get_great_people',3)
+    low_heroes=f.get('heroes_low_life')
+    if isinstance(low_heroes,str) and low_heroes.strip():
+        add(92,'mode-heroes',f'英雄剩余寿命紧迫：{low_heroes}',
+            '尽快用完剩余充能、安排常规守军交接前线防务，并评估是否预留信仰召回。','get_heroes',0)
+    idle_gp=f.get('idle_great_people')
+    if isinstance(idle_gp,str) and idle_gp.strip():
+        add(87,'economy-great-people',f'场上存在未激活伟人：{idle_gp}',
+            '核对每个伟人的激活地块前提（如大科需圣地/学院、大工需在建奇观或航天中心），先用 get_heroes 或 get_gp_advisor 查合法格，避免长期闲置。','get_heroes',1)
+    promotable=f.get('promotable_units')
+    if isinstance(promotable,str) and promotable.strip():
+        add(85,'military-promotions-retreat',f'可立即晋升单位 ID：{promotable}',
+            '逐个调用 get_unit_promotions 评估；注意 promote_unit 会立刻回血但清空当回合剩余移动力与攻击。','get_movable_units',0,include_exhausted=True)
+    idle_builders=f.get('idle_builders')
+    if isinstance(idle_builders,str) and idle_builders.strip():
+        add(70,'cities-citizen-tiles',f'休眠/未行动建造者：{idle_builders}',
+            '用 get_builder_tasks 安排改良高产出格、战略/奢侈资源或修复受损格，避免工人空转或裸露被蛮族俘获。','get_builder_tasks',2)
     if (f.get('open_slots') or 0)>0:add(91,'opening-policies','政策槽未满','补齐政策，比较下一轮实际生产、维护和相邻收益。','get_policies',0)
     if (f.get('titles') or 0)>0:
         ss=mode.get('secret-societies');add(66,'mode-secret-societies' if ss else 'cities-loyalty-occupation','有可用总督头衔','比较可加入结社和总督的实际边际收益；占领城市有危机时先处理忠诚。','get_secret_societies' if ss else 'get_governors',2)
@@ -324,6 +424,9 @@ def recommend(row, prior='auto', tasks=None):
         if c.get('power_ok') is False:add(80,'cities-power-repair',f'{name} 供电不足','核对受损建筑、燃料与发电覆盖。','get_city_recovery',city_id=cid)
         if number(c.get('food_surplus')) and c['food_surplus']<=0:
             add(83 if c['food_surplus']<0 else 63,'cities-citizen-tiles',f'{name} 净粮 {c["food_surplus"]}，住房 {c.get("housing")}','先看住房和市民分配，再决定切粮、国内商路或保留冲刺产能。','inspect_city',2,city_id=cid)
+        elif number(c.get('housing')) and number(c.get('pop')) and (c['housing']-c['pop'])<=1 and (c.get('food_surplus') or 0)>0:
+            add(68,'cities-growth-capacity',f'{name} 人口 {int(c["pop"])} 逼近住房 {c["housing"]}，正受减速惩罚',
+                '优先补粮仓、水磨、农场/牧场、水渠或提升宜居度，解除 SLOW GROWTH 瓶颈。','inspect_city',3,city_id=cid)
     if any(o.get(k)=='NONE' for k in ('research','civic')):
         add(90,'mode-tree-randomizer' if mode.get('tree-randomizer') else 'opening-research-civics','科技或市政未选择','根据实际可选前置比较近期军事解锁、经济和区域需求。','get_research_choices',0)
     for uid,u in units.items():
@@ -347,6 +450,16 @@ def recommend(row, prior='auto', tasks=None):
         card=CARDS_BY_ID['victory-'+('diplomatic' if focus=='diplomacy' else focus)]
         add(60,card['id'],f'当前倾向：{LABELS[focus]}',card['advice'],card['tools'][0],5)
     else:add(57,'victory-path-review','缺少能区分路线的证据','先探索、铺设基础设施，遇到对手后重新评估。','get_victory_progress',5)
+    speed_mult=f.get('game_speed_mult')
+    std_turn=turn*100.0/speed_mult if number(speed_mult) and speed_mult>0 else float(turn)
+    city_cnt=o.get('city_count') if number(o.get('city_count')) else len(cities)
+    sci_rate=o.get('science')
+    if std_turn>=80 and city_cnt and city_cnt<4 and (f.get('original_capitals') or 0)==0:
+        add(73,'victory-path-review',f'按标准速折算约 T{int(std_turn)} 仅 {int(city_cnt)} 城，扩张节奏偏慢',
+            '补开拓者或择机夺城，避免中后期产能与区域位全面落后。','get_global_settle_advisor',4)
+    if std_turn>=120 and number(sci_rate) and sci_rate<60 and focus in ('science','domination','undecided'):
+        add(75,'victory-path-review',f'按标准速折算约 T{int(std_turn)} 科研仅 {sci_rate}/回合，主线节奏滞后',
+            '收束非核心基建与无明确收益奇观，优先补齐核心学院/图书馆/大学与工业体系并登记阶段计划。','advisor_victory',4)
     agenda=sorted(jobs,key=lambda j:-j['priority'])
     follow_up={'economy-great-people':'advisor_great_person',
                'cities-production-queue':'advisor_production_switch', 'victory-science':'advisor_field_review',

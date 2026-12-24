@@ -54,3 +54,52 @@ def test_known_threats_only_and_modes():
     assert not any(t.get('player')=='4' for t in threats)
     assert 'religion' in result['victory']['unavailable']
     assert {'get_heroes','get_council_panel','get_dramatic_ages_status'}<={j['tool'] for j in result['agenda']}
+
+
+def test_hre04_operational_alerts_and_pacing():
+    r = position()
+    r['turn'] = 130
+    r['overview'] = {
+        'city_count': 3,
+        'gold': 120,
+        'gold_per_turn': 20,
+        'faith': 1106,
+        'science': 45.0,
+        'max_turns': 500,
+    }
+    r['facts'] = {
+        'no_prophet': True,
+        'game_speed_mult': 100,
+        'idle_great_people': '1703942:UNIT_GREAT_SCIENTIST@22,26(c1)',
+        'promotable_units': '2162690,1638404',
+        'heroes_low_life': '589828:UNIT_HERO_ARTHUR(3t)',
+        'idle_builders': '196608@24,27(c1)',
+        'military': 150,
+        'combat_units': 5,
+    }
+    r['known'] = {'1': {'war': False, 'relation': 'DIPLO_STATE_UNFRIENDLY', 'military': 140}}
+    r['cities'] = {
+        '65536': {
+            'name': 'Vienna',
+            'x': 22,
+            'y': 27,
+            'queue': 1,
+            'loyalty': 100,
+            'loyalty_per_turn': 5,
+            'pop': 8,
+            'housing': 9,
+            'food_surplus': 3.0,
+            'walls': 0,
+            'danger': 0,
+        }
+    }
+    result = recommend(r, 'science')
+    reasons = '\n'.join(j['reason'] for j in result['agenda'])
+    assert '1106' in reasons  # high faith bank
+    assert 'UNIT_HERO_ARTHUR(3t)' in reasons  # hero low lifespan
+    assert '1703942:UNIT_GREAT_SCIENTIST' in reasons  # idle great person
+    assert '2162690,1638404' in reasons  # promotable units
+    assert '196608@24,27' in reasons  # idle builders
+    assert '无城墙' in reasons  # hostile neighbor + unwalled city
+    assert '逼近住房' in reasons  # housing slow growth
+    assert '仅 3 城' in reasons or '科研仅 45.0' in reasons  # pacing baseline

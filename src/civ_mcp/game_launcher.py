@@ -172,13 +172,27 @@ def is_game_running() -> bool:
         return r.returncode == 0
     elif sys.platform == "win32":
         for name in _PROCESS_NAMES:
-            r = subprocess.run(
-                ["tasklist", "/FI", f"IMAGENAME eq {name}", "/NH"],
-                capture_output=True,
-                text=True,
-            )
-            if name.lower() in r.stdout.lower():
-                return True
+            for attempt in range(3):
+                try:
+                    r = subprocess.run(
+                        ["tasklist", "/FI", f"IMAGENAME eq {name}", "/NH"],
+                        capture_output=True,
+                        text=True,
+                        errors="replace",
+                        timeout=10,
+                    )
+                except (OSError, subprocess.SubprocessError):
+                    if attempt < 2:
+                        time.sleep(0.15)
+                        continue
+                    break
+                out = r.stdout or ""
+                if r.returncode == 0:
+                    if name.lower() in out.lower():
+                        return True
+                    break
+                if attempt < 2:
+                    time.sleep(0.15)
         return False
     raise NotImplementedError(f"is_game_running not supported on {sys.platform}")
 

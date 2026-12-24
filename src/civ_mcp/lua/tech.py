@@ -232,6 +232,9 @@ if Players[id]:{player_method}():{can_method}(idx)~=true then
 end
 local params = {{}}
 params[PlayerOperations.{param}] = idx
+if PlayerOperations.PARAM_INSERT_MODE ~= nil and PlayerOperations.VALUE_EXCLUSIVE ~= nil then
+    params[PlayerOperations.PARAM_INSERT_MODE] = PlayerOperations.VALUE_EXCLUSIVE
+end
 UI.RequestPlayerOperation(id, PlayerOperations.{operation}, params)
 print("{ok_prefix}|{name}")
 print("{SENTINEL}")

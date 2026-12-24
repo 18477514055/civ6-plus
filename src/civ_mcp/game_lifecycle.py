@@ -100,6 +100,9 @@ async def dismiss_popup(conn: GameConnection) -> str:
         "GreatWorkShowcase",
         "WorldCongressPopup",
         "WorldCongressIntro",
+        "HeroesPopup",
+        "SecretSocietyPopup",
+        "TreatWithTribePopup",
     ]
     checks = []
     for name in popup_names:
@@ -190,6 +193,9 @@ async def dismiss_popup(conn: GameConnection) -> str:
         "ProjectBuiltPopup",
         "RockBandPopup",
         "RockBandMoviePopup",
+        "HeroesPopup",
+        "SecretSocietyPopup",
+        "TreatWithTribePopup",
     ]
     any_exclusive_visible = False
     try:
@@ -243,7 +249,9 @@ async def dismiss_popup(conn: GameConnection) -> str:
                         "pcall(function() if m_kQueuedPopups then m_kQueuedPopups = {} end end); "
                         "if not ContextPtr:IsHidden() then "
                         "  local ok = pcall(Close); "
-                        "  if not ok then pcall(OnClose) end; "
+                        "  if not ok then ok = pcall(OnClose) end; "
+                        "  if not ok then ok = pcall(ClosePopup) end; "
+                        "  if not ok then pcall(function() UIManager:DequeuePopup(ContextPtr) end) end; "
                         '  print("DISMISSED") '
                         "end; "
                         'print("---END---")',
@@ -303,7 +311,9 @@ async def dismiss_popup(conn: GameConnection) -> str:
                             probe_idx,
                             "pcall(function() if m_kQueuedPopups then m_kQueuedPopups = {} end end); "
                             "local ok = pcall(Close); "
-                            "if not ok then pcall(OnClose) end; "
+                            "if not ok then ok = pcall(OnClose) end; "
+                            "if not ok then ok = pcall(ClosePopup) end; "
+                            "pcall(function() UIManager:DequeuePopup(ContextPtr) end); "
                             "ContextPtr:SetHide(true); "
                             'print("DISMISSED"); '
                             'print("---END---")',

@@ -356,9 +356,14 @@ def parse_world_congress_response(lines: list[str]) -> WorldCongressStatus:
             parts = line.split('|')
             if len(parts) == 7:
                 _, key, own, totals, outcome, target, effect = parts
+                note = ""
+                if own and target and "target=" in own:
+                    own_target = own.split("target=", 1)[1].strip()
+                    if own_target and own_target != target:
+                        note = " (note: within the winning option, votes are tallied per target; another target won the plurality)"
                 status.review_lines.append(
                     f"Last review {key}: our recorded vote={own}; totals {totals}; "
-                    f"outcome={outcome or '?'} target={target or '?'}; {effect or 'effect unknown'}"
+                    f"outcome={outcome or '?'} target={target or '?'}; {effect or 'effect unknown'}{note}"
                 )
         elif line.startswith('WC_POINTS|'):
             parts = line.split('|')

@@ -75,7 +75,7 @@ local known,clearCamera=pcall(function()
     return mode~=nil and InterfaceModeTypes.CINEMATIC~=nil and mode~=InterfaceModeTypes.CINEMATIC
 end)
 if not known or not clearCamera then
-    print('NOT_SENT|cinematic camera or unknown interface mode')
+    print('NOT_SENT|cinematic camera or unknown interface mode; call dismiss_popup() then inspect get_pending_decisions() before retrying')
     print('{SENTINEL}')
     return
 end
@@ -242,6 +242,7 @@ _ACTION_KEYWORDS = (
 
 BLOCKING_TOOL_MAP: dict[str, str] = {
     "ENDTURN_BLOCKING_GOVERNOR_APPOINTMENT": "Use get_governors() then appoint_governor()",
+    "ENDTURN_BLOCKING_GOVERNOR_IDLE": "Assign idle governor via assign_governor(), or if no city assignment is needed (e.g. Secret Society) clear with preview_play_action(action='review_notification', notification_id=..., blocking='ENDTURN_BLOCKING_GOVERNOR_IDLE') after reading get_pending_decisions()",
     "ENDTURN_BLOCKING_UNIT_PROMOTION": "Use get_unit_promotions(unit_id=...) then promote_unit()",
     "ENDTURN_BLOCKING_FILL_CIVIC_SLOT": "Use get_policies() then set_policies()",
     "ENDTURN_BLOCKING_PRODUCTION": "Use set_city_production()",
@@ -250,13 +251,13 @@ BLOCKING_TOOL_MAP: dict[str, str] = {
     "ENDTURN_BLOCKING_UNITS": "Move or skip remaining units",
     "ENDTURN_BLOCKING_PANTHEON": "Use get_pantheon_beliefs() then choose_pantheon(belief_type=...)",
     "ENDTURN_BLOCKING_STACKED_UNITS": "Move units — cannot stack military units",
-    "ENDTURN_BLOCKING_CONSIDER_GOVERNMENT_CHANGE": "Consider Changing Governments",
+    "ENDTURN_BLOCKING_CONSIDER_GOVERNMENT_CHANGE": "Change government/policies or clear with preview_play_action(action='review_notification', notification_id=..., blocking='ENDTURN_BLOCKING_CONSIDER_GOVERNMENT_CHANGE') after reading get_pending_decisions()",
     "ENDTURN_BLOCKING_COMMEMORATION_AVAILABLE": "Use get_dedications() then choose_dedication(dedication_index=...)",
     "ENDTURN_BLOCKING_WORLD_CONGRESS_SESSION": "Check get_council_panel: stage 1 queue_wc_votes; stage 2 discussion orders. Check receipts before proceeding.",
     "ENDTURN_BLOCKING_WORLD_CONGRESS_LOOK": "Read get_world_congress, then review_notification with the matching notification_id",
     "ENDTURN_BLOCKING_WORLD_CONGRESS_SPECIAL_SESSION": "Inspect get_council_panel, support_discussion/oppose_discussion, then submit_special_session explicitly",
     "ENDTURN_BLOCKING_CONSIDER_RAZE_CITY": "Use city_action(city_id=..., action='keep') or 'raze'/'liberate'",
     "ENDTURN_BLOCKING_CONSIDER_DISLOYAL_CITY": "Use city_action(city_id=..., action='keep') or 'reject'",
-    "ENDTURN_BLOCKING_GIVE_INFLUENCE_TOKEN": "Use get_city_states() then send_envoy(player_id=...)",
+    "ENDTURN_BLOCKING_GIVE_INFLUENCE_TOKEN": "Use get_city_states() then send_envoy(player_id=...), or clear with preview_play_action(action='review_notification', notification_id=..., blocking='ENDTURN_BLOCKING_GIVE_INFLUENCE_TOKEN') to bank envoys",
     "ENDTURN_BLOCKING_SPY_CHOOSE_ESCAPE_ROUTE": "Use preview_play_action with spy_escape and the blocking notification ID",
 }

@@ -19,16 +19,16 @@ description: 使用 civ6 plus 在本地单人文明 VI 对局中按玩家视角�
 
 ## 每回合
 
-* `advisor_turn(prior=上次主线)` → 看 `stance`、`agenda`、`watch` 和 `review`。先用 `get_pending_decisions`、`get_pending_diplomacy`、`get_pending_trades` 查阻塞，确认是待选而不是上一回合通知。对比完上次简报后，用 `get_turn_brief` 留本回合基准。间隔未观察到的情况不要自行补全。
+* `advisor_turn(prior=上次主线)` → 至少每 3–5 回合及每次战局/时代转折必调一次，看 `stance`、`agenda`、`watch` 和 `review`（重点检查闲置伟人、信仰积压、英雄余命、恶化邻国城墙、可晋升单位与住房减速）。先用 `get_pending_decisions`、`get_pending_diplomacy`、`get_pending_trades` 查阻塞，确认是待选而不是上一回合通知；遇 `ENDTURN_BLOCKING_GOVERNOR_IDLE`（如不可派驻的秘密结社）或 `ENDTURN_BLOCKING_CONSIDER_GOVERNMENT_CHANGE` 时，先查通知 ID 再走 `preview_play_action(action='review_notification', ...)` 清除，不要盲目切出桌面点击。对比完上次简报后，用 `get_turn_brief` 留本回合基准。间隔未观察到的情况不要自行补全。
 * 若报名危机，按实际损失排序：能否保住首都、平民、战线与占城单位；忠诚何时归零；钱何时耗尽；议会/先知/敌人胜利窗口。先解紧急项再投长期产能。总军力只供侦察，不依据总分直接宣战。
-* `get_movable_units(ready_only=true)` 看完整 ID。对战区先查 `advisor_front`、`get_unit_reach`、`get_unit_targets`。移动前区分到场与可攻击，先部署支援，再集中远程，最后保留能进城的近战。`get_builder_tasks` 先修受损战略资源和关键改良；平民经过危险地带先护送。商路核对容量再派。
+* `get_movable_units(ready_only=true)` 看完整 ID。对战区先查 `advisor_front`、`get_unit_reach`、`get_unit_targets`。移动前区分到场与可攻击（远程单位移动耗尽移动力将无法当回合射击；`promote_unit` 回血但清空当回合移动力与攻击；城心买兵前先挪开城内同类单位防堆叠冲突），先部署支援，再集中远程，最后保留能进城的近战。`get_builder_tasks` 先修受损战略资源和关键改良；平民经过危险地带先护送。商路核对容量再派。
 * 空闲城市用 `advisor_city(city_id=...,focus=...)`。亏粮先看市民工作格和住房，不盲目切粮。比较完成回合、放弃哪项生产、能否赶上危机。缺防时按当地购买、升级、征兵、训练及行军到场时间排序。选区使用 `advisor_districts` 联合比选，例如：
 
 ```json
 {"requests":[{"city_id":65537,"district_type":"DISTRICT_INDUSTRIAL_ZONE"},{"city_id":65538,"district_type":"DISTRICT_AQUEDUCT"}],"reserved":[{"x":11,"y":18}]}
 ```
 
-* 先看组合是否可行，再比较实测相邻、现有工作格损失、购地成本与未来互相加成。水渠、堤坝、住房可能价值不在六产出。先落约束最紧的，再查下一格。不能把未来估算当作已生效加成。坐标和 ID 均替换为本回合读数。
+* 先看组合是否可行，再比较实测相邻、现有工作格损失、购地成本与未来互相加成。水渠、堤坝、住房可能价值不在六产出。**区域一旦入队落格即永久固定，`queue_remove` 无法换址**，务必先算清再落。先落约束最紧的，再查下一格。不能把未来估算当作已生效加成。坐标和 ID 均替换为本回合读数。
 * 新建公司后，`name_corporation` 回读名称不等于已关窗。查 `get_pending_decisions.popups.open`；若 `CreateCorporationPopup` 仍在且本国公司均已命名，用 `dismiss_popup` 后复查。旧版若报无窗但该项仍在，保留当局，请操作者仅在公司命名窗按一次 Esc。不要用确认键覆盖已有名称。未关窗时不提交回合；已经提交过则只查原请求。
 * 结束前复核科技、市政、政策、总督、使者、生产、晋升、城市去留、宗教、议会和未行动单位。没有必要不跳过整军。填写 `end_turn` 的 `expected_turn` 和 tactical/strategic/tooling/planning/hypothesis 五项非空日志；只记已观测事实和明确标出的预测。`PENDING` 只用原回合 `poll_only=true`；仅 `RESUME_REQUIRED` 才用 `resume=true`。超时不重复发，先查回合与终局。
 

@@ -535,7 +535,20 @@ tParams[CityOperationTypes.{param_key}] = item.Hash
 -- queue is in a degenerate state.
 tParams[CityOperationTypes.PARAM_INSERT_MODE] = CityOperationTypes.VALUE_EXCLUSIVE
 local canStart = CityManager.CanStartOperation(pCity, CityOperationTypes.BUILD, tParams, true)
-if canStart ~= true then {_bail(f'ERR:CANNOT_START|{item_name}|listed=true|can_start=false|requested=false')} end
+if canStart ~= true then
+    local extra = ""
+    if "{itype}" == "DISTRICT" then
+        pcall(function()
+            for _, d in pCity:GetDistricts():Members() do
+                if d:GetType() == item.Index then
+                    extra = "|already_placed=(" .. tostring(d:GetX()) .. "," .. tostring(d:GetY()) .. "); district placement is permanent in Civ6, resume on that tile instead of relocating"
+                    break
+                end
+            end
+        end)
+    end
+    {_bail_lua(f'"ERR:CANNOT_START|{item_name}|listed=true|can_start=false|requested=false" .. extra')}
+end
 CityManager.RequestOperation(pCity, CityOperationTypes.BUILD, tParams)
 print("OK:PRODUCING|{item_name}|listed=true|can_start=true|requested=true")
 print("{SENTINEL}")
