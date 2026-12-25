@@ -6,6 +6,7 @@ import json
 import re
 import sqlite3
 
+from ..extensions import get_registry
 from ..plus.plus_api import tool
 from ..plus.plus_observe import _dump
 from ..preferences import SEARCH, settings
@@ -13,7 +14,7 @@ from ..preferences import player
 from . import cloud, neural, districts, fieldcraft, plans, production, retrieval, scenarios, strategy, terrain
 from .cards import TOPICS
 from .library import LIBRARY,LOOKUP,STATS,related
-from .profiles import profile, _PROFILES
+from .profiles import profile, all_profiles
 
 _ID = {'type': 'integer', 'minimum': 0, 'maximum': 2147483647}
 _BOOT = {'type': 'string', 'pattern': '^[a-f0-9]{24}$'}
@@ -53,14 +54,21 @@ TOOLS = [
 ]
 
 
+def all_tools():
+    return [*TOOLS, *get_registry().advisor_tools]
+
+
 def status():
     cfg=settings(); remote=cloud.status(LIBRARY); native=neural.status(LIBRARY)
     ready = remote['configured'] if cfg['search']=='cloud' else native['available'] if cfg['search']=='local' else False
-    return {'tools': [s['name'] for s in TOOLS], 'topics': list(TOPICS), 'cards': len(LIBRARY),**STATS,
-            'profiles':len(_PROFILES), 'civilizations':len({item[0] for item in _PROFILES}),
+    profs = all_profiles()
+    reg = get_registry()
+    return {'tools': [s['name'] for s in all_tools()], 'topics': list(TOPICS), 'cards': len(LIBRARY),**STATS,
+            'profiles':len(profs), 'civilizations':len({item[0] for item in profs}),
             'default_search':cfg['search'],'search_modes':list(SEARCH),'ai_perspective':cfg['perspective'],
             'cloud':remote,'local':native,'embedding_configured': ready,
             'rerank_configured':ready, 'network_tested': False,
+            'extensions':reg.loaded,
             'automatic_orders': False, 'plan_scope': 'local / boot / turn'}
 
 
@@ -133,6 +141,9 @@ def _review(api, row, since):
 
 
 def dispatch(name, args, api):
+    ext_handlers = get_registry().advisor_dispatchers
+    if name in ext_handlers:
+        return ext_handlers[name](name, args, api)
     if name in _DELEGATE:
         return _DELEGATE[name](name, args, api)
     if name == 'advisor_status':
@@ -173,7 +184,8 @@ def dispatch(name, args, api):
                 req['candidates'] = candidates[:3]
         return result
     if name == 'advisor_profile' and args:
-        choices = [(c,l) for c,l in _PROFILES if args.get('civilization',c)==c and args.get('leader',l)==l]
+        profs = all_profiles()
+        choices = [(c,l) for c,l in profs if args.get('civilization',c)==c and args.get('leader',l)==l]
         if len(choices)==1:
             c,l = choices[0]
             return {'civilization':c, 'leader':l, **profile(c,l), 'guides':related({'leader':{'type':l},'civilization':{'type':c}})}

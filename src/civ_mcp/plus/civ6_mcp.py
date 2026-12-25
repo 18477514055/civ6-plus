@@ -1063,9 +1063,15 @@ _start_lock=threading.Lock()
 
 def start_game_dispatch(a):
     if 'ticket' in a:
-        if set(a) != {'ticket'} or not isinstance(a['ticket'], str) or a['ticket'] not in _starts:
+        if set(a) != {'ticket'} or not isinstance(a['ticket'], str):
             raise ValueError('无此启动票据；重连后先核对 get_session_state，勿重开')
-        return _starts[a['ticket']].copy()
+        if a['ticket'] in _starts:
+            return _starts[a['ticket']].copy()
+        from .. import runtime_state
+        persisted = runtime_state.load_receipt('start_ticket', a['ticket'])
+        if persisted is not None:
+            return persisted
+        raise ValueError('无此启动票据；重连后先核对 get_session_state，勿重开')
     async_mode = a.get('async_mode', False)
     if type(async_mode) is not bool:
         raise ValueError('async_mode 须为布尔')
@@ -1107,6 +1113,11 @@ def start_game_dispatch(a):
             except Exception as exc:
                 _starts[ticket] = dict(ticket=ticket, ok=False, phase='START_ERROR', error=str(exc))
             finally:
+                try:
+                    from .. import runtime_state
+                    runtime_state.save_receipt('start_ticket', ticket, _starts[ticket])
+                except Exception:
+                    pass
                 _start_lock.release()
         threading.Thread(target=worker, name='civ6-start-async', daemon=False).start()
         return _starts[ticket].copy()
@@ -1166,7 +1177,7 @@ def register(module):
         DISPATCH[name]=lambda a,k=name: module.dispatch(k,a,API)
 
 
-for part in ('plus_lab','plus_mods','plus_map','plus_observe','plus_screen','plus_lenses','plus_roster',
+for part in ('plus_lab','plus_mods','plus_map','plus_observe','plus_snapshot','plus_screen','plus_lenses','plus_roster',
              'plus_units','plus_levy','plus_siege','plus_play','plus_heroes','plus_council',
              'plus_decisions','plus_economies','plus_world','plus_heritage','plus_actions','plus_candidates'):
     register(importlib.import_module('.'+part,__package__))

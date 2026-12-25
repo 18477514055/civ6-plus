@@ -194,6 +194,7 @@ async def lifespan(server: FastMCP) -> AsyncIterator[AppContext]:
     spatial = SpatialTracker(emitter)
     map_capture = MapCapture(emitter)
     gs = GameState(conn)
+    gs.restore_runtime_state()
     log.info("Game logger session: %s", logger.session_id)
 
     # Auto-boot: launch game + load save when running as eval

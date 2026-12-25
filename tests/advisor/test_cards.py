@@ -157,6 +157,7 @@ get_hero_targets
 get_heroes
 get_legal_actions
 get_levy_options
+get_live_snapshot
 get_map_view
 get_mode_city_options
 get_modifier_breakdown
@@ -254,7 +255,7 @@ def test_topic_constant_covers_exactly_the_twelve_topics() -> None:
 
 def test_tool_allowlist_matches_registry() -> None:
     assert len(COMMUNITY_TOOLS) == len(COMMUNITY_TOOL_NAMES) == 77
-    assert len(PLUS_TOOLS) == len(PLUS_TOOL_NAMES) == 74
+    assert len(PLUS_TOOLS) == len(PLUS_TOOL_NAMES) == 75
     assert not (COMMUNITY_TOOLS & PLUS_TOOLS)
     assert all(re.fullmatch(r"[a-z][a-z0-9_]*", name) for name in ALLOWED_TOOLS)
 

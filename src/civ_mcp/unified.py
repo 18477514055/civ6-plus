@@ -7,6 +7,8 @@ from mcp import types
 from mcp.server.fastmcp import FastMCP
 
 from .plus import civ6_mcp as plus
+from .plus import plus_autofill as autofill
+from .plus import plus_snapshot as snapshot
 from .advisor import service
 from .version import VERSION
 from . import perspective as access
@@ -27,7 +29,7 @@ class Civ6Plus(FastMCP):
         self.validators = {}
         self.exclusive = asyncio.Lock()
         self.register_specs(plus.TOOLS)
-        self.register_specs(service.TOOLS)
+        self.register_specs(service.all_tools())
         self.register_specs([access.MODE_TOOL, plus_map.OMNI_TOOL])
         self.omni_tickets=set()
 
@@ -71,6 +73,13 @@ class Civ6Plus(FastMCP):
     async def _dispatch(self, name, arguments):
         # Preserve the community SDK's typed Context and structured output. Do not
         # run the synchronous launcher on the loop that owns the Tuner stream.
+        snap_ctx = None
+        adv_meta = None
+        if isinstance(arguments, dict) and 'snapshot_id' in arguments and name not in autofill.ADVISOR_AUTOFILL_TOOLS:
+            try:
+                arguments, snap_ctx = await asyncio.to_thread(autofill.autofill_write, name, arguments, plus.API)
+            except Exception as exc:
+                return self.error(str(exc))
         if name not in self.extra:
             if plus._start_lock.locked():
                 return self.error('STARTING: only poll the existing start_standard_game ticket.')
@@ -80,7 +89,35 @@ class Civ6Plus(FastMCP):
                 except Exception as exc:
                     return self.error('Player standings unavailable: '+type(exc).__name__)
                 return types.CallToolResult(content=[types.TextContent(type='text',text=text)],structuredContent={'result':text})
-            return await super().call_tool(name,arguments)
+            res = await super().call_tool(name,arguments)
+            if snap_ctx and not getattr(res, 'isError', False):
+                city_patch = None
+                if name == 'set_city_production' and arguments.get('city_id') is not None:
+                    city_patch = {'producing': arguments.get('item_name')}
+                new_sid = snapshot.record_write_delta(
+                    plus.API.data, snap_ctx['boot'], snap_ctx['turn'], name,
+                    city_id=arguments.get('city_id'), city_patch=city_patch,
+                )
+                if new_sid and getattr(res, 'content', None):
+                    first = res.content[0]
+                    if getattr(first, 'type', None) == 'text' and isinstance(getattr(first, 'text', None), str):
+                        first.text = f'{first.text}\n[snapshot_id={new_sid}]'
+            return res
+        if name in autofill.ADVISOR_AUTOFILL_TOOLS and (arguments.get('auto') or arguments.get('snapshot_id')):
+            try:
+                arguments, adv_meta = await asyncio.to_thread(autofill.autofill_advisor, name, arguments, plus.API)
+            except Exception as exc:
+                return self.error(str(exc))
+            if adv_meta and adv_meta.get('missing_fields'):
+                # If required inputs are still missing after auto-fill, fail fast with honest missing_fields report.
+                validator = self.validators[name]
+                err = next(validator.iter_errors(arguments), None)
+                if err is not None:
+                    return types.CallToolResult.model_validate(plus.reply(name, {
+                        'ok': False, 'tool': name,
+                        'error': {'code': 'MISSING_REQUIRED_FIELDS', 'message': f'自动读取未能补齐全部必填项: {err.json_path} ({err.validator})'},
+                        **adv_meta,
+                    }))
         validator=self.validators[name]
         err=next(validator.iter_errors(arguments),None)
         if err is not None:
@@ -95,6 +132,8 @@ class Civ6Plus(FastMCP):
                 if name=='ai_play_mode':value=access.report()
                 elif name=='get_omniscient_map':value=await asyncio.to_thread(plus_map.omniscient,arguments,plus.API)
                 else:value=await asyncio.to_thread(service.dispatch,name,arguments,plus.API)
+                if adv_meta and isinstance(value, dict):
+                    value = {**value, **adv_meta}
                 if player():value=access.public(value)
                 return types.CallToolResult.model_validate(plus.reply(name,value))
             except Exception as exc:
@@ -114,6 +153,8 @@ class Civ6Plus(FastMCP):
         else:
             result=await asyncio.to_thread(plus.handle,request)
         data=result['result']
+        if name in ('move_unit','execute_unit_order','execute_play_action'):
+            data=autofill.enrich_write_result(name, arguments, data, plus.API, snap_ctx)
         if player():data=access.filter_result(name,data)
         elif not data.get('isError') and name in {'preview_play_action','preview_unit_order','manage_city_tile','move_great_work','move_unit','levy_military','start_standard_game'}:
             import json

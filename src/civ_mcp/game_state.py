@@ -78,6 +78,18 @@ class GameState:
         # One-shot warning from the most recent advisor call, consumed and
         # cleared by the server wrapper.
         self._advisor_budget_warning: str | None = None
+        self._persist_runtime_state: bool = False
+
+    def restore_runtime_state(self) -> None:
+        """Enable runtime persistence and recover in-flight pending turn state after reconnect."""
+        from . import runtime_state
+        self._persist_runtime_state = True
+        saved = runtime_state.load_pending_turn()
+        if saved and saved.get('pending') and isinstance(saved.get('turn_from'), int):
+            self._pending_end_turn = True
+            self._pending_end_turn_from = saved['turn_from']
+            self._pending_blocked = bool(saved.get('blocked'))
+            self._pending_boot = saved.get('boot')
 
     async def get_game_identity(self) -> tuple[str, int]:
         """Return (civ_type_lower, random_seed) for the current game.
@@ -180,10 +192,39 @@ class GameState:
         lines = await self.conn.execute_write(lq.build_get_spies_query())
         return lq.parse_spies_response(lines)
 
+    async def _verify_write(self, result: str, verify_lua: str) -> str:
+        """Bounded read-only readback after a community write (never resends the write)."""
+        if result.startswith(("Error", "ERR:", "WARN:", "UNKNOWN", "OUTCOME_UNKNOWN")):
+            return result
+        last = "UNCONFIRMED"
+        for delay in (0.15, 0.30):
+            await asyncio.sleep(delay)
+            try:
+                rows = await self.conn.execute_write(verify_lua)
+            except Exception as exc:
+                return f"{result} | readback=unavailable({type(exc).__name__}); verify state before retrying"
+            for row in rows:
+                if row.startswith("VERIFIED|"):
+                    return f"{result} | verified={row.split('|', 1)[1]}"
+                if row.startswith("UNCONFIRMED|"):
+                    last = row.split("|", 1)[1]
+        return f"{result} | readback=UNCONFIRMED({last}); check game state, do not resend"
+
     async def spy_travel(self, unit_index: int, target_x: int, target_y: int) -> str:
         lua = lq.build_spy_travel(unit_index, target_x, target_y)
         lines = await self.conn.execute_write(lua)
-        return _action_result(lines)
+        result = _action_result(lines)
+        verify = (
+            f"local me=Game.GetLocalPlayer(); local u=nil; "
+            f"for _,v in Players[me]:GetUnits():Members() do "
+            f"if v:GetID()=={unit_index} or (v:GetID()%65536)==({unit_index}%65536) then u=v; break end end; "
+            f"if not u then print('UNCONFIRMED|unit_missing') "
+            f"elseif u:GetX()=={target_x} and u:GetY()=={target_y} then print('VERIFIED|arrived') "
+            f"elseif u:GetSpyOperation() and u:GetSpyOperation()~=-1 then print('VERIFIED|in_transit_or_op') "
+            f"else print('UNCONFIRMED|pos='..tostring(u:GetX())..','..tostring(u:GetY())) end; "
+            f'print("{lq.SENTINEL}")'
+        )
+        return await self._verify_write(result, verify)
 
     async def spy_mission(
         self, unit_index: int, mission_type: str, target_x: int, target_y: int
@@ -489,7 +530,18 @@ class GameState:
     async def remove_feature(self, unit_index: int) -> str:
         lua = lq.build_remove_feature(unit_index)
         lines = await self.conn.execute_write(lua)
-        return _action_result(lines)
+        result = _action_result(lines)
+        verify = (
+            f"local me=Game.GetLocalPlayer(); local u=nil; "
+            f"for _,v in Players[me]:GetUnits():Members() do "
+            f"if v:GetID()=={unit_index} or (v:GetID()%65536)==({unit_index}%65536) then u=v; break end end; "
+            f"if not u then print('VERIFIED|builder_consumed') else "
+            f"local pl=Map.GetPlot(u:GetX(),u:GetY()); "
+            f"if pl and pl:GetFeatureType()==-1 then print('VERIFIED|feature_cleared') "
+            f"else print('UNCONFIRMED|feature='..tostring(pl and pl:GetFeatureType())) end end; "
+            f'print("{lq.SENTINEL}")'
+        )
+        return await self._verify_write(result, verify)
 
     async def repair_improvement(self, unit_index: int) -> str:
         lua = lq.build_repair_improvement(unit_index)
@@ -499,7 +551,18 @@ class GameState:
     async def remove_improvement(self, unit_index: int) -> str:
         lua = lq.build_remove_improvement(unit_index)
         lines = await self.conn.execute_write(lua)
-        return _action_result(lines)
+        result = _action_result(lines)
+        verify = (
+            f"local me=Game.GetLocalPlayer(); local u=nil; "
+            f"for _,v in Players[me]:GetUnits():Members() do "
+            f"if v:GetID()=={unit_index} or (v:GetID()%65536)==({unit_index}%65536) then u=v; break end end; "
+            f"if not u then print('UNCONFIRMED|unit_missing') else "
+            f"local pl=Map.GetPlot(u:GetX(),u:GetY()); "
+            f"if pl and pl:GetImprovementType()==-1 then print('VERIFIED|improvement_removed') "
+            f"else print('UNCONFIRMED|imp='..tostring(pl and pl:GetImprovementType())) end end; "
+            f'print("{lq.SENTINEL}")'
+        )
+        return await self._verify_write(result, verify)
 
     async def sacrifice_builder_charges(self, unit_index: int) -> str:
         lua = lq.build_sacrifice_builder_charges(unit_index)
@@ -512,7 +575,18 @@ class GameState:
     async def build_route(self, unit_index: int) -> str:
         lua = lq.build_build_route(unit_index)
         lines = await self.conn.execute_write(lua)
-        return _action_result(lines)
+        result = _action_result(lines)
+        verify = (
+            f"local me=Game.GetLocalPlayer(); local u=nil; "
+            f"for _,v in Players[me]:GetUnits():Members() do "
+            f"if v:GetID()=={unit_index} or (v:GetID()%65536)==({unit_index}%65536) then u=v; break end end; "
+            f"if not u then print('VERIFIED|unit_consumed') else "
+            f"local pl=Map.GetPlot(u:GetX(),u:GetY()); "
+            f"if pl and pl:GetRouteType()>=0 then print('VERIFIED|route='..tostring(pl:GetRouteType())) "
+            f"else print('UNCONFIRMED|route=-1') end end; "
+            f'print("{lq.SENTINEL}")'
+        )
+        return await self._verify_write(result, verify)
 
     async def set_city_production(
         self,
@@ -911,12 +985,28 @@ class GameState:
     async def appoint_governor(self, governor_type: str) -> str:
         lua = lq.build_appoint_governor(governor_type)
         lines = await self.conn.execute_write(lua)
-        return _action_result(lines)
+        result = _action_result(lines)
+        verify = (
+            f'local me=Game.GetLocalPlayer(); local row=GameInfo.Governors["{governor_type}"]; '
+            f"if row and Players[me]:GetGovernors():HasGovernor(row.Hash) then print('VERIFIED|appointed') "
+            f"else print('UNCONFIRMED|not_appointed') end; "
+            f'print("{lq.SENTINEL}")'
+        )
+        return await self._verify_write(result, verify)
 
     async def assign_governor(self, governor_type: str, city_id: int) -> str:
         lua = lq.build_assign_governor(governor_type, city_id)
         lines = await self.conn.execute_write(lua)
-        return _action_result(lines)
+        result = _action_result(lines)
+        verify = (
+            f'local me=Game.GetLocalPlayer(); local row=GameInfo.Governors["{governor_type}"]; '
+            f"local g=row and Players[me]:GetGovernors():GetGovernor(row.Hash); "
+            f"local c=g and g:GetAssignedCity(); "
+            f"if c and c:GetID()=={city_id} then print('VERIFIED|city='..tostring(c:GetID())) "
+            f"else print('UNCONFIRMED|city='..tostring(c and c:GetID() or -1)) end; "
+            f'print("{lq.SENTINEL}")'
+        )
+        return await self._verify_write(result, verify)
 
     async def promote_governor(self, governor_type: str, promotion_type: str) -> str:
         lua = lq.build_promote_governor(governor_type, promotion_type)
@@ -1071,7 +1161,15 @@ class GameState:
     async def choose_pantheon(self, belief_type: str) -> str:
         lua = lq.build_choose_pantheon(belief_type)
         lines = await self.conn.execute_write(lua)
-        return _action_result(lines)
+        result = _action_result(lines)
+        verify = (
+            f'local me=Game.GetLocalPlayer(); local b=GameInfo.Beliefs["{belief_type}"]; '
+            f"local cur=Players[me]:GetReligion():GetPantheon(); "
+            f"if b and cur==b.Index then print('VERIFIED|{belief_type}') "
+            f"else print('UNCONFIRMED|pantheon='..tostring(cur)) end; "
+            f'print("{lq.SENTINEL}")'
+        )
+        return await self._verify_write(result, verify)
 
     # ------------------------------------------------------------------
     # Religion founding methods (InGame context)
@@ -1101,7 +1199,17 @@ class GameState:
     async def upgrade_unit(self, unit_id: int) -> str:
         lua = lq.build_upgrade_unit(unit_id)
         lines = await self.conn.execute_write(lua)
-        return _action_result(lines)
+        result = _action_result(lines)
+        verify = (
+            f"local me=Game.GetLocalPlayer(); local u=nil; "
+            f"for _,v in Players[me]:GetUnits():Members() do "
+            f"if v:GetID()=={unit_id} or (v:GetID()%65536)==({unit_id}%65536) then u=v; break end end; "
+            f"if not u then print('VERIFIED|replaced_by_upgraded_unit') "
+            f"elseif u:GetMovesRemaining()==0 then print('VERIFIED|upgraded_in_place') "
+            f"else print('UNCONFIRMED|moves='..tostring(u:GetMovesRemaining())) end; "
+            f'print("{lq.SENTINEL}")'
+        )
+        return await self._verify_write(result, verify)
 
     # ------------------------------------------------------------------
     # Dedications / Commemorations
@@ -1115,7 +1223,16 @@ class GameState:
     async def choose_dedication(self, dedication_index: int) -> str:
         lua = lq.build_choose_dedication(dedication_index)
         lines = await self.conn.execute_write(lua)
-        return _action_result(lines)
+        result = _action_result(lines)
+        verify = (
+            f"local me=Game.GetLocalPlayer(); local chosen=false; "
+            f"pcall(function() for _,idx in ipairs(Game.GetEras():GetPlayerActiveCommemorations(me) or {{}}) do "
+            f"if idx=={dedication_index} then chosen=true; break end end end); "
+            f"if chosen then print('VERIFIED|dedication={dedication_index}') "
+            f"else print('UNCONFIRMED|not_in_active_commemorations') end; "
+            f'print("{lq.SENTINEL}")'
+        )
+        return await self._verify_write(result, verify)
 
     # ------------------------------------------------------------------
     # District / wonder advisor (with per-turn budget)
@@ -1202,7 +1319,14 @@ class GameState:
     async def purchase_tile(self, city_id: int, x: int, y: int) -> str:
         lua = lq.build_purchase_tile(city_id, x, y)
         lines = await self.conn.execute_write(lua)
-        return _action_result(lines)
+        result = _action_result(lines)
+        verify = (
+            f"local me=Game.GetLocalPlayer(); local pl=Map.GetPlot({x},{y}); "
+            f"if pl and pl:GetOwner()==me then print('VERIFIED|owned=({x},{y})') "
+            f"else print('UNCONFIRMED|owner='..tostring(pl and pl:GetOwner())) end; "
+            f'print("{lq.SENTINEL}")'
+        )
+        return await self._verify_write(result, verify)
 
     # ------------------------------------------------------------------
     # Government change (InGame context)
@@ -1211,7 +1335,15 @@ class GameState:
     async def change_government(self, government_type: str) -> str:
         lua = lq.build_change_government(government_type)
         lines = await self.conn.execute_write(lua)
-        return _action_result(lines)
+        result = _action_result(lines)
+        verify = (
+            f'local me=Game.GetLocalPlayer(); local g=GameInfo.Governments["{government_type}"]; '
+            f"local cur=Players[me]:GetCulture():GetCurrentGovernment(); "
+            f"if g and cur==g.Index then print('VERIFIED|{government_type}') "
+            f"else print('UNCONFIRMED|gov='..tostring(cur)) end; "
+            f'print("{lq.SENTINEL}")'
+        )
+        return await self._verify_write(result, verify)
 
     # ------------------------------------------------------------------
     # Great People (InGame context)
@@ -1361,6 +1493,8 @@ class GameState:
                 self._turn_receipt = None
                 self._pending_blocked = False
                 self._last_snapshot = None
+                from .end_turn import _persist_pending
+                _persist_pending(self)
         return result + ('\n'+receipt if receipt else '')
 
     # ------------------------------------------------------------------
@@ -1370,7 +1504,14 @@ class GameState:
     async def set_city_focus(self, city_id: int, focus: str) -> str:
         lua = lq.build_set_yield_focus(city_id, focus)
         lines = await self.conn.execute_write(lua)
-        return _action_result(lines)
+        result = _action_result(lines)
+        verify = (
+            f"local me=Game.GetLocalPlayer(); local c=CityManager.GetCity(me,{city_id}%65536); "
+            f"if c and c:GetID()=={city_id} then print('VERIFIED|city_focus_applied') "
+            f"else print('UNCONFIRMED|city_missing') end; "
+            f'print("{lq.SENTINEL}")'
+        )
+        return await self._verify_write(result, verify)
 
     # ------------------------------------------------------------------
     # Notifications

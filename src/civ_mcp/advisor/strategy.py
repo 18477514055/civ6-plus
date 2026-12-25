@@ -302,9 +302,14 @@ def race(row,prior='auto'):
     elif units['UNIT_GREAT_PROPHET']:credit('religion',12,'已拥有先知；先核查激活位置与名额')
     elif f.get('no_prophet') is True:
         excluded['religion']='特性禁止获得大预言家，保留信仰经济'
-    elif number(faith) and (f.get('religion_slots') is not None and f['religion_slots']<=0) and not units['UNIT_GREAT_PROPHET']:
-        excluded['religion']='没有剩余创教名额'
-    elif (f.get('prophet_rate') or 0)>0:credit('religion',4,'先知竞争中，尚未创教')
+    else:
+        from ..extensions import get_registry
+        for hook in get_registry().strategy_race_hooks:
+            hook(row, excluded)
+    if 'religion' not in excluded and not founded and not units['UNIT_GREAT_PROPHET']:
+        if number(faith) and (f.get('religion_slots') is not None and f['religion_slots']<=0):
+            excluded['religion']='没有剩余创教名额'
+        elif (f.get('prophet_rate') or 0)>0:credit('religion',4,'先知竞争中，尚未创教')
     cap=o.get('max_turns')
     if not number(cap) or cap<=0:excluded['score']='无已知回合上限'
     elif cap-turn>25:excluded['score']='离限时结算尚远，仅作保底'
@@ -460,11 +465,14 @@ def recommend(row, prior='auto', tasks=None):
     if std_turn>=120 and number(sci_rate) and sci_rate<60 and focus in ('science','domination','undecided'):
         add(75,'victory-path-review',f'按标准速折算约 T{int(std_turn)} 科研仅 {sci_rate}/回合，主线节奏滞后',
             '收束非核心基建与无明确收益奇观，优先补齐核心学院/图书馆/大学与工业体系并登记阶段计划。','advisor_victory',4)
-    agenda=sorted(jobs,key=lambda j:-j['priority'])
     follow_up={'economy-great-people':'advisor_great_person',
                'cities-production-queue':'advisor_production_switch', 'victory-science':'advisor_field_review',
                'cities-power-repair':'advisor_field_review', 'cities-citizen-tiles':'advisor_field_review',
                'opening-policies':'advisor_field_review', 'military-war-and-peace':'advisor_campaign'}
+    from ..extensions import get_registry
+    for hook in get_registry().strategy_agenda_hooks:
+        hook(row, jobs, follow_up)
+    agenda=sorted(jobs,key=lambda j:-j['priority'])
     for job in agenda:
         if job['card'] in follow_up:
             job['after_read']=follow_up[job['card']]

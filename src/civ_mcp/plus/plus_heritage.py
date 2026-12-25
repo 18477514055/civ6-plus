@@ -257,9 +257,15 @@ emit_items('heritage.unique_improvements', ui)
 
 
 def _heritage_query(max_items=None):
+    from ..extensions import get_registry
     if max_items is None:
         max_items = MAX_HERITAGE_ITEMS
-    return _HERITAGE_TEMPLATE.replace("__MAX__", str(max_items))
+    code = _HERITAGE_TEMPLATE.replace("__MAX__", str(max_items))
+    ext_lua = "\n".join(get_registry().heritage_lua_hooks)
+    if ext_lua:
+        anchor = "put('heritage.civilization_type', civ_type)"
+        code = code.replace(anchor, anchor + "\n" + ext_lua, 1)
+    return code
 
 
 _CULTURE_TEMPLATE = r'''
@@ -694,7 +700,7 @@ def _format_heritage(row, player_id):
         ("unique_improvements", improvements_total, len(improvements)),
     )
     truncated = [name for name, total, length in sections if total > length]
-    return {
+    out = {
         "source": "InGame",
         "player": player_id,
         "leader": {
@@ -716,6 +722,10 @@ def _format_heritage(row, player_id):
         "counts": counts,
         "truncated": truncated,
     }
+    from ..extensions import get_registry
+    for hook in get_registry().heritage_format_hooks:
+        hook(h, out)
+    return out
 
 
 def _tooltip_lines(text):

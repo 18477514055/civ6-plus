@@ -139,15 +139,15 @@ async def probe(root, python, source=False):
         assert info.name=='civ6 plus' and info.version=='2.0.0'
         tools=(await session.list_tools()).tools
         names={t.name for t in tools}
-        assert len(names)==len(tools)==170
+        assert len(names)==len(tools)==171
         assert {'advisor_royal_society','advisor_great_person','advisor_production_switch',
                 'advisor_field_review'} <= names
         from jsonschema import Draft202012Validator
         for item in tools:
             Draft202012Validator.check_schema(item.inputSchema)
-        # Updated for Lab 2.0 (lab_scenario + extended lab_prepare + async civ6_start_game).
+        # Updated for Phase 1–4 (get_live_snapshot + Lab 2.0 + async civ6_start_game).
         legacy={t.name:t.inputSchema for t in tools if not t.name.startswith('advisor_') and t.name not in ('ai_play_mode','get_omniscient_map')}
-        assert fingerprint(legacy)=='f706cd940de5de111051ecc52cb6a201ccd4c09ce7df77059587d68f7bd16197'
+        assert fingerprint(legacy)=='0261597259da5939034aa2385d31418ad51783db852799fb31a709437353913e'
         async def call(name,**args):
             result=await session.call_tool(name,args)
             assert not result.isError,result.content[0].text

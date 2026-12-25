@@ -53,8 +53,11 @@ def main():
     parser.add_argument('--confirm',action='store_true')
     parser.add_argument('--perspective',choices=['player','omniscient'])
     parser.add_argument('--search',choices=['keyword','local','cloud'])
+    parser.add_argument('--extension',action='append',dest='extensions',default=None,help='添加本地扩展 .py 路径（可重复）')
+    parser.add_argument('--clear-extensions',action='store_true',default=False)
     args=parser.parse_args()
-    changes=dict(perspective=args.perspective,search=args.search)
+    ext_update = [] if args.clear_extensions else args.extensions
+    changes=dict(perspective=args.perspective,search=args.search,extensions=ext_update)
     if args.command=='settings':
         from .preferences import settings, configure
         if args.target:parser.error('Unexpected settings argument')

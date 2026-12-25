@@ -14,6 +14,10 @@ import asyncio
 import contextvars
 from contextlib import asynccontextmanager
 import logging
+import os
+import subprocess
+import sys
+import time
 
 from civ_mcp import tuner_client
 from civ_mcp.lua._helpers import SENTINEL
@@ -55,6 +59,8 @@ class GameConnection:
         self.lua_states: dict[int, str] = {}  # index -> name
         self.gamecore_index: int | None = None
         self.ingame_index: int | None = None
+        self._states_refreshed_at: float = 0.0
+        self._state_cache_ttl: float = 2.5
 
     @property
     def is_connected(self) -> bool:
@@ -69,9 +75,10 @@ class GameConnection:
                 self.host, self.port
             )
         except (asyncio.TimeoutError, OSError) as e:
+            extra = self._diagnose_port_conflict()
             raise ConnectionError(
                 f"Cannot connect to Civ 6 at {self.host}:{self.port}. "
-                "Is the game running with EnableTuner=1?"
+                f"Is the game running with EnableTuner=1?{extra}"
             ) from e
         try:
             app_identity, raw_states = await tuner_client.handshake(
@@ -81,7 +88,37 @@ class GameConnection:
             self._set_lua_states(raw_states)
         except (OSError, asyncio.IncompleteReadError) as exc:
             await self.disconnect()
-            raise ConnectionError(f"FireTuner handshake failed: {exc}") from exc
+            extra = self._diagnose_port_conflict()
+            raise ConnectionError(f"FireTuner handshake failed: {exc}{extra}") from exc
+
+    def _diagnose_port_conflict(self) -> str:
+        """Detect if another local client process is already holding Civ6 FireTuner port."""
+        if sys.platform != "win32":
+            return ""
+        try:
+            proc = subprocess.run(
+                ["netstat", "-ano", "-p", "TCP"],
+                capture_output=True,
+                text=True,
+                errors="replace",
+                timeout=3,
+            )
+            my_pid = str(os.getpid())
+            holders: list[str] = []
+            for line in (proc.stdout or "").splitlines():
+                parts = line.split()
+                if len(parts) >= 5 and parts[0].upper() == "TCP" and parts[3].upper() == "ESTABLISHED":
+                    local_addr, remote_addr, pid = parts[1], parts[2], parts[4]
+                    if remote_addr.endswith(f":{self.port}") and pid != my_pid and pid != "0":
+                        holders.append(f"PID {pid} ({local_addr}->{remote_addr})")
+            if holders:
+                return (
+                    f" [Port {self.port} occupied by another client: {', '.join(holders[:3])}. "
+                    "Civ6 FireTuner allows only ONE client at a time; disconnect the other MCP host.]"
+                )
+        except Exception:
+            pass
+        return ""
 
     def _set_lua_states(self, raw_states: list[str]) -> None:
         """Replace indexes atomically after each menu/game discovery."""
@@ -111,21 +148,33 @@ class GameConnection:
         )
         if not self.lua_states:
             raise ConnectionError("FireTuner handshake returned no Lua states; native connection unavailable")
+        self._states_refreshed_at = time.monotonic()
 
-    async def refresh_lua_states(self) -> None:
+    async def refresh_lua_states(self, *, max_age: float = 0.0) -> None:
         """Rediscover contexts on the sole socket before selecting a probe.
 
-        Players can change worlds while the TCP connection stays alive. A
-        previously valid index can then identify a different menu context.
-        Discovery sends no Lua and never retries an unknown command.
+        When ``max_age > 0`` (used by high-frequency order paths), reuses the
+        discovered GameCore_Tuner/InGame indices within ``max_age`` seconds on
+        the same live socket; invalidated immediately on disconnect or error.
+        Default ``max_age=0.0`` always performs a fresh discovery.
         """
         await self._wait_for_exclusive()
         await self.ensure_connected()
         async with self._lock:
+            now = time.monotonic()
+            if (
+                max_age > 0
+                and self.gamecore_index is not None
+                and self.ingame_index is not None
+                and self.lua_states
+                and (now - self._states_refreshed_at) < max_age
+            ):
+                return
             # Clear stale indexes even if the read-only discovery fails.
             self.lua_states = {}
             self.gamecore_index = None
             self.ingame_index = None
+            self._states_refreshed_at = 0.0
             _, raw_states = await tuner_client.handshake(self._reader, self._writer)
             self._set_lua_states(raw_states)
 
@@ -135,6 +184,7 @@ class GameConnection:
         self._reader = None
         self.lua_states = {}
         self.gamecore_index = self.ingame_index = None
+        self._states_refreshed_at = 0.0
         if writer and not writer.is_closing():
             writer.close()
             try:

@@ -8,7 +8,8 @@ import struct
 import threading
 import time
 
-from ..preferences import config_path
+from ..extensions import get_registry
+from ..preferences import config_path, settings
 from . import retrieval as r
 
 _LOCK=threading.Lock()
@@ -17,10 +18,21 @@ _BASE='https://api.siliconflow.cn/v1'
 
 def _credentials():
     # No raw credentials in argv, diagnostics, settings, cache keys or subprocesses.
+    cfg = settings()
+    for provider in get_registry().credential_providers:
+        try:
+            got = provider(cfg)
+        except Exception:
+            got = None
+        if isinstance(got, dict) and got.get('key'):
+            return (got.get('base') or _BASE, got['key'],
+                    got.get('embed_model') or r.DEFAULT_EMBED_MODEL,
+                    got.get('rerank_model') or r.DEFAULT_RERANK_MODEL,
+                    got.get('source') or 'extension')
     base=r._normalize_base_url(os.getenv(r.ENV_BASE_URL,''))
     key=os.getenv(r.ENV_API_KEY,'').strip()
     embed,rank=r._embedding_model(),r._rerank_model()
-    if base and key and embed and rank:return base,key,embed,rank
+    if base and key and embed and rank:return base,key,embed,rank,'environment'
     return None
 
 
@@ -46,9 +58,18 @@ def _read(db,keys):
 
 def status(cards):
     # Offline modes never contact the configured provider during diagnostics.
+    cfg = settings()
+    if cfg.get('search') != 'cloud':
+        for provider in get_registry().credential_providers:
+            try:
+                probe = provider({**cfg, '_offline_probe': True})
+            except Exception:
+                probe = None
+            if isinstance(probe, dict) and probe.get('offline_skip'):
+                return dict(configured=None, ready=False, indexed=None, source=probe.get('source', 'extension (not checked)'))
     creds=_credentials()
     if not creds:return {'configured':False,'indexed':0,'ready':False}
-    base,_,model,rank=creds
+    base,_,model,rank,src=creds
     count=0
     if _dbpath().is_file():
         try:
@@ -56,11 +77,11 @@ def status(cards):
                 count=len(_read(db,_texts(cards,base,model)[1]))
         except sqlite3.Error:pass
     return dict(configured=True,embedding=model,reranker=rank,indexed=count,ready=count==len(cards)>0,
-                source='environment')
+                source=src)
 
 
 def _vectors(client,creds,cards,deadline):
-    base,key,model,rank=creds
+    base,key,model,rank=creds[:4]
     docs,keys=_texts(cards,base,model)
     path=_dbpath();path.parent.mkdir(parents=True,exist_ok=True)
     with closing(sqlite3.connect(path,timeout=5)) as db:
@@ -91,7 +112,7 @@ def build(cards):
 def search(cards,query,limit):
     creds=_credentials()
     if not creds:raise ValueError('Cloud credentials unavailable')
-    base,key,model,rank=creds
+    base,key,model,rank=creds[:4]
     start=time.monotonic(); deadline=start+r.REMOTE_BUDGET_SECONDS
     with _LOCK,r._new_client(r._timeout_for(20)) as client:
         docs,vecs,computed=_vectors(client,creds,cards,deadline)

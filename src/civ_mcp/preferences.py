@@ -21,8 +21,18 @@ def settings():
         value=json.loads(config_path().read_text(encoding='utf-8-sig'))
         if not isinstance(value,dict):value={}
     except (OSError,ValueError):value={}
-    return {'perspective':value.get('perspective') if value.get('perspective') in VIEWS else 'player',
-            'search':value.get('search') if value.get('search') in SEARCH else 'keyword'}
+    out={'perspective':value.get('perspective') if value.get('perspective') in VIEWS else 'player',
+         'search':value.get('search') if value.get('search') in SEARCH else 'keyword'}
+    if isinstance(value.get('extensions'), list):
+        exts=[x for x in value['extensions'] if isinstance(x, str) and x.strip()]
+        if exts:
+            out['extensions']=exts
+    # Preserve extension-defined scalar flags stored in settings.json without hardcoding them.
+    for k, v in value.items():
+        if k not in out and isinstance(k, str) and k not in ('perspective', 'search', 'extensions'):
+            if isinstance(v, (bool, str, int, float)):
+                out[k] = v
+    return out
 
 
 def configure(**updates):
@@ -31,6 +41,11 @@ def configure(**updates):
         if val is None:continue
         if key=='perspective' and val in VIEWS or key=='search' and val in SEARCH:
             opts[key]=val
+        elif key=='extensions' and isinstance(val, list) and all(isinstance(x, str) for x in val):
+            if val:
+                opts['extensions']=[x.strip() for x in val if x.strip()]
+            else:
+                opts.pop('extensions', None)
         else:raise ValueError('Unknown preference')
     save_json(config_path(),opts)
     return settings()

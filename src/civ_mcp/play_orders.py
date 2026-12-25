@@ -9,6 +9,7 @@ from .lua._helpers import SENTINEL
 
 
 def modules():
+    from .extensions import get_registry
     result={}
     for group in ('common','heroes','economies','decisions','actions','council','ballot'):
         mod=importlib.import_module('.play_'+group,__package__)
@@ -16,6 +17,10 @@ def modules():
             if name in result or set(spec) & {'action','boot','turn'}:
                 raise ValueError('duplicate or invalid action: '+name)
             result[name]=(group,spec,mod.LUA)
+    for name,(group,spec,lua_code) in get_registry().play_actions.items():
+        if name in result or set(spec) & {'action','boot','turn'}:
+            raise ValueError('duplicate or invalid extension action: '+name)
+        result[name]=(group,spec,lua_code)
     return result
 
 
@@ -176,7 +181,14 @@ class PlayOrders:
             ticket=secrets.token_hex(16)
         elif mode in ('execute','receipt') and set(body)==({'mode','ticket','confirm'} if mode=='execute' else {'mode','ticket'}):
             ticket=body['ticket']
-            if type(ticket) is not str or ticket not in self.records:raise ValueError('Unknown or expired ticket')
+            if type(ticket) is not str:raise ValueError('Unknown or expired ticket')
+            if ticket not in self.records:
+                if mode=='receipt':
+                    from . import runtime_state
+                    persisted = runtime_state.load_receipt('play_order', ticket)
+                    if persisted is not None:
+                        return persisted
+                raise ValueError('Unknown or expired ticket')
             rec=self.records[ticket];order=rec['order']
             if mode=='receipt':return rec['result']
             if body['confirm'] is not True:raise ValueError('confirm=true required')
@@ -191,7 +203,10 @@ class PlayOrders:
         dispatched=False
         try:
             async with conn.exclusive():
-                await conn.refresh_lua_states()
+                try:
+                    await conn.refresh_lua_states(max_age=2.5)
+                except TypeError:
+                    await conn.refresh_lua_states()
                 def index(name):
                     ids=[i for i,v in conn.lua_states.items() if v==name]
                     if len(ids)!=1:raise Blocked('missing/ambiguous '+name)
@@ -240,6 +255,12 @@ class PlayOrders:
         except Exception as e:
             result.update(error=str(e)[:320])
         finally:
-            if mode=='execute':rec['result']=result
+            if mode=='execute':
+                rec['result']=result
+                try:
+                    from . import runtime_state
+                    runtime_state.save_receipt('play_order', ticket, result)
+                except Exception:
+                    pass
             elif not result['ok']:result.pop('ticket',None)
         return result

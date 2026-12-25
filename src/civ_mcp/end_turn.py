@@ -19,12 +19,24 @@ if TYPE_CHECKING:
 log = logging.getLogger(__name__)
 
 
+def _persist_pending(gs):
+    from . import runtime_state
+    if getattr(gs, '_persist_runtime_state', False):
+        runtime_state.save_pending_turn({
+            'pending': bool(gs._pending_end_turn),
+            'turn_from': gs._pending_end_turn_from,
+            'blocked': bool(gs._pending_blocked),
+            'boot': gs._pending_boot,
+        } if gs._pending_end_turn else None)
+
+
 def _clear_pending(gs):
     gs._pending_end_turn = False
     gs._pending_end_turn_from = None
     gs._pending_blocked = False
     gs._pending_boot = None
     gs._resume_allowed = False
+    _persist_pending(gs)
 
 
 _TURN_STAMP = r"""
@@ -1037,6 +1049,7 @@ async def execute_end_turn(gs: GameState, expected_turn=None, poll_only=False, r
     gs._pending_boot = entry_boot
     gs._resume_allowed = False
     gs._turn_receipt = None
+    _persist_pending(gs)
     # A transport exception is not proof that dispatch did not happen.
     # Keep the original pending record on cancellation or lost receipts.
     reply = await gs.conn.execute_write(lua)
@@ -1114,6 +1127,37 @@ async def _poll_turn(gs, turn_before, threats_before, previous):
             return f'RESUME_REQUIRED: blocker cleared on T{turn_before}; verify and use expected_turn={turn_before}, resume=true.'
     except Exception as exc:
         details.append('probe unavailable: '+str(exc))
+    # Adaptive wait: when NO blocker/diplomacy/popup/wc/error is present (pure AI_TURN
+    # processing), wait up to 10 extra seconds server-side (early-exiting on turn advance)
+    # to eliminate unnecessary model poll_only round-trips. Zero auto-actions.
+    extra_polls = int(getattr(gs, '_adaptive_end_turn_polls', 10))
+    if not details and not gs._pending_blocked and extra_polls > 0:
+        for _ in range(extra_polls):
+            await asyncio.sleep(1.0)
+            turn_after = await _get_turn_number(gs)
+            if turn_after is not None and turn_after > turn_before:
+                aligned, evidence = await _check_ui_turn(gs, turn_after)
+                if not aligned:
+                    return f'PENDING T{turn_before}: OUTCOME_UNKNOWN: {evidence}. Use poll_only=true; no replay.'
+                gs._turn_receipt = f'Turn {turn_before} -> {turn_after}'
+                try:
+                    result = await asyncio.wait_for(
+                        _turn_report(gs, turn_before, turn_after, gs._last_snapshot, threats_before), 7)
+                except Exception as exc:
+                    result = gs._turn_receipt + f'\nReport incomplete ({type(exc).__name__}); check get_turn_brief.'
+                _clear_pending(gs)
+                return result + ('\nRESOLVED_PREVIOUS: no new order.' if previous else '')
+            if turn_after is not None and turn_after < turn_before:
+                _, evidence = await _check_ui_turn(gs, turn_after)
+                return f'OUTCOME_UNKNOWN: turn regressed; {evidence}. No replay.'
+            try:
+                chk = await gs.conn.execute_write(PAUSE_PROBE)
+                early = [s for s in chk if s.startswith((*_PAUSE_MARKERS, 'WC_RECEIPT|', 'UNKNOWN|'))]
+                if early:
+                    details.extend(early)
+                    break
+            except Exception:
+                break
     return (f'PENDING T{turn_before}: ' + ('; '.join(details) or 'AI processing or paused; inspect_screen')
             + '. Use end_turn(poll_only=true); do not replay.')
 
@@ -1314,7 +1358,7 @@ async def _turn_report(gs, turn_before, turn_after, snap_before, threats_before)
         log.debug("Save scumming check failed", exc_info=True)
 
     events.sort(key=lambda e: e.priority)
-    return gs._build_turn_report(
+    report = gs._build_turn_report(
         turn_before,
         turn_after,
         events,
@@ -1322,3 +1366,6 @@ async def _turn_report(gs, turn_before, turn_after, snap_before, threats_before)
         stockpiles=snap_after.stockpiles if snap_after else None,
         score=game_score,
     )
+    if isinstance(turn_after, int) and turn_after > 0 and turn_after % 5 == 0:
+        report += '\n[Pulse] Review checkpoint: consider get_live_snapshot() / advisor_turn() to audit idle great people, faith bank, walls, and victory pacing.'
+    return report

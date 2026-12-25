@@ -338,9 +338,14 @@ def _validate(args):
 
 def query(api, args):
     _validate(args)
+    from ..extensions import get_registry
+    ext_lua = "\n".join(get_registry().unit_action_lua_hooks)
     code = (_QUERY.replace("__ACTIONS__", _ACTIONS_LUA)
                   .replace("__UID__", str(args["unit_id"]))
                   .replace("__IMPROVEMENT__", json.dumps(args.get("improvement"))))
+    if ext_lua:
+        anchor = 'emit("unit_type", info and info.UnitType or nil)'
+        code = code.replace(anchor, anchor + "\n" + ext_lua, 1)
 
     def collect(session):
         row = _probe(api, session, code)

@@ -63,7 +63,12 @@ def config(defaults, cfg, preset, data, last, manifest):
     elif preset!='default':
         src=last if preset=='last' else named(data,preset)
         if preset!='last' and not src.exists():
-            src=BUILTINS/src.name
+            from ..extensions import get_registry
+            for d in [BUILTINS, *get_registry().preset_dirs]:
+                cand = d / src.name
+                if cand.exists():
+                    src = cand
+                    break
         sources.append(json.loads(src.read_text(encoding='utf-8-sig')))
     if cfg is not None:
         sources.append(cfg)
@@ -122,7 +127,9 @@ def config(defaults, cfg, preset, data, last, manifest):
 def presets(args, resolve, data):
     action=args['action']
     if action=='list':
-        return {'presets':['default','last',modes.PRESET]+sorted({p.stem[2:] for root in (BUILTINS,data/'presets') for p in root.glob('p_*.json')})}
+        from ..extensions import get_registry
+        roots = (BUILTINS, data/'presets', *get_registry().preset_dirs)
+        return {'presets':['default','last',modes.PRESET]+sorted({p.stem[2:] for root in roots if root.is_dir() for p in root.glob('p_*.json')})}
     name=args.get('name')
     if action=='show':
         return resolve(args.get('config'),name)

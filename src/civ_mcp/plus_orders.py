@@ -492,7 +492,14 @@ class UnitOrders:
             ticket=secrets.token_hex(16)
         elif mode in ('execute','receipt') and set(body)==({'mode','ticket','confirm'} if mode=='execute' else {'mode','ticket'}):
             ticket=body['ticket']
-            if not isinstance(ticket,str) or ticket not in self.records: raise ValueError('Unknown or expired ticket')
+            if not isinstance(ticket,str): raise ValueError('Unknown or expired ticket')
+            if ticket not in self.records:
+                if mode=='receipt':
+                    from . import runtime_state
+                    persisted = runtime_state.load_receipt('unit_order', ticket)
+                    if persisted is not None:
+                        return persisted
+                raise ValueError('Unknown or expired ticket')
             rec=self.records[ticket];order=rec['order']
             if mode=='receipt':return rec['result']
             if body.get('confirm') is not True:raise ValueError('confirm=true required')
@@ -504,7 +511,10 @@ class UnitOrders:
         result=dict(ticket=ticket,order=order,ok=False,status='PREVIEW_FAILED' if mode=='preview' else 'OUTCOME_UNKNOWN')
         try:
             async with conn.exclusive():
-                await conn.refresh_lua_states()
+                try:
+                    await conn.refresh_lua_states(max_age=2.5)
+                except TypeError:
+                    await conn.refresh_lua_states()
                 indexes=[i for i,n in conn.lua_states.items() if n=='InGame']
                 cores=[i for i,n in conn.lua_states.items() if n=='GameCore_Tuner']
                 if len(indexes)!=1 or len(cores)!=1:
@@ -530,6 +540,8 @@ class UnitOrders:
                             out['hint']='Combat units cannot sleep in Civ6; use fortify, alert, or skip instead.'
                         elif order['action']=='activate' and reason=='cannot_activate':
                             out['hint']='Check get_heroes() or get_gp_advisor(unit_id=...) for required district/tile.'
+                        elif order['action'] in ('move','march') and reason=='NOT_AT_WAR':
+                            out['hint']='Blocked by a non-hostile foreign/neutral unit or city on the target tile (not an attack). Pick another open plot via get_unit_reach().'
                         return out
                     result.update(ok=True,status='PREVIEW',before=snap['data'],expires_in=180)
                     if order['action'] in ATTACKS and (
@@ -622,10 +634,23 @@ class UnitOrders:
                     elif 'error' not in result:
                         result.update(status='OUTCOME_UNKNOWN',reason='WORLD_OR_TURN_CHANGED_AFTER_REQUEST')
                 result['ok']=result['status'] not in ('UNIT_GONE','OUTCOME_UNKNOWN','UNCONFIRMED')
+                if action in ATTACKS and result['status']=='UNCONFIRMED' and (
+                    before.get('ready') is False or before.get('queued') not in (None,-1)
+                ):
+                    result['diagnostic']=(
+                        'UNIT_NOT_READY_OR_FORTIFIED: unit was fortified/sentry or had a queued posture before attack; '
+                        'check get_movable_units() and explicitly clear posture before retrying (zero auto-agency).'
+                    )
                 if result.get('effect')=='UNCONFIRMED' or not result['ok']:
                     result['next']='Verify the receipt and current visible state. Do not resend.'
         except Exception as exc:
             result.update(error=str(exc)[:350],status='OUTCOME_UNKNOWN' if mode=='execute' else 'PREVIEW_FAILED')
         finally:
-            if mode=='execute': rec['result']=result
+            if mode=='execute':
+                rec['result']=result
+                try:
+                    from . import runtime_state
+                    runtime_state.save_receipt('unit_order', ticket, result)
+                except Exception:
+                    pass
         return result

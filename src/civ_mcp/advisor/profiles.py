@@ -478,11 +478,18 @@ _PROFILES: dict[
 }
 
 
+def all_profiles() -> dict[tuple[str, str], tuple[tuple[str, ...], str, str, str]]:
+    from ..extensions import get_registry
+
+    extra = get_registry().extra_profiles
+    return {**_PROFILES, **extra} if extra else _PROFILES
+
+
 def profile(civilization: str, leader: str) -> dict:
     """返回完整 Type 对应的开局倾向；未知或不匹配组合安全降级。"""
     entry = None
     if isinstance(civilization, str) and isinstance(leader, str):
-        entry = _PROFILES.get((civilization, leader))
+        entry = all_profiles().get((civilization, leader))
     if entry is None:
         return {
             "matched": False,
