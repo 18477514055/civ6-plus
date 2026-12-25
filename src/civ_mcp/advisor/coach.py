@@ -69,7 +69,12 @@ def match_guides(
     if leader:
         l_pool = [c for c in pool if leader in (c.get('signals') or [])]
         if l_pool:
-            pool = l_pool + [c for c in pool if c not in l_pool][:120]
+            strat_rest = [c for c in pool if c not in l_pool and c.get('tier', 'strategy') == 'strategy']
+            pool = l_pool + strat_rest[:240]
+    elif len(pool) > 1000:
+        strat_only = [c for c in pool if c.get('tier', 'strategy') == 'strategy']
+        if strat_only:
+            pool = strat_only
 
     backend = 'keyword'
     raw_results: list[dict[str, Any]] = []

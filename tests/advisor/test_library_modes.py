@@ -19,7 +19,7 @@ def search(q,**kw):return service.dispatch('advisor_search',dict(query=q,**kw),N
 def test_integrity():
     from civ_mcp.server import mcp
     available={t.name for t in asyncio.run(mcp.list_tools())} | set(service._LEGACY_DISPATCH)
-    assert len(lib.SOURCES)>=326 and len(lib.LIBRARY)==len(lib.LOOKUP)>=527
+    assert len(lib.SOURCES)>=1500 and len(lib.LIBRARY)==len(lib.LOOKUP)>=3500
     for field in ['title','advice']:
         assert not [k for k,n in Counter(c[field] for c in lib.LIBRARY).items() if n>1]
     for c in lib.LIBRARY:
@@ -52,7 +52,9 @@ def test_exact_and_modes(monkeypatch):
     r=search('攻城塔',mode='cloud');assert 'private marker' not in str(r) and r['warnings']
     assert 'war-siege-tower-old' not in args[-1] and 'war-siege-tower-gs' in args[-1]
     search('攻城塔',mode='cloud',ruleset='all');assert 'war-siege-tower-old' in args[-1]
-    search('秦始皇',leader='LEADER_QIN_ALT',mode='cloud');assert args[-1]=={'la-china-qin-unifier-barbarian-conversion'}
+    search('秦始皇',leader='LEADER_QIN_ALT',mode='cloud')
+    assert 'la-china-qin-unifier-barbarian-conversion' in args[-1]
+    assert all('LEADER_QIN_ALT' in lib.LOOKUP[cid]['signals'] for cid in args[-1])
 
 
 def test_incremental_cloud_and_no_query_cache(monkeypatch):
@@ -82,3 +84,18 @@ def test_stdio_native_failure_disables_only_local(monkeypatch):
     monkeypatch.setattr(neural,'_ready',lambda:True)
     assert not neural.status(lib.LIBRARY)['available']
     assert search('工业区',mode='keyword')['backend']=='keyword'
+
+
+def test_large_library_scale_and_tiering():
+    assert cloud.r.MAX_CARDS >= len(lib.LIBRARY) >= 3500
+    assert lib.STATS['tier_counts']['strategy'] >= 2000
+    assert lib.STATS['tier_counts']['reference'] >= 1000
+    # Broad query stays led by strategy tier
+    broad = search('siege', mode='keyword', limit=5)
+    assert broad['results'][0]['id'] == 'military-siege'
+    # Exact encyclopedia query hits the reference tech card
+    tech = search('Siege Tactics 尤里卡', mode='keyword', limit=5)
+    assert any('Siege Tactics' in c['title'] for c in tech['results'][:3])
+    # Updated GS air base capacity card reflects GS=4
+    air = search('war-air-bases-capacity')
+    assert air['mode'] == 'exact' and '4' in air['results'][0]['title']

@@ -68,7 +68,7 @@ ENV_RERANK_MODEL = "CIV6PLUS_RERANK_MODEL"
 ENV_RERANK_DISABLE = ("CIV6PLUS_RERANK_DISABLE", "CIV6PLUS_DISABLE_RERANK")
 
 # 输入上限（严格校验，超出即 ValueError/TypeError）
-MAX_CARDS = 2000
+MAX_CARDS = 10000
 MAX_LIMIT = 50
 MAX_QUERY_CHARS = 1000
 MAX_CARD_CHARS = 4000
@@ -109,7 +109,10 @@ _RERANK_OFF_WORDS = frozenset(
     {"", "off", "none", "0", "false", "no", "disabled", "disable", "-"}
 )
 _TRUE_WORDS = frozenset({"1", "true", "yes", "on"})
-_VECTOR_CACHE_CAPACITY = 4096
+_VECTOR_CACHE_CAPACITY = 8192
+_TERMS_CACHE_CAPACITY = 12000
+_REFERENCE_TIER_FACTOR = 0.80
+_HAS_SUMPROD = hasattr(math, "sumprod")
 
 
 class _RemoteError(Exception):
@@ -211,19 +214,47 @@ _ALIASES = {
 }
 
 
+_TERMS_LOCK = threading.Lock()
+_TERMS_CACHE: OrderedDict[tuple[str, str, str, str, str, str], dict[str, float]] = OrderedDict()
+
+
 def _card_terms(card: dict) -> dict[str, float]:
-    """按字段权重累加一张卡的加权词频。"""
+    """按字段权重累加一张卡的加权词频（带线程安全进程内 LRU 缓存）。"""
+    cid = str(card.get("id") or "")
+    title = _as_text(card.get("title"))
+    topic = _as_text(card.get("topic"))
+    signals = _signals_text(card.get("signals"))
+    advice = _as_text(card.get("advice"))
+    stop = _as_text(card.get("stop"))
+    key = (cid, title, topic, signals, advice, stop)
+    with _TERMS_LOCK:
+        cached = _TERMS_CACHE.get(key)
+        if cached is not None:
+            _TERMS_CACHE.move_to_end(key)
+            return cached
+
     tf: dict[str, float] = {}
-    for field, weight in _FIELD_WEIGHTS:
-        raw = card.get(field)
-        text = _signals_text(raw) if field == "signals" else _as_text(raw)
-        if not text:
+    for field_text, weight in (
+        (title, 3.0),
+        (topic, 2.5),
+        (signals, 3.0),
+        (advice, 1.0),
+        (stop, 0.8),
+    ):
+        if not field_text:
             continue
-        for term, weight_in_text in _text_terms(text).items():
+        for term, weight_in_text in _text_terms(field_text).items():
             tf[term] = tf.get(term, 0.0) + weight_in_text * weight
-    aliases = _ALIASES.get(str(card.get('id')), '')
-    for term, weight in _text_terms(aliases).items():
-        tf[term] = tf.get(term, 0.0) + 5.0 * weight
+    aliases = _ALIASES.get(cid, "")
+    if aliases:
+        for term, weight in _text_terms(aliases).items():
+            tf[term] = tf.get(term, 0.0) + 12.0 * weight
+
+    with _TERMS_LOCK:
+        _TERMS_CACHE[key] = tf
+        _TERMS_CACHE.move_to_end(key)
+        while len(_TERMS_CACHE) > _TERMS_CACHE_CAPACITY:
+            _TERMS_CACHE.popitem(last=False)
     return tf
 
 
@@ -591,13 +622,18 @@ def _request_rerank(
 
 
 def _cosine(a: tuple[float, ...], b: tuple[float, ...]) -> float:
-    dot = 0.0
-    norm_a = 0.0
-    norm_b = 0.0
-    for x, y in zip(a, b):
-        dot += x * y
-        norm_a += x * x
-        norm_b += y * y
+    if _HAS_SUMPROD:
+        dot = math.sumprod(a, b)
+        norm_a = math.sumprod(a, a)
+        norm_b = math.sumprod(b, b)
+    else:
+        dot = 0.0
+        norm_a = 0.0
+        norm_b = 0.0
+        for x, y in zip(a, b):
+            dot += x * y
+            norm_a += x * x
+            norm_b += y * y
     denom = math.sqrt(norm_a) * math.sqrt(norm_b)
     if not math.isfinite(denom) or denom <= 0.0:
         return 0.0
@@ -767,7 +803,19 @@ def search(
 
     card_terms = [_card_terms(card) for card in cards]
     keywords = re.sub(r'什么时候|要不要|该不该|如何|怎么|是不是|是否应该', ' ', trimmed).strip()
-    local_scores = _local_scores(card_terms, keywords or trimmed)
+    effective_query = keywords or trimmed
+    q_term_count = len(_text_terms(effective_query))
+    raw_local_scores = _local_scores(card_terms, effective_query)
+    # Tier balance: multi-term high-precision lookup hits keep full reference score,
+    # while broad / single-term queries favor strategy cards over catalog reference rows.
+    local_scores = [
+        (
+            sc * _REFERENCE_TIER_FACTOR
+            if cards[i].get("tier") == "reference" and (q_term_count < 2 or sc < 0.75)
+            else sc
+        )
+        for i, sc in enumerate(raw_local_scores)
+    ]
     local_order = sorted(range(len(cards)), key=lambda i: (-local_scores[i], i))
     local_results = [
         _with_score(cards[i], local_scores[i])

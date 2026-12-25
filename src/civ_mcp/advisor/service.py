@@ -44,7 +44,7 @@ TOOLS = [
     tool('advisor_profile', '传文明和领袖 Type 离线查询差异打法；只给一个时匹配候选，留空则读本局传承。模组特性以本局为准。', {
         'civilization': {'type': 'string', 'pattern': '^CIVILIZATION_[a-zA-Z0-9_]{1,128}$'},
         'leader': {'type': 'string', 'pattern': '^LEADER_[a-zA-Z0-9_]{1,128}$'}}),
-    tool('advisor_turn', '状态驱动总教练（合并原实地复核）：读取当前局势、7步回合最优执行顺序、优先事项、跨回合复查与到期计划，并自动联动 527+ 攻略库给出 1–2 条匹配要点。可选 review 参数做手填专项复核。严格零代操。', {**_PRIOR,'since':_ID,'review':{'type':'object'}}),
+    tool('advisor_turn', '状态驱动总教练（合并原实地复核）：读取当前局势、7步回合最优执行顺序、优先事项、跨回合复查与到期计划，并自动联动 3,600+ 攻略库给出 1–2 条匹配要点。可选 review 参数做手填专项复核。严格零代操。', {**_PRIOR,'since':_ID,'review':{'type':'object'}}),
     tool('advisor_victory', '六条胜利方向比较、已遇对手威胁及不适用原因。权重不是胜率。', _PRIOR),
     tool('advisor_districts', '最多六个本地城市/区域请求，联合比较可见落点、占地和保留格。当前引擎收益与未来估算分列；detail=true 展开候选。', {
         'requests': _items({'city_id': _ID, 'district_type': {'type': 'string', 'pattern': '^DISTRICT_[a-zA-Z0-9_]{1,120}$'}}, 6, 1),

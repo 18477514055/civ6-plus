@@ -24,7 +24,7 @@ civ6 plus is an independent, modified distribution — not an official Firaxis o
 
 - **One process, one registration.** The original 150 tools and the advisor system run behind one stdio server. No external loopback HTTP service is needed.
 - **Player-perspective advisors.** 17 advisor tools cover the turn loop, six victory routes, cities, districts, expansion, fronts, campaigns, wonders, religion, plans, royal-society contributions, great people, production switches and field reviews.
-- **A strategy library of 527 cards.** 68 original core cards plus 459 sourced guide cards, compiled from public guides, wikis and community discussions. Sources are listed in [docs/sources.csv](docs/sources.csv). Built-in opening profiles cover the 50 official Gathering Storm civilizations and their 75 leader combinations.
+- **A tiered strategy & encyclopedia library of 3,636 cards.** 68 original core cards plus 3,568 sourced guide & reference cards (2,507 strategy-tier decision/mechanic cards + 1,129 reference-tier encyclopedia lookup cards for techs/eurekas, civics/inspirations, policies, units, promotions, governors, projects, resources, wonders and great people), compiled from public guides, wikis and community discussions. Sources are listed in [docs/sources.csv](docs/sources.csv). Built-in opening profiles cover the 50 official Gathering Storm civilizations and their 75 leader combinations.
 - **Three retrieval modes.** `keyword` works fully offline. `local` uses ONNX embedding and reranking models you choose to download. `cloud` calls an OpenAI-compatible embeddings and rerank endpoint you configure. Both semantic modes fall back to keyword search with an explicit warning.
 - **Player / omniscient perspectives, independent of the game's developer switch.** Normal play reports only what the player can see. An explicit, single-player `omniscient` perspective is available for observation and review. See below.
 - **Safer execution model.** Preview, explicit confirmation and idempotent receipts for state-changing actions; player-session checks around turn advancement; no automatic retry after an unknown outcome.
@@ -100,7 +100,7 @@ Run these commands from the project root. `settings` only changes preferences fo
 
 | Tool | Input and purpose |
 |---|---|
-| `advisor_status`, `advisor_search` | Inspect preferences, index state and 12 topics. 68 core cards + 459 sourced guide cards. Try “when should I attack a neighbour”, “industrial zone adjacency” or a card ID. |
+| `advisor_status`, `advisor_search` | Inspect preferences, index state and 12 topics. 68 core cards + 3,568 sourced guide & reference cards (tiered strategy + encyclopedia lookup). Try “when should I attack a neighbour”, “industrial zone adjacency”, “Siege Tactics eureka” or a card ID. |
 | `advisor_profile` | Look up civilization/leader Types offline, or read the current game's heritage when omitted. Built-in coverage: 50 official civilizations and 75 leader combinations. Unknown pairs receive generic advice. |
 | `advisor_turn`, `advisor_victory` | Read the currently visible situation and rank agenda items by risk, payoff window and task deadlines. Six-route opportunity ranking with evidence, alternatives and rival warnings. `prior` records an existing route, it is not a forced choice. `advisor_turn(since=...)` compares snapshots from the same branch. |
 | `advisor_plan` | Local SQLite strategic tasks and history, isolated by `boot` and turn, versioned, with completion evidence. Nothing is read or written without a game identity. |
@@ -139,7 +139,7 @@ A fresh environment starts in `keyword` mode. Cloud credentials are read from th
 
 Building the cloud index sends the built-in guide-card texts to the configured endpoint. **Once `cloud` is the selected mode, natural-language searches that omit `mode` also go online**, sending the query and candidate card texts. Never put private information in a query. Advisors never send game state, logs, plans or saves to the retrieval model automatically. `advisor_status` checks configuration and index state offline; success is confirmed by `backend=cloud` and `reranked>0` in the search result. Settings and cloud caches live under `<sys.prefix>/share/civ6-plus/` by default; the cache keeps only card content hashes and vectors, not queries. Set `CIV6PLUS_SETTINGS` to choose another settings file. Optional local models and indexes live in `models/` under the same directory (override with `CIV6PLUS_MODEL_DIR`) and are never bundled. If you only use keyword or cloud retrieval you may move `models/` away after stopping the server.
 
-Looking up a full card ID is always local. `ruleset="GS"` (default) excludes cards that apply only to older rulesets; `ruleset="all"` includes them for comparison. `sources_only=true` searches only sourced guide cards; `leader="LEADER_QIN_ALT"` restricts results to that leader variant. `advisor_profile` returns `guides`; `advisor_turn` returns `leader_guides` and a general `guide_query` for each entry, to be passed to search only if needed. The [source index](docs/sources.csv) lists 326 unique URLs with language and cited card IDs; these are not 326 independently verified long-form guides. Material includes wikis, official descriptions, community guides, play reports and translations. Source counts do not equal independent verification. Trust the current game panels and receipts.
+Looking up a full card ID is always local. `ruleset="GS"` (default) excludes cards that apply only to older rulesets; `ruleset="all"` includes them for comparison. `sources_only=true` searches only sourced guide cards; `leader="LEADER_QIN_ALT"` restricts results to that leader variant. `advisor_profile` returns `guides`; `advisor_turn` returns `leader_guides` and a general `guide_query` for each entry, to be passed to search only if needed. The [source index](docs/sources.csv) lists 1,573 unique URLs with language and cited card IDs; these are not 1,573 independently verified long-form guides. Material includes wikis, official descriptions, community guides, play reports and translations. Source counts do not equal independent verification. Trust the current game panels and receipts.
 
 ## Engineering and privacy
 
@@ -168,7 +168,7 @@ MIT. Copyright (c) 2026 Liam Wilkinson; additions Copyright (c) 2026 陈黛华 a
 
 - **四组清晰标签，取消运行时 `perspective` 硬死锁。** 移除 `ai_play_mode` 与运行时视角硬拦截，权限隔离彻底交由客户端工具门控按组按需加载；保留唯一物理开关 `civ6_game_mode`；`lab_*` 解除必须 T1 开 `lab=true` 局的限制，任意本地单人局 `confirm=true` 即可用并自动写 `lab_audit/` 留痕。
 - **顾问系统双轨高内聚重做（16 工具，零手抄必填）。** 5 个碎片离线表合并进 `advisor_city`（奇观/转产/皇家学会）、`advisor_front`（战术微操顺序+攻城算术）与 `advisor_turn`（7 步 Playbook+实地复核）；新增 4 大新手高频实战顾问（`advisor_policies`、`advisor_research`、`advisor_builders`、`advisor_diplomacy`）；`advisor_great_person` 与 `advisor_religion` 补齐专属 Lua 5.1 实时探针（手填永远优先，离线自动降级纯计算）。
-- **事件流一步到位全推 + 527+ 攻略库云端主动联动。** `end_turn` 仅针对引擎回合事件流在 6 秒硬预算内一步到位推送对应顾问建议，非事件态严格留给主动拉取；顾问主动联动走 `cloud` 向量检索，断网直退 `keyword` 绝不自动加载重型本地 ONNX。
+- **事件流一步到位全推 + 3,636 卡分级攻略库云端主动联动。** `end_turn` 仅针对引擎回合事件流在 6 秒硬预算内一步到位推送对应顾问建议，非事件态严格留给主动拉取；顾问主动联动走 `cloud` 向量检索，断网直退 `keyword` 绝不自动加载重型本地 ONNX。
 
 ## 2.1.0 新增与改进
 
@@ -182,7 +182,7 @@ MIT. Copyright (c) 2026 Liam Wilkinson; additions Copyright (c) 2026 陈黛华 a
 
 - **一个进程、一次注册。** 原有 150 项工具与顾问系统合并在一个 stdio 服务后面，不再需要外部回环 HTTP 服务。
 - **玩家视角顾问。** 17 项顾问工具覆盖回合循环、六条胜利路线、城市、区域、扩张、战线、战役、奇观、宗教、计划、皇家学会献工、伟人、临时转产与实地复查。
-- **527 张攻略卡。** 68 张原创核心卡 + 459 张带来源的攻略卡，内容整理自公开攻略、百科与社区讨论，来源见 [docs/sources.csv](docs/sources.csv)。内置开局画像覆盖 GS 官方 50 个文明、75 组领袖组合。
+- **3,636 张分层攻略与百科卡。** 68 张原创核心卡 + 3,568 张带来源攻略/速查卡（策略决策层 2,507 张 + 百科查表层 1,129 张，覆盖全科技与尤里卡、全市政与鼓舞、政策卡、兵种与晋升、总督晋升、区域项目、资源、奇观与伟人），内容整理自公开攻略、百科与社区讨论，来源见 [docs/sources.csv](docs/sources.csv)。内置开局画像覆盖 GS 官方 50 个文明、75 组领袖组合。
 - **三档检索。** `keyword` 完全离线；`local` 使用由你主动下载的 ONNX 向量与重排模型；`cloud` 调用你配置的 OpenAI 兼容向量与重排接口。两种语义检索失败都会明确警告并只退回关键词。
 - **玩家 / 全知视角与游戏开发者开关相互独立。** 正常游玩只报告玩家可见信息；单人观察和复盘另有显式的 `omniscient` 入口。详见下文。
 - **更安全的执行模型。** 状态变更操作支持预览、显式确认与幂等回执；推进回合前后核对玩家身份与会话；结果未知时不自动重试。
@@ -258,7 +258,7 @@ uv pip install --python .venv/Scripts/python.exe .
 
 | 工具 | 输入和用途 |
 |---|---|
-| `advisor_status`、`advisor_search` | 检查偏好、索引状态与 12 个主题。68 张核心卡 + 459 张带来源的攻略卡。例：“什么时候该打邻居”“工业区相邻”或卡片 ID。 |
+| `advisor_status`、`advisor_search` | 检查偏好、索引状态与 12 个主题。68 张核心卡 + 3,568 张带来源的策略与百科卡（分级检索）。例：“什么时候该打邻居”“工业区相邻”“Writing 尤里卡”或卡片 ID。 |
 | `advisor_profile` | 用文明/领袖 Type 离线查询，或留空读取本局传承。内置 50 个官方文明、75 组官方领袖，未知组合给通用建议。 |
 | `advisor_turn`、`advisor_victory` | 读取当前可见局势，按风险、收益窗口与任务期限列议程，给出六条路线的机会排序、证据、替补和对手预警。`prior` 表示原路线，不是强迫选线。`advisor_turn(since=...)` 对比同分支的玩家简报。 |
 | `advisor_plan` | 本机 SQLite 战略任务与历史，按 `boot` 和回合隔离，带版本号与完成证据。没有对局标识时不读写。 |
@@ -297,7 +297,7 @@ uv pip install --python .venv/Scripts/python.exe '.[neural]'
 
 云端建库会把内置攻略文本发送到你配置的接口。**默认选 `cloud` 后，省略 `mode` 的自然语言搜索也会联网**，发送搜索词与候选卡文本，请勿在查询中夹带私人信息。顾问不会自动把局势、日志、计划或存档交给检索模型。`advisor_status` 离线检查配置与索引，实际成功以 `backend=cloud` 和 `reranked>0` 为准。设置与云端缓存默认在 `<sys.prefix>/share/civ6-plus/`；缓存只保存卡片内容哈希与向量，不保存问题。可用 `CIV6PLUS_SETTINGS` 单独指定设置文件。可选本机模型与索引位于同目录的 `models/`（可用 `CIV6PLUS_MODEL_DIR` 改位置），不随包分发。只用关键词或云端时，可以在停止服务后移走 `models/`。
 
-用完整 ID 精确读取永远不联网。`ruleset="GS"`（默认）排除只适用于旧规则的卡，`ruleset="all"` 可用于对照历史规则。`sources_only=true` 只查带引文的攻略卡；`leader="LEADER_QIN_ALT"` 只查指定领袖版本。`advisor_profile` 返回 `guides`，`advisor_turn` 给出 `leader_guides` 和每条概述的通用 `guide_query`，只在需要时交给检索工具。[来源索引](docs/sources.csv) 汇总 326 个去重 URL、语言与引用卡号；它们不是 326 篇独立验证的长攻略。资料包括百科、官方说明、社区攻略、实战记录与译文；来源数量不等于独立验证次数。以本局面板与回执为准。
+用完整 ID 精确读取永远不联网。`ruleset="GS"`（默认）排除只适用于旧规则的卡，`ruleset="all"` 可用于对照历史规则。`sources_only=true` 只查带引文的攻略卡；`leader="LEADER_QIN_ALT"` 只查指定领袖版本。`advisor_profile` 返回 `guides`，`advisor_turn` 给出 `leader_guides` 和每条概述的通用 `guide_query`，只在需要时交给检索工具。[来源索引](docs/sources.csv) 汇总 1,573 个去重 URL、语言与引用卡号；它们不是 1,573 篇独立验证的长攻略。资料包括百科、官方说明、社区攻略、实战记录与译文；来源数量不等于独立验证次数。以本局面板与回执为准。
 
 ## 工程与隐私
 

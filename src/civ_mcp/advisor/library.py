@@ -32,6 +32,8 @@ def read_pack(path):
             card[field]=list(dict.fromkeys(values))
         card['sources']=[{k:sources[r][k] for k in ('title','url','lang')} for r in card.pop('refs')]
         card['pack']=path.stem
+        tier=raw.get('tier','strategy')
+        card['tier']=tier if tier in ('strategy','reference') else 'strategy'
         yield card
 
 
@@ -51,7 +53,8 @@ LOOKUP={c['id']:c for c in LIBRARY}
 SOURCES={s['url']:s for c in LIBRARY for s in c.get('sources',())}
 STATS={'core_cards':len(CARDS),'guide_cards':len(LIBRARY)-len(CARDS),'unique_urls':len(SOURCES),
        'domains':len({urlsplit(u).hostname for u in SOURCES}),'languages':dict(Counter(s['lang'] for s in SOURCES.values())),
-       'topic_counts':dict(Counter(c['topic'] for c in LIBRARY))}
+       'topic_counts':dict(Counter(c['topic'] for c in LIBRARY)),
+       'tier_counts':dict(Counter(c.get('tier','strategy') for c in LIBRARY))}
 
 
 def related(kit):

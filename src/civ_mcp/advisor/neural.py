@@ -142,7 +142,7 @@ def build(cards):
     return dict(indexed=current,computed=len(todo),seconds=round(time.perf_counter()-start,2))
 
 
-@lru_cache(maxsize=2048)
+@lru_cache(maxsize=8192)
 def _terms(identifier,title,topic,signals,advice,stop):
     return lex._card_terms(dict(id=identifier,title=title,topic=topic,signals=signals,advice=advice,stop=stop))
 
@@ -161,7 +161,7 @@ def search(cards, query, limit):
             sparse=lex._local_scores(tokens,query)
             ranking=lambda scores:sorted(range(len(cards)),key=lambda i:-float(scores[i]))
             semantic=ranking(dense);keywords=ranking(sparse)
-            size=min(len(cards),max(12,limit*3))
+            size=min(len(cards),max(16,limit*4) if len(cards)>1000 else max(12,limit*3))
             fusion=[0.0]*len(cards)
             for order,values in [(semantic,dense),(keywords,sparse)]:
                 for rank,i in enumerate(order):
