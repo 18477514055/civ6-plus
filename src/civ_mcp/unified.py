@@ -87,7 +87,8 @@ class Civ6Plus(FastMCP):
             return self.error(f'Invalid {name} arguments at {err.json_path}: {err.validator}')
         if plus._start_lock.locked() and name not in {
             'start_standard_game','get_session_state','civ6_status','civ6_log_tail','play_action_catalog',
-            'unit_order_catalog','advisor_search','advisor_status','civ6_options','ai_play_mode'}:
+            'unit_order_catalog','advisor_search','advisor_status','civ6_options','ai_play_mode'} and not (
+                name=='civ6_start_game' and 'ticket' in arguments):
             return self.error('STARTING: wait for the current launch ticket before issuing orders.')
         if name.startswith('advisor_') or name in {'ai_play_mode','get_omniscient_map'}:
             try:
@@ -99,7 +100,7 @@ class Civ6Plus(FastMCP):
             except Exception as exc:
                 return self.error(str(exc) if isinstance(exc,ValueError) else f'{name}: {type(exc).__name__}')
         request={'id':1,'method':'tools/call','params':{'name':name,'arguments':arguments}}
-        if name.startswith('civ6_') or name=='start_standard_game' or name in {'lab_apply','lab_advance'}:
+        if (name.startswith('civ6_') and not (name=='civ6_start_game' and 'ticket' in arguments)) or name=='start_standard_game' or name in {'lab_apply','lab_advance'}:
             if self.exclusive.locked():
                 return self.error('BUSY: previous management operation still in progress; do not replay.')
             async with self.exclusive:

@@ -185,6 +185,7 @@ lab_apply
 lab_catalog
 lab_prepare
 lab_receipt
+lab_scenario
 levy_military
 lookup_game_type
 manage_city_tile
@@ -253,7 +254,7 @@ def test_topic_constant_covers_exactly_the_twelve_topics() -> None:
 
 def test_tool_allowlist_matches_registry() -> None:
     assert len(COMMUNITY_TOOLS) == len(COMMUNITY_TOOL_NAMES) == 77
-    assert len(PLUS_TOOLS) == len(PLUS_TOOL_NAMES) == 73
+    assert len(PLUS_TOOLS) == len(PLUS_TOOL_NAMES) == 74
     assert not (COMMUNITY_TOOLS & PLUS_TOOLS)
     assert all(re.fullmatch(r"[a-z][a-z0-9_]*", name) for name in ALLOWED_TOOLS)
 

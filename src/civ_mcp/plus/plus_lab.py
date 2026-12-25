@@ -4,6 +4,7 @@ import re
 import secrets
 import time
 from .plus_api import save_json, tool
+from . import plus_lab_ext as ext
 
 # Gameplay API references: Sparrow, Advanced Cheat Menu (Light) 1528155583,
 # Cheat_Menu_Panel_Script.lua:49–112,141–210. All targets belong to local player.
@@ -43,18 +44,25 @@ UNITS={'heal','movement','restore_moves','experience'}
 KEYS={'technology':'TECH_', 'civic':'CIVIC_', 'resource':'RESOURCE_', 'spawn':'UNIT_'}
 RUN={'type':'string','pattern':'^GC_PLUS_[0-9a-f]{24}$'}
 INT={'type':'integer','minimum':0,'maximum':2147483647}
+ALL_OPS=list(OPS)+list(ext.EXT_SPECS)
 STEP={'type':'object','additionalProperties':False,'required':['action'],'properties':{
-    'action':{'type':'string','enum':list(OPS)}, 'amount':{'type':'integer','minimum':1,'maximum':100000},
-    'city_id':INT, 'unit_id':INT, 'key':{'type':'string'},'x':INT,'y':INT}}
+    'action':{'type':'string','enum':ALL_OPS}, 'amount':{'type':'integer','minimum':-200,'maximum':1000000},
+    'city_id':INT, 'unit_id':INT, 'player_id':{'type':'integer','minimum':0,'maximum':63},
+    'key':{'type':'string'},'x':INT,'y':INT,'pillaged':{'type':'boolean'},
+    'beliefs':{'type':'array','items':{'type':'string'},'maxItems':6}}}
 TOOLS=[
-    tool('lab_catalog','列出单人测试可用动作、参数和上限；离线可查。'),
-    tool('lab_prepare','只预览并生成一次性计划，不发放。1–20 步；使用本局完整城市/单位 ID，key 用游戏内部 Type。',
-         {'run':RUN,'steps':{'type':'array','items':STEP,'minItems':1,'maxItems':20}},['run','steps']),
+    tool('lab_catalog','列出单人测试可用动作（含整时代解锁、建城/区域/建筑/奇观、开全图、外交/宗教、敌我刷兵/伟人/英雄）、参数和上限；离线可查。'),
+    tool('lab_prepare','只预览并生成一次性计划，不发放。1–60 步；使用本局完整城市/单位 ID，key 用游戏内部 Type。',
+         {'run':RUN,'steps':{'type':'array','items':STEP,'minItems':1,'maxItems':60}},['run','steps']),
     tool('lab_apply','在同一单人测试局、同一回合执行已预览计划；非事务，逐步回读，失败中止，绝不重发。',
          {'run':RUN,'plan_id':{'type':'string'},'confirm':{'type':'boolean'}},['run','plan_id','confirm']),
     tool('lab_receipt','查询本地计划、执行回执或未确认状态；不连接游戏。',{'plan_id':{'type':'string'}},['plan_id']),
     tool('lab_advance','测试快进：只推进已经可以自然结束的回合，最多 10 次，遇阻即停；不代选、不清窗。',
          {'run':RUN,'turn':INT,'count':{'type':'integer','minimum':1,'maximum':10},'confirm':{'type':'boolean'}},['run','turn','count','confirm']),
+    tool('lab_scenario','单人测试局一键场景套餐：mode=list 离线列出内置验收场景；mode=prepare 传入 run、scenario 与可选 params 生成标准 lab_prepare 计划，再由 lab_apply(confirm=true) 执行。',
+         {'mode':{'type':'string','enum':['list','prepare'],'default':'list'},
+          'run':RUN,'scenario':{'type':'string','enum':list(ext.SCENARIOS)},
+          'params':{'type':'object'}},[]),
     tool('resume_test_run','只读核验已打开的独立测试局，恢复回执与未决事项；不启动、不加载、不写入存档。',
          {'run':RUN,'turn':INT},['run']),
 ]
@@ -71,9 +79,14 @@ def params(op):
 
 
 def validate(step):
-    if not isinstance(step,dict) or step.get('action') not in OPS:
+    if not isinstance(step,dict):
         raise ValueError('未知测试步骤')
-    op=step['action']
+    op=step.get('action')
+    if op in ext.EXT_SPECS:
+        ext.validate_ext(step)
+        return
+    if op not in OPS:
+        raise ValueError('未知测试步骤')
     if set(step)!=params(op):
         raise ValueError(op+' 需要且仅接受 '+str(sorted(params(op))))
     if op in KEYS and not re.fullmatch(KEYS[op]+'[A-Za-z0-9_]{1,100}',step['key']):
@@ -89,6 +102,8 @@ def script(step, turn):
     if type(turn) is not int or turn<0:
         raise ValueError('invalid turn')
     op=step['action']
+    if op in ext.EXT_SPECS:
+        return ext.build_ext_script(step, turn)
     setup,read,apply,limit=OPS[op]
     target=''
     if op in CITIES|UNITS:
@@ -110,6 +125,8 @@ print("AFTER|"..tostring(observe()))'''
 
 def classify(step, lines):
     op=step['action']
+    if op in ext.EXT_SPECS:
+        return ext.classify_ext(step, lines)
     def value(tag):
         hits=[s[len(tag):] for s in lines if s.startswith(tag)]
         if len(hits)!=1 or hits[0]=='nil': raise ValueError('incomplete '+tag)
@@ -175,8 +192,23 @@ UI.RequestAction(ActionTypes.ACTION_ENDTURN)''',run=run)
 
 def dispatch(name,args,api):
     if name=='lab_catalog':
-        return {'actions':{k:{'required':sorted(params(k)), 'max_amount':v[3] or None,'key_prefix':KEYS.get(k)} for k,v in OPS.items()},
+        base_actions={k:{'required':sorted(params(k)), 'max_amount':v[3] or None,'key_prefix':KEYS.get(k)} for k,v in OPS.items()}
+        ext_actions={k:{'required':sorted(v['required']), 'optional':sorted(v['optional']),
+                        'amount_range':list(v['amount_range']) if 'amount_range' in v else None,
+                        'key_pattern':v.get('key_re'), 'description':v['description']}
+                     for k,v in ext.EXT_SPECS.items()}
+        return {'actions':{**base_actions, **ext_actions}, 'scenarios':ext.SCENARIOS,
+                'max_steps':60,
                 'note':'仅限 lab=true 新局。不是正常解锁证据；非原子，失败不回滚。'}
+    if name=='lab_scenario':
+        mode=args.get('mode','list')
+        if mode=='list':
+            return {'scenarios':ext.SCENARIOS, 'note':'传入 mode="prepare", run, scenario, params 生成 lab_prepare 计划，再由 lab_apply(confirm=true) 执行。'}
+        if 'run' not in args or 'scenario' not in args:
+            raise ValueError('mode=prepare 需要 run 与 scenario')
+        steps=ext.expand_scenario(args['scenario'], args.get('params'))
+        plan=dispatch('lab_prepare', {'run':args['run'], 'steps':steps}, api)
+        return dict(plan, scenario=args['scenario'])
     if name=='lab_receipt':
         path=location(api,args['plan_id'])
         receipt=json.loads(path.read_text(encoding='utf8'))
@@ -193,7 +225,7 @@ def dispatch(name,args,api):
     if name=='lab_advance': return advance(api,s,args)
     if name=='lab_prepare':
         steps=args['steps']
-        if not isinstance(steps,list) or not 1<=len(steps)<=20: raise ValueError('steps: 1–20')
+        if not isinstance(steps,list) or not 1<=len(steps)<=60: raise ValueError('steps: 1–60')
         for step in steps: validate(step)
         token=secrets.token_hex(12)
         record={'plan_id':token,'status':'PREVIEW','steps':steps,'turn':s['turn'],'run':s['run'],'expires':int(time.time()+600),'results':[]}

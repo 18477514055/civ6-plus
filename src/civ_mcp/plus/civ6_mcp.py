@@ -963,7 +963,7 @@ TOOLS = [
     },
     {
         "name": "civ6_start_game",
-        "description": "启动并核验新局：仅 READY 表示已进图。省略 config 与 preset 沿用上次参数；lab 每次必须单独开启。",
+        "description": "启动并核验新局：仅 READY 表示已进图。省略 config 与 preset 沿用上次参数；lab 每次必须单独开启。推荐传 async_mode=true 获 ticket 异步轮询防超时。",
         "inputSchema": {
             "type": "object",
             "properties": {
@@ -972,6 +972,8 @@ TOOLS = [
                 "lab": {"type":"boolean", "default":False, "description":"创建独立 GC_PLUS_ 单人调试局，允许显式确认后的快速授予"},
                 "force": {"type": "boolean", "description": "仅允许结束已验明的 Plus 单人测试局"},
                 "timeout": {"type": "integer", "default": 200},
+                "async_mode": {"type": "boolean", "default": False, "description": "true=后台启动并立即返回 ticket，随后只传 ticket 轮询，避免客户端同步超时"},
+                "ticket": {"type": "string", "pattern": "^[a-f0-9]{32}$", "description": "查询 async_mode=true 返回的启动票据状态"},
             },
         },
     },
@@ -1001,8 +1003,7 @@ DISPATCH = {
     "civ6_install": lambda a: install(),
     "civ6_uninstall": lambda a: uninstall(),
     "civ6_set_start": lambda a: set_start(a['config']),
-    "civ6_start_game": lambda a: start_game(a.get('config'), a.get('force',False), a.get('timeout',200),
-                                             lab=a.get('lab',False), preset=a.get('preset')),
+    "civ6_start_game": lambda a: start_game_dispatch(a),
     "civ6_seal": lambda a: seal(),
     "civ6_launch": lambda a: launch(),
     "civ6_log_tail": lambda a: log_tail(int(a.get("lines", 40))),
@@ -1058,6 +1059,60 @@ def enabled_modes(a):
 
 _starts={}
 _start_lock=threading.Lock()
+
+
+def start_game_dispatch(a):
+    if 'ticket' in a:
+        if set(a) != {'ticket'} or not isinstance(a['ticket'], str) or a['ticket'] not in _starts:
+            raise ValueError('无此启动票据；重连后先核对 get_session_state，勿重开')
+        return _starts[a['ticket']].copy()
+    async_mode = a.get('async_mode', False)
+    if type(async_mode) is not bool:
+        raise ValueError('async_mode 须为布尔')
+    cfg = a.get('config')
+    force = a.get('force', False)
+    timeout = a.get('timeout', 200)
+    lab = a.get('lab', False)
+    preset = a.get('preset')
+    if not async_mode:
+        return start_game(cfg, force, timeout, lab=lab, preset=preset)
+    if type(lab) is not bool or type(force) is not bool or type(timeout) is not int or not 1 <= timeout <= 900:
+        raise ValueError('lab/force 须为布尔，timeout 范围 1–900 秒')
+    if not _start_lock.acquire(False):
+        raise ValueError('开局仍在进行中，未重复启动')
+    ticket = secrets.token_hex(16)
+    try:
+        merged = resolve(cfg, preset)
+        plus_mode.require_developer(_options_path())
+        modes.preflight(merged, GAME, CFG_DB)
+        boot.verify_xml(FE_XML, FE_BAK)
+        if not EXE_DX12.is_file():
+            raise FileNotFoundError(EXE_DX12)
+        if not merged.get('dryRun'):
+            API.preflight()
+            if any(merged['game'].get(k) for k in modes.MODES) and not getattr(API, 'play_ready', False):
+                raise RuntimeError('内置综合路由不可用，未开局。')
+        if _game_running() and not force:
+            raise ValueError('游戏正在运行；未操作。请先正常退出。')
+        _starts[ticket] = {
+            'ticket': ticket,
+            'phase': 'STARTING',
+            'lab': lab,
+            'next': '仅传 civ6_start_game(ticket=...) 查询，勿重复启动或重连服务',
+        }
+        def worker():
+            try:
+                r = start_game(cfg, force, timeout, lab=lab, preset=preset)
+                _starts[ticket] = dict(r, ticket=ticket, ok=r.get('phase') in ('READY', 'DRY_RUN'))
+            except Exception as exc:
+                _starts[ticket] = dict(ticket=ticket, ok=False, phase='START_ERROR', error=str(exc))
+            finally:
+                _start_lock.release()
+        threading.Thread(target=worker, name='civ6-start-async', daemon=False).start()
+        return _starts[ticket].copy()
+    except BaseException:
+        _start_lock.release()
+        raise
 
 
 def standard_start(a):
@@ -1121,7 +1176,7 @@ def reply(name, value):
     image=value.pop('_png',None) if isinstance(value,dict) else None
     failed = (isinstance(value,str) and value.startswith('FAIL:'))
     if isinstance(value,dict):
-        failed = value.get('ok') is False or (name=='civ6_start_game' and value.get('phase') not in ('READY','DRY_RUN')) or (
+        failed = value.get('ok') is False or (name=='civ6_start_game' and value.get('phase') not in ('READY','DRY_RUN','STARTING')) or (
             name in ('lab_apply','lab_advance') and value.get('status') not in ('OBSERVED','ADVANCED','GAME_OVER'))
         value=json.dumps(value,ensure_ascii=False,allow_nan=False)
     content=[{'type':'text','text':value}]
@@ -1153,7 +1208,8 @@ def handle(req: dict):
                                "isError": True}}
         try:
             if not isinstance(args, dict): raise ValueError('arguments must be an object')
-            exclusive = (name in ('civ6_start_game','civ6_set_start','civ6_launch','civ6_install','civ6_uninstall','civ6_seal')
+            exclusive = ((name=='civ6_start_game' and 'ticket' not in args and not args.get('async_mode'))
+                         or name in ('civ6_set_start','civ6_launch','civ6_install','civ6_uninstall','civ6_seal')
                          or (name=='civ6_game_mode' and args.get('confirm')))
             if exclusive and not _start_lock.acquire(False):
                 raise ValueError('开局正在执行，勿改写启动配置或重复启动')

@@ -139,22 +139,22 @@ async def probe(root, python, source=False):
         assert info.name=='civ6 plus' and info.version=='2.0.0'
         tools=(await session.list_tools()).tools
         names={t.name for t in tools}
-        assert len(names)==len(tools)==169
+        assert len(names)==len(tools)==170
         assert {'advisor_royal_society','advisor_great_person','advisor_production_switch',
                 'advisor_field_review'} <= names
         from jsonschema import Draft202012Validator
         for item in tools:
             Draft202012Validator.check_schema(item.inputSchema)
-        # Frozen after a direct comparison with the two 1.3 registries (77+73).
+        # Updated for Lab 2.0 (lab_scenario + extended lab_prepare + async civ6_start_game).
         legacy={t.name:t.inputSchema for t in tools if not t.name.startswith('advisor_') and t.name not in ('ai_play_mode','get_omniscient_map')}
-        assert fingerprint(legacy)=='4bcb4ca69711ba5cdd843f51c5630f2bc5d9093f7138352233a43b35fbeffbec'
+        assert fingerprint(legacy)=='f706cd940de5de111051ecc52cb6a201ccd4c09ce7df77059587d68f7bd16197'
         async def call(name,**args):
             result=await session.call_tool(name,args)
             assert not result.isError,result.content[0].text
             return result.content[0].text
         assert 'in-process ASGI' in await call('civ6_status')
         assert json.loads(await call('ai_play_mode'))['perspective']=='player'
-        for tool,args in [('get_omniscient_map',{}),('run_lua',{'code':'print(1)'}),('lab_catalog',{}),
+        for tool,args in [('get_omniscient_map',{}),('run_lua',{'code':'print(1)'}),('lab_catalog',{}),('lab_scenario',{'mode':'list'}),
                           ('get_map_view',{'perspective':'replay'}),('get_turn_brief',{'perspective':'developer'})]:
             refused=await session.call_tool(tool,args)
             assert refused.isError and 'PLAYER_VIEW' in refused.content[0].text
