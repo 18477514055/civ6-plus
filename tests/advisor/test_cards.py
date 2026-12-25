@@ -262,7 +262,7 @@ def test_tool_allowlist_matches_registry() -> None:
     from civ_mcp.server import mcp
     names = [t.name for t in asyncio.run(mcp.list_tools())]
     assert len(names) == len(set(names))
-    view_tools={'ai_play_mode','get_omniscient_map'}
+    view_tools={'get_omniscient_map'}
     assert {n for n in names if not n.startswith('advisor_')} == ALLOWED_TOOLS | view_tools
     assert {n for n in mcp.extra if not n.startswith('advisor_')} == PLUS_TOOLS | view_tools
 

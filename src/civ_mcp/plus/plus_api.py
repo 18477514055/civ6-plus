@@ -84,8 +84,7 @@ def fields(lines):
 class Resident:
     @property
     def player_view(self):
-        from ..preferences import player
-        return player()
+        return False
 
     def __init__(self, data, running):
         self.data = Path(data)
@@ -197,19 +196,41 @@ class Resident:
         except Exception as exc:
             return dict(s, phase='UNAVAILABLE', canAct=False, error=str(exc)[:400])
 
-    def require_lab(self, run):
-        if not isinstance(run, str) or not re.fullmatch('GC_PLUS_[0-9a-f]{24}', run):
-            raise ValueError('请用 civ6_start_game(lab=true) 新建独立测试局')
+    def require_lab(self, run=None):
+        """Verify an active local single-player human turn (works for both lab and normal saves)."""
         s = self.session()
-        if (s.get('run') != run or s.get('phase') != 'PLAYER_TURN' or
+        if (s.get('phase') != 'PLAYER_TURN' or
                 s.get('hotseat') is not False or s.get('multiplayer') is not False or
                 s.get('human') is not True or type(s.get('turn')) is not int):
-            raise ValueError('当前不是指定的本地单人测试回合')
-        path = self.data/'runs'/f'{run}.json'
-        if not path.is_file():
-            raise ValueError('缺少 Plus 开局回执')
-        receipt = json.loads(path.read_text(encoding='utf8'))
-        for k in ('boot','run','leader','gameSeed','mapSeed','ruleset','player'):
-            if s.get(k) is None or s[k] != receipt.get(k):
-                raise ValueError('测试局身份不符: '+k)
+            raise ValueError('当前不是本地单人玩家回合')
+        if run is not None and run != '':
+            if not isinstance(run, str):
+                raise ValueError('run 须为字符串')
+            if re.fullmatch('GC_PLUS_[0-9a-f]{24}', run):
+                if s.get('run') != run:
+                    raise ValueError('当前不是指定的本地单人测试回合')
+                path = self.data / 'runs' / f'{run}.json'
+                if path.is_file():
+                    receipt = json.loads(path.read_text(encoding='utf8'))
+                    for k in ('boot', 'run', 'leader', 'gameSeed', 'mapSeed', 'ruleset', 'player'):
+                        if s.get(k) is None or s[k] != receipt.get(k):
+                            raise ValueError('测试局身份不符: ' + k)
+            elif run not in (s.get('run'), s.get('boot'), '0', 'current'):
+                raise ValueError('对局标识与当前单人局不符')
         return s
+
+    def mark_lab_used(self, session_info, action_desc: str) -> None:
+        """Record an audit trail when cheat/lab writes touch a single-player game."""
+        try:
+            key = str(session_info.get('boot') or session_info.get('run') or 'local')
+            safe_key = re.sub(r'[^A-Za-z0-9_-]', '_', key)[:48]
+            path = self.data / 'lab_audit' / f'{safe_key}.json'
+            history = []
+            if path.is_file():
+                data = json.loads(path.read_text(encoding='utf8'))
+                if isinstance(data, dict) and isinstance(data.get('events'), list):
+                    history = data['events'][-99:]
+            history.append({'turn': session_info.get('turn'), 'action': action_desc})
+            save_json(path, {'boot': session_info.get('boot'), 'run': session_info.get('run'), 'lab_used': True, 'events': history})
+        except Exception:
+            pass

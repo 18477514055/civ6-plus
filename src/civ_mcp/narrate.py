@@ -1411,7 +1411,7 @@ def narrate_great_people(gp: list[lq.GreatPersonInfo]) -> str:
         entry += f"\n    (individual_id: {g.individual_id})"
         lines.append(entry)
     lines.append(
-        "Tip: Use advisor_wonder() to weigh turn cost and opportunity cost before committing."
+        "Tip: Use advisor_city(city_id=..., wonder=...) to weigh turn cost and opportunity cost before committing."
     )
     return "\n".join(lines)
 

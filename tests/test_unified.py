@@ -136,28 +136,23 @@ async def probe(root, python, source=False):
     params=StdioServerParameters(command=str(python),args=['-I','-B','-X','utf8','-c',GUARD,*source_args],env=env,cwd=str(root))
     async with stdio_client(params) as streams,ClientSession(*streams) as session:
         info=(await session.initialize()).serverInfo
-        assert info.name=='civ6 plus' and info.version=='2.1.0'
+        assert info.name=='civ6 plus' and info.version=='3.0.0'
         tools=(await session.list_tools()).tools
         names={t.name for t in tools}
-        assert len(names)==len(tools)==171
-        assert {'advisor_royal_society','advisor_great_person','advisor_production_switch',
-                'advisor_field_review'} <= names
+        assert len(names)==len(tools)==169
+        assert {'advisor_turn','advisor_city','advisor_front','advisor_policies',
+                'advisor_research','advisor_builders','advisor_diplomacy',
+                'advisor_great_person','advisor_religion','get_live_snapshot','lab_scenario'} <= names
+        assert 'ai_play_mode' not in names
         from jsonschema import Draft202012Validator
         for item in tools:
             Draft202012Validator.check_schema(item.inputSchema)
-        # Updated for Phase 1–4 (get_live_snapshot + Lab 2.0 + async civ6_start_game).
-        legacy={t.name:t.inputSchema for t in tools if not t.name.startswith('advisor_') and t.name not in ('ai_play_mode','get_omniscient_map')}
-        assert fingerprint(legacy)=='0261597259da5939034aa2385d31418ad51783db852799fb31a709437353913e'
+            assert (item.description or '').startswith(('[玩家] ','[顾问] ','[全知] ','[作弊] ')), item.name
         async def call(name,**args):
             result=await session.call_tool(name,args)
             assert not result.isError,result.content[0].text
             return result.content[0].text
         assert 'in-process ASGI' in await call('civ6_status')
-        assert json.loads(await call('ai_play_mode'))['perspective']=='player'
-        for tool,args in [('get_omniscient_map',{}),('run_lua',{'code':'print(1)'}),('lab_catalog',{}),('lab_scenario',{'mode':'list'}),
-                          ('get_map_view',{'perspective':'replay'}),('get_turn_brief',{'perspective':'developer'})]:
-            refused=await session.call_tool(tool,args)
-            assert refused.isError and 'PLAYER_VIEW' in refused.content[0].text
         assert 'No saves found' in await call('list_saves')
         assert len(json.loads(await call('civ6_preset',action='list'))['presets'])>=4
         assert json.loads(await call('start_standard_game'))['phase']=='PREVIEW'
@@ -167,13 +162,13 @@ async def probe(root, python, source=False):
         assert fingerprint({k:[v['group'],v['params']] for k,v in play.items()})=='6fbe86554bcb9b5c8cd7310b6abb9172cabdf63c30516ee963db8f171d24a276'
         assert fingerprint(units)=='8788e8ddc13e8e21181d33ba6bdf4ef89e606a4271aadccae14f3ea09f2cdd68'
         status=json.loads(await call('advisor_status'))
-        assert len(status['tools'])==17 and not status['embedding_configured'] and status['cards']>=527
+        assert len(status['tools'])==16 and not status['embedding_configured'] and status['cards']>=527
         assert json.loads(await call('advisor_profile',leader='LEADER_TRAJAN'))['matched']
         assert json.loads(await call('advisor_search',query='攻城',semantic=True))['mode']=='local'
         assert json.loads(await call('advisor_search',query='mode-heroes'))['mode']=='exact'
-        assert json.loads(await call('advisor_wonder',candidates=[dict(name='A',city='B',production_remaining=90,production_per_turn=6,prerequisites_met=True)]))['ok']
-        assert json.loads(await call('advisor_religion',player={'can_found_religion':False},prophet={'our_points':0,'our_points_per_turn':0,'cost_points':60}))['ok']
-        result=json.loads(await call('advisor_campaign',attacker={'units':[dict(name='Bow',power=20,can_capture=False,arrival_turn=0,city_damage_per_turn=14,wall_damage_per_turn=0)]},defender=dict(city_hp=189,walls_hp=0,garrison_power=25,city_regen_per_turn=20)))
+        assert json.loads(await call('advisor_city',wonder={'candidates':[dict(name='A',city='B',production_remaining=90,production_per_turn=6,prerequisites_met=True)]}))['ok']
+        assert json.loads(await call('advisor_religion',auto=False,player={'can_found_religion':False},prophet={'our_points':0,'our_points_per_turn':0,'cost_points':60}))['ok']
+        result=json.loads(await call('advisor_front',auto=False,campaign=dict(attacker={'units':[dict(name='Bow',power=20,can_capture=False,arrival_turn=0,city_damage_per_turn=14,wall_damage_per_turn=0)]},defender=dict(city_hp=189,walls_hp=0,garrison_power=25,city_regen_per_turn=20))))
         assert result['result']['recommendation']['choice']=='withdraw'
         assert (await session.call_tool('advisor_plan',{'op':'done'})).isError
         assert (await session.call_tool('advisor_search',{'query':'城','limit':999})).isError

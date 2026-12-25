@@ -9,7 +9,7 @@ description: 使用 civ6 plus 在本地单人文明 VI 对局中按玩家视角�
 
 ## 首回合与接力
 
-先看 `ai_play_mode()` 和 `advisor_status()`。正常委托应为 `player`，不要替操作者切换视角、查看原始日志或全图。游戏 `developer` 只说明 Tuner 可用，不代表允许全知。已看过全知信息的对话不能作为盲玩对照。
+先看 `civ6_status()` 和 `advisor_status()`。工具按 `[玩家]` / `[顾问]` / `[全知]` / `[作弊]` 四组标注，普通盲玩请通过宿主工具门控仅开启 `[玩家]` 与 `[顾问]` 组。游戏 `developer` 只说明 Tuner 可用。已看过全知信息的对话不能作为盲玩对照。
 
 查打法时，优先把 `advisor_profile.guides` / `advisor_turn.leader_guides` 的卡号传给 `advisor_search`；需要扩展时用议程的 `guide_query`，只传通用问题，不发原始局势、私密文本或存档。省略 `mode` 沿用操作者配置，云端会发送问题及候选攻略；查 `backend`、`warnings`，不把降级说成向量成功。`sources_only=true` 查有出处的卡，按 `rules` 和 `stop` 核对版本、退出条件；同一文明不同人格用 `leader` 限定。离线查完整 ID 不调用模型。
 
@@ -19,7 +19,7 @@ description: 使用 civ6 plus 在本地单人文明 VI 对局中按玩家视角�
 
 ## 每回合
 
-* `advisor_turn(prior=上次主线)` → 至少每 3–5 回合及每次战局/时代转折必调一次，看 `stance`、`agenda`、`watch` 和 `review`（重点检查闲置伟人、信仰积压、英雄余命、恶化邻国城墙、可晋升单位与住房减速）。先用 `get_pending_decisions`、`get_pending_diplomacy`、`get_pending_trades` 查阻塞，确认是待选而不是上一回合通知；遇 `ENDTURN_BLOCKING_GOVERNOR_IDLE`（如不可派驻的秘密结社）或 `ENDTURN_BLOCKING_CONSIDER_GOVERNMENT_CHANGE` 时，先查通知 ID 再走 `preview_play_action(action='review_notification', ...)` 清除，不要盲目切出桌面点击。对比完上次简报后，用 `get_turn_brief` 留本回合基准。间隔未观察到的情况不要自行补全。
+* `advisor_turn(prior=上次主线)` → 状态驱动总教练：看 `turn_playbook`（7 步最优执行顺序）、`stance`、`agenda`、`guides` 与 `review`；非事件态运营决策（提前花钱换卡、临时切产、卖多余资源、工人排序）按需直调 `advisor_policies` / `advisor_research` / `advisor_builders` / `advisor_diplomacy` / `advisor_city` / `advisor_front` / `get_live_snapshot`（均为零手抄自动读实时状态，手填覆盖优先）。`end_turn` 推进回合后会自动推送引擎事件流对应的顾问结论（`== Event Advisors ==`）。先用 `get_pending_decisions`、`get_pending_diplomacy`、`get_pending_trades` 查阻塞；遇 `ENDTURN_BLOCKING_GOVERNOR_IDLE` 或 `ENDTURN_BLOCKING_CONSIDER_GOVERNMENT_CHANGE` 时走 `preview_play_action(action='review_notification', ...)` 清除。
 * 若报名危机，按实际损失排序：能否保住首都、平民、战线与占城单位；忠诚何时归零；钱何时耗尽；议会/先知/敌人胜利窗口。先解紧急项再投长期产能。总军力只供侦察，不依据总分直接宣战。
 * `get_movable_units(ready_only=true)` 看完整 ID。对战区先查 `advisor_front`、`get_unit_reach`、`get_unit_targets`。移动前区分到场与可攻击（远程单位移动耗尽移动力将无法当回合射击；`promote_unit` 回血但清空当回合移动力与攻击；城心买兵前先挪开城内同类单位防堆叠冲突），先部署支援，再集中远程，最后保留能进城的近战。`get_builder_tasks` 先修受损战略资源和关键改良；平民经过危险地带先护送。商路核对容量再派。
 * 空闲城市用 `advisor_city(city_id=...,focus=...)`。亏粮先看市民工作格和住房，不盲目切粮。比较完成回合、放弃哪项生产、能否赶上危机。缺防时按当地购买、升级、征兵、训练及行军到场时间排序。选区使用 `advisor_districts` 联合比选，例如：

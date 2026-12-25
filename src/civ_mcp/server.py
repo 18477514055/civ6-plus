@@ -208,7 +208,7 @@ async def lifespan(server: FastMCP) -> AsyncIterator[AppContext]:
     popup_watcher = PopupWatcher(conn)
     watchdog = GameOverWatchdog(gs, logger)
     if not native_reserved:
-        if settings()['perspective']=='omniscient':
+        if os.getenv('CIV6PLUS_CAMERA') == '1':
             camera.start()
         if auto_dismiss_popups():
             popup_watcher.start()
@@ -218,14 +218,14 @@ async def lifespan(server: FastMCP) -> AsyncIterator[AppContext]:
     api_task = None
     uvi_server = None
     web_app = create_app(gs)
-    if not native_reserved and settings()['perspective']=='omniscient' and os.getenv('CIV6PLUS_DASHBOARD')=='1':
+    if not native_reserved and os.getenv('CIV6PLUS_DASHBOARD')=='1':
         web_port = int(os.environ.get("CIV_MCP_WEB_PORT", "8000"))
         web_host = os.environ.get("CIV_MCP_WEB_HOST") or "127.0.0.1"
         if web_host not in ('127.0.0.1','::1'):
             raise ValueError('civ6 plus dashboard must use a loopback address')
         async def dashboard(scope, receive, send):
             # The optional public view must never expose the private Lua/order routes.
-            if scope['type']=='http' and (settings()['perspective']!='omniscient' or scope['method'] not in ('GET','OPTIONS') or scope['path'] not in {
+            if scope['type']=='http' and (scope['method'] not in ('GET','OPTIONS') or scope['path'] not in {
                 '/api/overview','/api/units','/api/cities','/api/map','/api/resources',
                 '/api/tech','/api/diplomacy','/api/victory'}):
                 from starlette.responses import Response

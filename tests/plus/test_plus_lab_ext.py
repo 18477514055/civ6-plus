@@ -7,7 +7,6 @@ from unittest.mock import Mock, patch
 
 import pytest
 
-from civ_mcp import perspective
 from civ_mcp.plus import civ6_mcp as m, plus_lab as lab, plus_lab_ext as ext
 
 
@@ -76,8 +75,9 @@ def test_lab_catalog_and_scenarios_and_perspective_gate(lua51, tmp_path):
     assert cat['max_steps'] == 60
     assert set(cat['scenarios']) == set(ext.SCENARIOS)
 
-    # Player perspective must block lab_scenario just like other lab_* tools.
-    assert perspective.restricted('lab_scenario', {'mode': 'list'}) is True
+    # lab_scenario belongs to the [作弊] group and requires no T1 lab=true lock.
+    from civ_mcp import tool_groups
+    assert tool_groups.group_of('lab_scenario') == 'cheat'
 
     listing = lab.dispatch('lab_scenario', {'mode': 'list'}, None)
     assert set(listing['scenarios']) == set(ext.SCENARIOS)

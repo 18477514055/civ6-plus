@@ -42,7 +42,7 @@ local function number() local count=0;for _,u in p:GetUnits():Members() do if u:
 CITIES={'population','finish_production','loyalty'}
 UNITS={'heal','movement','restore_moves','experience'}
 KEYS={'technology':'TECH_', 'civic':'CIVIC_', 'resource':'RESOURCE_', 'spawn':'UNIT_'}
-RUN={'type':'string','pattern':'^GC_PLUS_[0-9a-f]{24}$'}
+RUN={'type':'string','pattern':'^(current|0|[a-f0-9]{24}|GC_PLUS_[0-9a-f]{24})$'}
 INT={'type':'integer','minimum':0,'maximum':2147483647}
 ALL_OPS=list(OPS)+list(ext.EXT_SPECS)
 STEP={'type':'object','additionalProperties':False,'required':['action'],'properties':{
@@ -51,20 +51,20 @@ STEP={'type':'object','additionalProperties':False,'required':['action'],'proper
     'key':{'type':'string'},'x':INT,'y':INT,'pillaged':{'type':'boolean'},
     'beliefs':{'type':'array','items':{'type':'string'},'maxItems':6}}}
 TOOLS=[
-    tool('lab_catalog','列出单人测试可用动作（含整时代解锁、建城/区域/建筑/奇观、开全图、外交/宗教、敌我刷兵/伟人/英雄）、参数和上限；离线可查。'),
-    tool('lab_prepare','只预览并生成一次性计划，不发放。1–60 步；使用本局完整城市/单位 ID，key 用游戏内部 Type。',
-         {'run':RUN,'steps':{'type':'array','items':STEP,'minItems':1,'maxItems':60}},['run','steps']),
-    tool('lab_apply','在同一单人测试局、同一回合执行已预览计划；非事务，逐步回读，失败中止，绝不重发。',
-         {'run':RUN,'plan_id':{'type':'string'},'confirm':{'type':'boolean'}},['run','plan_id','confirm']),
+    tool('lab_catalog','列出单人作弊/验收可用动作（50 种：整时代解锁、建城/区域/建筑/奇观、开全图、外交/宗教、敌我刷兵/伟人/英雄）、参数和上限；离线可查。'),
+    tool('lab_prepare','只预览并生成一次性计划，不发放。1–60 步；支持任意本地单人局（run 可省略，自动绑定当前局）；使用本局完整城市/单位 ID。',
+         {'run':RUN,'steps':{'type':'array','items':STEP,'minItems':1,'maxItems':60}},['steps']),
+    tool('lab_apply','在同一本地单人局、同一回合执行已预览计划（须 confirm=true）；非事务，逐步回读，失败中止，绝不重发；并写 lab_used 审计留痕。',
+         {'run':RUN,'plan_id':{'type':'string'},'confirm':{'type':'boolean'}},['plan_id','confirm']),
     tool('lab_receipt','查询本地计划、执行回执或未确认状态；不连接游戏。',{'plan_id':{'type':'string'}},['plan_id']),
-    tool('lab_advance','测试快进：只推进已经可以自然结束的回合，最多 10 次，遇阻即停；不代选、不清窗。',
-         {'run':RUN,'turn':INT,'count':{'type':'integer','minimum':1,'maximum':10},'confirm':{'type':'boolean'}},['run','turn','count','confirm']),
-    tool('lab_scenario','单人测试局一键场景套餐：mode=list 离线列出内置验收场景；mode=prepare 传入 run、scenario 与可选 params 生成标准 lab_prepare 计划，再由 lab_apply(confirm=true) 执行。',
+    tool('lab_advance','测试快进：只推进已经可以自然结束的回合，最多 10 次，遇阻即停；不代选、不清窗。run 可省略。',
+         {'run':RUN,'turn':INT,'count':{'type':'integer','minimum':1,'maximum':10},'confirm':{'type':'boolean'}},['turn','count','confirm']),
+    tool('lab_scenario','单人局一键作弊场景套餐：mode=list 离线列出内置验收场景；mode=prepare 传 scenario 与可选 params（run 可省略）生成 lab_prepare 计划，再由 lab_apply(confirm=true) 执行。',
          {'mode':{'type':'string','enum':['list','prepare'],'default':'list'},
           'run':RUN,'scenario':{'type':'string','enum':list(ext.SCENARIOS)},
           'params':{'type':'object'}},[]),
-    tool('resume_test_run','只读核验已打开的独立测试局，恢复回执与未决事项；不启动、不加载、不写入存档。',
-         {'run':RUN,'turn':INT},['run']),
+    tool('resume_test_run','只读核验已打开的本地单人局，恢复回执与未决事项；不启动、不加载、不写入存档。run 可省略。',
+         {'run':RUN,'turn':INT},[]),
 ]
 
 
@@ -158,12 +158,24 @@ def claim(path):
         f.write('DISPATCHED')
 
 
+def _session_key(s):
+    r = s.get('run')
+    if isinstance(r, str) and r.startswith('GC_PLUS_'):
+        return r
+    return str(s.get('boot') or r or 'local')
+
+
+def _lua_run(s):
+    r = s.get('run')
+    return r if isinstance(r, str) and r.startswith('GC_PLUS_') else ''
+
+
 def advance(api, s, args):
     count=args['count']
     if args.get('confirm') is not True or type(count) is not int or not 1<=count<=10 or type(args['turn']) is not int or s['turn']!=args['turn']:
         raise ValueError('确认、起始回合或步数无效')
-    run=s['run']; first=s['turn']
-    folder=api.data/'turns'/run
+    key=_session_key(s); lrun=_lua_run(s); first=s['turn']
+    folder=api.data/'turns'/key
     folder.mkdir(exist_ok=True,parents=True)
     for i in range(count):
         t=first+i
@@ -173,20 +185,20 @@ def advance(api, s, args):
         claim(path)
         try:
             api.lua(f'''assert(Game.GetCurrentGameTurn()=={t} and UI.CanEndTurn() and Players[Game.GetLocalPlayer()]:IsTurnActive())
-UI.RequestAction(ActionTypes.ACTION_ENDTURN)''',run=run)
+UI.RequestAction(ActionTypes.ACTION_ENDTURN)''',run=lrun or '0')
             deadline=time.monotonic()+40
             while time.monotonic()<deadline:
                 time.sleep(1)
                 s=api.session()
-                if s.get('run')!=run or s.get('phase')=='GAME_OVER': break
+                if _session_key(s)!=key or s.get('phase')=='GAME_OVER': break
                 if s.get('turn')==t+1 and s.get('phase')=='PLAYER_TURN':
-                    s=api.require_lab(run)
+                    s=api.require_lab(args.get('run'))
                     if s.get('turn')==t+1: path.rename(path.with_suffix('.ok'))
                     break
         except Exception as e:
             return {'status':'OUTCOME_UNKNOWN','completed':i,'error':str(e),'turn':t}
         if path.exists():
-            return {'status':'GAME_OVER' if s.get('run')==run and s.get('phase')=='GAME_OVER' else 'OUTCOME_UNKNOWN','completed':i,'session':s}
+            return {'status':'GAME_OVER' if _session_key(s)==key and s.get('phase')=='GAME_OVER' else 'OUTCOME_UNKNOWN','completed':i,'session':s}
     return {'status':'ADVANCED','completed':count,'session':s}
 
 
@@ -199,50 +211,57 @@ def dispatch(name,args,api):
                      for k,v in ext.EXT_SPECS.items()}
         return {'actions':{**base_actions, **ext_actions}, 'scenarios':ext.SCENARIOS,
                 'max_steps':60,
-                'note':'仅限 lab=true 新局。不是正常解锁证据；非原子，失败不回滚。'}
+                'note':'适用于任意本地单人局（须 confirm=true）；非原子，失败不回滚，执行后会留 lab_used 审计记录。'}
     if name=='lab_scenario':
         mode=args.get('mode','list')
         if mode=='list':
-            return {'scenarios':ext.SCENARIOS, 'note':'传入 mode="prepare", run, scenario, params 生成 lab_prepare 计划，再由 lab_apply(confirm=true) 执行。'}
-        if 'run' not in args or 'scenario' not in args:
-            raise ValueError('mode=prepare 需要 run 与 scenario')
+            return {'scenarios':ext.SCENARIOS, 'note':'传入 mode="prepare", scenario, params（run 可省略）生成 lab_prepare 计划，再由 lab_apply(confirm=true) 执行。'}
+        if 'scenario' not in args:
+            raise ValueError('mode=prepare 需要 scenario')
         steps=ext.expand_scenario(args['scenario'], args.get('params'))
-        plan=dispatch('lab_prepare', {'run':args['run'], 'steps':steps}, api)
+        prep_args={'steps':steps}
+        if 'run' in args:
+            prep_args['run']=args['run']
+        plan=dispatch('lab_prepare', prep_args, api)
         return dict(plan, scenario=args['scenario'])
     if name=='lab_receipt':
         path=location(api,args['plan_id'])
         receipt=json.loads(path.read_text(encoding='utf8'))
         if receipt['status']=='PREVIEW' and path.with_suffix('.sent').exists(): receipt['status']='OUTCOME_UNKNOWN'
         return receipt
-    s=api.require_lab(args['run'])
+    s=api.require_lab(args.get('run'))
+    skey=_session_key(s)
+    lrun=_lua_run(s)
     if name=='resume_test_run':
         if args.get('turn',s['turn'])!=s['turn']: raise ValueError('回合不匹配')
         pending=[]
         for path in (api.data/'plans').glob('*.json'):
             r=dispatch('lab_receipt',{'plan_id':path.stem},api)
-            if r['run']==s['run'] and r['status'] not in ('OBSERVED','PREVIEW'): pending.append(path.stem)
-        return {'session':s,'unresolved_plans':pending,'unresolved_turns':[p.stem for p in (api.data/'turns'/s['run']).glob('*.pending')]}
+            if r.get('run')==skey and r['status'] not in ('OBSERVED','PREVIEW'): pending.append(path.stem)
+        return {'session':s,'unresolved_plans':pending,'unresolved_turns':[p.stem for p in (api.data/'turns'/skey).glob('*.pending')]}
     if name=='lab_advance': return advance(api,s,args)
     if name=='lab_prepare':
         steps=args['steps']
         if not isinstance(steps,list) or not 1<=len(steps)<=60: raise ValueError('steps: 1–60')
         for step in steps: validate(step)
         token=secrets.token_hex(12)
-        record={'plan_id':token,'status':'PREVIEW','steps':steps,'turn':s['turn'],'run':s['run'],'expires':int(time.time()+600),'results':[]}
+        record={'plan_id':token,'status':'PREVIEW','steps':steps,'turn':s['turn'],'run':skey,'expires':int(time.time()+600),'results':[]}
         save_json(location(api,token),record)
         return record
     if name!='lab_apply' or args.get('confirm') is not True: raise ValueError('需显式 confirm=true')
     path=location(api,args['plan_id'])
     record=json.loads(path.read_text(encoding='utf8'))
-    if record['status']!='PREVIEW' or record['expires']<time.time() or record['turn']!=s['turn'] or record['run']!=s['run'] or record['plan_id']!=args['plan_id']:
-        raise ValueError('计划已使用、过期或与当前测试局不匹配')
+    if record['status']!='PREVIEW' or record['expires']<time.time() or record['turn']!=s['turn'] or record['run']!=skey or record['plan_id']!=args['plan_id']:
+        raise ValueError('计划已使用、过期或与当前对局不匹配')
     claim(path.with_suffix('.sent'))
+    if hasattr(api, 'mark_lab_used'):
+        api.mark_lab_used(s, f'lab_apply:{record["plan_id"]}({len(record["steps"])} steps)')
     for i,step in enumerate(record['steps']):
-        record.update(status='OUTCOME_UNKNOWN',index=i)
+        record.update(status='OUTCOME_UNKNOWN',index=i,lab_used=True)
         save_json(path,record)
         try:
-            if api.require_lab(s['run'])['turn']!=s['turn']: raise ValueError('回合已变化')
-            lines=api.lua(script(step,s['turn']),'GameCore_Tuner',run=s['run'])
+            if api.require_lab(args.get('run'))['turn']!=s['turn']: raise ValueError('回合已变化')
+            lines=api.lua(script(step,s['turn']),'GameCore_Tuner',run=lrun or '0')
             r=classify(step,lines)
             record['results'].append(r)
             if r['status']!='OBSERVED':

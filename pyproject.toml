@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "civ6-plus"
-version = "2.1.0"
+version = "3.0.0"
 description = "civ6 plus: single-process Civilization VI MCP, game setup and player-perspective strategy advisors"
 authors = [{ name = "陈黛华" }]
 keywords = ["civilization-vi", "mcp", "game-ai", "strategy-advisor"]

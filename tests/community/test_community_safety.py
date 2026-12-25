@@ -146,11 +146,14 @@ def test_manual_lua_load_works_without_ocr_and_never_retries_unknown(monkeypatch
     game_launcher.load_save_from_menu.assert_not_called()
 
 
-@pytest.mark.parametrize("perspective", ['player','omniscient'])
+@pytest.mark.parametrize("dashboard_on", [False, True])
 @pytest.mark.parametrize("enabled", [False, True])
-def test_lifespan_loopback_and_popup_opt_in(monkeypatch, enabled, perspective):
-    monkeypatch.setattr(server,'settings',lambda:dict(perspective=perspective))
-    monkeypatch.setenv('CIV6PLUS_DASHBOARD','1')
+def test_lifespan_loopback_and_popup_opt_in(monkeypatch, enabled, dashboard_on):
+    if dashboard_on:
+        monkeypatch.setenv('CIV6PLUS_DASHBOARD','1')
+    else:
+        monkeypatch.delenv('CIV6PLUS_DASHBOARD', raising=False)
+    monkeypatch.delenv('CIV6PLUS_CAMERA', raising=False)
     if enabled:
         monkeypatch.setenv("CIV_MCP_AUTO_DISMISS_POPUPS", "1")
         monkeypatch.setenv("CIV_MCP_WEB_HOST", "::1")
@@ -167,9 +170,9 @@ def test_lifespan_loopback_and_popup_opt_in(monkeypatch, enabled, perspective):
     async def run():
         async with server.lifespan(None) as app:
             assert app.popup_watcher.start.called is enabled
-            if perspective=='player':
+            app.camera.start.assert_not_called()
+            if not dashboard_on:
                 config.assert_not_called()
-                app.camera.start.assert_not_called()
                 return
             assert config.call_args.kwargs["host"] == ("::1" if enabled else "127.0.0.1")
     asyncio.run(run())

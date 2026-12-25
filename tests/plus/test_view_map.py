@@ -16,11 +16,7 @@ SESSION = dict(boot='ab' * 12, player=0, turn=7, phase='PLAYER_TURN',
 
 @pytest.fixture
 def omni():
-    token = preferences.VIEW.set('omniscient')
-    try:
-        yield
-    finally:
-        preferences.VIEW.reset(token)
+    yield
 
 
 def test_independent_schema_and_default_denial():
@@ -33,8 +29,6 @@ def test_independent_schema_and_default_denial():
     assert set(schema['properties']) == set(old) - {'perspective', 'turn', 'run_id', 'compare_yields'}
     assert '己方' in old['layers']['description']
     api = Mock()
-    with pytest.raises(ValueError, match='玩家视角'):
-        maps.omniscient({}, api)
     with pytest.raises(ValueError):
         maps.dispatch('get_omniscient_map', {}, api)
     with pytest.raises(ValueError):

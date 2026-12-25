@@ -1366,6 +1366,15 @@ async def _turn_report(gs, turn_before, turn_after, snap_before, threats_before)
         stockpiles=snap_after.stockpiles if snap_after else None,
         score=game_score,
     )
-    if isinstance(turn_after, int) and turn_after > 0 and turn_after % 5 == 0:
-        report += '\n[Pulse] Review checkpoint: consider get_live_snapshot() / advisor_turn() to audit idle great people, faith bank, walls, and victory pacing.'
+    # Event-driven one-shot advisor push (strictly engine events only; never scans non-event state)
+    try:
+        from .plus import civ6_mcp as plus_mod
+        from .advisor import events as adv_events
+        push_text = await adv_events.build_event_push_section(
+            plus_mod.API, turn_after, events, notifications
+        )
+        if push_text:
+            report += push_text
+    except Exception:
+        log.debug("Event advisor push skipped", exc_info=True)
     return report

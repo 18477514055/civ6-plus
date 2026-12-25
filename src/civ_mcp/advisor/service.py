@@ -10,10 +10,9 @@ from ..extensions import get_registry
 from ..plus.plus_api import tool
 from ..plus.plus_observe import _dump
 from ..preferences import SEARCH, settings
-from ..preferences import player
-from . import cloud, neural, districts, fieldcraft, plans, production, retrieval, scenarios, strategy, terrain
+from . import cloud, coach, daily, districts, neural, plans, retrieval, strategy, terrain
 from .cards import TOPICS
-from .library import LIBRARY,LOOKUP,STATS,related
+from .library import LIBRARY, LOOKUP, STATS, related
 from .profiles import profile, all_profiles
 
 _ID = {'type': 'integer', 'minimum': 0, 'maximum': 2147483647}
@@ -27,8 +26,12 @@ def _items(fields, limit, minimum=0):
                       'additionalProperties': False}}
 
 
-_MODULES = (production, terrain, scenarios, fieldcraft)
-_DELEGATE = {item['name']: mod.dispatch for mod in _MODULES for item in mod.TOOLS}
+_EXPANSION_TOOLS = [t for t in terrain.TOOLS if t['name'] == 'advisor_expansion']
+_DELEGATE = {
+    'advisor_expansion': terrain.dispatch,
+    **{item['name']: coach.dispatch for item in coach.CONSOLIDATED_TOOLS},
+    **{item['name']: daily.dispatch for item in daily.TOOLS},
+}
 TOOLS = [
     tool('advisor_status', '离线列出顾问、策略库及模型配置状态；不测试网络、不返回地址或凭据。'),
     tool('advisor_search', '攻略检索，返回来源与适用规则。省略 mode 使用 advisor_status 所列偏好。keyword=关键词，local=本机向量和重排，cloud=云端向量和重排（会发送查询和攻略文本，勿含隐私）。完整卡片 id 不联网。', {
@@ -41,7 +44,7 @@ TOOLS = [
     tool('advisor_profile', '传文明和领袖 Type 离线查询差异打法；只给一个时匹配候选，留空则读本局传承。模组特性以本局为准。', {
         'civilization': {'type': 'string', 'pattern': '^CIVILIZATION_[a-zA-Z0-9_]{1,128}$'},
         'leader': {'type': 'string', 'pattern': '^LEADER_[a-zA-Z0-9_]{1,128}$'}}),
-    tool('advisor_turn', '当前玩家可见局势、优先事项、证据、复查节点与到期计划。prior 为上次主线。自动对照本局最近一次更早的玩家简报，可传 since 指定已采样回合。只建议，不代选或结束回合。', {**_PRIOR,'since':_ID}),
+    tool('advisor_turn', '状态驱动总教练（合并原实地复核）：读取当前局势、7步回合最优执行顺序、优先事项、跨回合复查与到期计划，并自动联动 527+ 攻略库给出 1–2 条匹配要点。可选 review 参数做手填专项复核。严格零代操。', {**_PRIOR,'since':_ID,'review':{'type':'object'}}),
     tool('advisor_victory', '六条胜利方向比较、已遇对手威胁及不适用原因。权重不是胜率。', _PRIOR),
     tool('advisor_districts', '最多六个本地城市/区域请求，联合比较可见落点、占地和保留格。当前引擎收益与未来估算分列；detail=true 展开候选。', {
         'requests': _items({'city_id': _ID, 'district_type': {'type': 'string', 'pattern': '^DISTRICT_[a-zA-Z0-9_]{1,120}$'}}, 6, 1),
@@ -50,7 +53,9 @@ TOOLS = [
         'boot': _BOOT, 'turn': _ID, 'op': {'type': 'string', 'enum': ['list','history','add','done','cancel','defer']},
         'task_id': {'type':'string','maxLength':96}, 'due': _ID, 'revision': _ID,
         **{k: {'type':'string','maxLength':n} for k,n in [('title',240),('condition',800),('evidence',1200)]}}),
-    *(item for mod in _MODULES for item in mod.TOOLS),
+    *_EXPANSION_TOOLS,
+    *coach.CONSOLIDATED_TOOLS,
+    *daily.TOOLS,
 ]
 
 
@@ -65,7 +70,7 @@ def status():
     reg = get_registry()
     return {'tools': [s['name'] for s in all_tools()], 'topics': list(TOPICS), 'cards': len(LIBRARY),**STATS,
             'profiles':len(profs), 'civilizations':len({item[0] for item in profs}),
-            'default_search':cfg['search'],'search_modes':list(SEARCH),'ai_perspective':cfg['perspective'],
+            'default_search':cfg['search'],'search_modes':list(SEARCH),
             'cloud':remote,'local':native,'embedding_configured': ready,
             'rerank_configured':ready, 'network_tested': False,
             'extensions':reg.loaded,
@@ -73,9 +78,7 @@ def status():
 
 
 def _plan_dir(api):
-    # A plan can contain unrestricted operator text. Never expose observer notes
-    # (including older, unclassified plans) to a player after a switch.
-    return api.data/'player' if player() else api.data
+    return api.data
 
 
 def _plan(api, args):
@@ -121,14 +124,14 @@ def _review(api, row, since):
         check=[]
         follow_up=[]
         if deltas.get('science',0)<0:
-            follow_up.append({'card':'A06','verify':'get_policies','after_read':'advisor_field_review',
+            follow_up.append({'card':'A06','verify':'get_policies','after_read':'advisor_policies',
                               'reason':'科研下降；刷新后对照同条商路、同类单位与槽位，先排除换宗主和时代，不自动重装。'})
         for key,city in row.get('cities',{}).items():
             previous=baseline.get('cities',{}).get(key,{})
             before,now=previous.get('production_hash'),city.get('production_hash')
             if strategy.number(before) and strategy.number(now) and before!=now:
                 follow_up.append({'card':'A03','city_id':int(key),'verify':'inspect_city',
-                                  'after_read':'advisor_production_switch','before':before,'now':now,
+                                  'after_read':'advisor_city','before':before,'now':now,
                                   'reason':'队首变化，核对完工或暂存；不能据此推断丢锤。'})
             for field in ('food_surplus','loyalty_per_turn'):
                 if all(strategy.number(s.get(field)) and s[field]<0 for s in (previous,city)):
@@ -140,12 +143,23 @@ def _review(api, row, since):
         return {'status':'unavailable'}
 
 
+_LEGACY_DISPATCH = {
+    'advisor_wonder': lambda n, a, api: coach.scenarios.dispatch(n, a, api),
+    'advisor_campaign': lambda n, a, api: coach.scenarios.dispatch(n, a, api),
+    'advisor_royal_society': lambda n, a, api: coach.fieldcraft.dispatch(n, a, api),
+    'advisor_production_switch': lambda n, a, api: coach.fieldcraft.dispatch(n, a, api),
+    'advisor_field_review': lambda n, a, api: coach.fieldcraft.dispatch(n, a, api),
+}
+
+
 def dispatch(name, args, api):
     ext_handlers = get_registry().advisor_dispatchers
     if name in ext_handlers:
         return ext_handlers[name](name, args, api)
     if name in _DELEGATE:
         return _DELEGATE[name](name, args, api)
+    if name in _LEGACY_DISPATCH:
+        return _LEGACY_DISPATCH[name](name, args, api)
     if name == 'advisor_status':
         return status()
     if name == 'advisor_search':
@@ -211,4 +225,4 @@ def dispatch(name, args, api):
             base=LOOKUP[job['card']]
             job['guide_query']={'query':base['title'],'topic':base['topic'],'sources_only':True,'limit':3}
     result['plan_status'] = 'not_bound' if tasks is None else 'error' if tasks.get('ok') is False else 'available'
-    return result
+    return coach.enhance_turn_advice(result, args, api)

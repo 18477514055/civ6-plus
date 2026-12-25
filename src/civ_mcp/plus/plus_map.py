@@ -733,9 +733,6 @@ def dispatch(name, args, api):
 
 
 def omniscient(args, api):
-    from ..preferences import player
-    if player():
-        raise ValueError('玩家视角不可调用全知地图')
     if not isinstance(args, dict) or args.keys() - OMNI_TOOL['inputSchema']['properties'].keys():
         raise ValueError('invalid get_omniscient_map arguments')
     _, center, layers = _options(args)

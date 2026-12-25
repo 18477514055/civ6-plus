@@ -2,9 +2,15 @@
 
 # civ6 plus
 
-A local MCP server for Sid Meier's Civilization VI, version **2.1.0**. One stdio entry point exposes **171 tools**: 77 tools from the original community server, 75 setup and enhancement tools, 17 strategy advisors, and 2 perspective tools. The game connection, turn state, preview tickets and advisors share a single process. No separate community server, launcher server, HTTP service, vector database or model server is required.
+A local MCP server for Sid Meier's Civilization VI, version **3.0.0**. One stdio entry point exposes **169 tools** tagged into four groups (`[玩家]`, `[顾问]`, `[全知]`, `[作弊]`): 77 community tools, 75 setup/enhancement/lab tools, 16 cohesive real-time advisors, and 1 omniscient map tool. The game connection, turn state, preview tickets and advisors share a single process. No separate community server, launcher server, HTTP service, vector database or model server is required.
 
-civ6 plus is an independent, modified distribution — not an official Firaxis or upstream release. Install Civilization VI and the required DLC separately. Full setup is validated for Windows / Steam / DX12 / Gathering Storm; other platforms have not been fully verified. Normal single-player play, single-player lab runs and historical replay are different things. Advisors never issue orders: the player or agent connected to the MCP client decides whether to execute any suggestion.
+civ6 plus is an independent, modified distribution — not an official Firaxis or upstream release. Install Civilization VI and the required DLC separately. Full setup is validated for Windows / Steam / DX12 / Gathering Storm; other platforms have not been fully verified. Advisors never issue orders: the player or agent connected to the MCP client decides whether to execute any suggestion.
+
+## What's new in 3.0.0
+
+- **Four tool groups (`[玩家]` / `[顾问]` / `[全知]` / `[作弊]`), zero runtime perspective lock.** Removed the runtime `perspective` lock and `ai_play_mode`; tool visibility is controlled cleanly via your MCP client's tool gate. `lab_*` works in any local single-player turn with explicit `confirm=true` and writes an audit record (`lab_audit/`).
+- **Dual-track real-time advisor redesign (16 cohesive tools, zero hand-copied required fields).** Consolidated 5 fragmented offline worksheets into `advisor_city` (wonder/switch/royal society), `advisor_front` (tactical move/fire ordering + siege campaign math), and `advisor_turn` (7-step playbook + field review); added 4 daily gameplay coaches (`advisor_policies`, `advisor_research`, `advisor_builders`, `advisor_diplomacy`); upgraded `advisor_great_person` and `advisor_religion` with dedicated live Lua 5.1 probes (manual overrides always win; offline mode degrades gracefully to pure calculation).
+- **Event-driven one-shot push in `end_turn` + active cloud guide linkage.** `end_turn` runs matching real-time advisors directly on engine turn-transition events (within a strict 6s budget) while keeping non-event state checks cleanly on `advisor_turn` / `get_live_snapshot`. Active guide linkage uses configured `cloud` semantic search and falls back directly to `keyword` (never auto-loading heavy local ONNX while the game is running).
 
 ## What's new in 2.1.0
 
@@ -34,7 +40,7 @@ uv pip install --python .venv/Scripts/python.exe .
 .venv/Scripts/civ6-plus.exe list
 ```
 
-To install a release wheel instead of the source tree, replace the trailing `.` with the path to the downloaded `civ6_plus-2.1.0-py3-none-any.whl`. `python -m venv .venv` followed by `.venv/Scripts/python.exe -m pip install .` also works. A fresh environment defaults to the player perspective and offline keyword search; existing settings are kept. `doctor` does not connect to the FireTuner, start the game or change its configuration. Expected values include `community=77, plus=75, tool_count=171, unit_orders=41, actions=59`, with all three routes `true` and 17 advisor tools. **Upgrading:** update the package inside the same environment, then reconnect `civ6-plus` in your MCP client. Do not re-add the old servers.
+To install a release wheel instead of the source tree, replace the trailing `.` with the path to the downloaded `civ6_plus-3.0.0-py3-none-any.whl`. `python -m venv .venv` followed by `.venv/Scripts/python.exe -m pip install .` also works. A fresh environment defaults to offline keyword search; existing settings are kept. `doctor` does not connect to the FireTuner, start the game or change its configuration. Expected values include `community=77, plus=75, tool_count=169, unit_orders=41, actions=59`, with all three routes `true` and 16 advisor tools. **Upgrading:** update the package inside the same environment, then reconnect `civ6-plus` in your MCP client. Do not re-add the old servers.
 
 1. Finish or abandon any pending operation in the old server, then exit the game before switching. Stop any running old control server process first — hiding its tools does not release the FireTuner connection. Do not delete old directories. **Never run two controllers at the same time and do not probe port 4318 separately.**
 2. Optional migration: replace `OLD_DATA` with the `data` directory of the old launcher. Preview first, confirm only if the plan is what you want. Files are added one by one; existing targets are never overwritten. The migration copies final preferences, custom presets, observation snapshots and verifiable original backups. It does not copy executable scripts, old tickets or lab authorizations. You do not need to migrate just to start a new game. Old diaries and replays keep using the user archive directory by default. Migration is not a multi-file transaction; if interrupted, preview again.
@@ -154,9 +160,15 @@ MIT. Copyright (c) 2026 Liam Wilkinson; additions Copyright (c) 2026 陈黛华 a
 
 <sub><a href="#civ6-plus">English</a> · 中文</sub>
 
-用于《席德·梅尔的文明 VI》的本地 MCP 服务，版本 **2.1.0**。一个 stdio 入口提供 **171 项工具**：原社区工具 77 项、开局与增强工具 75 项、顾问 17 项、视角工具 2 项。游戏连接、回合状态、预览票据与顾问共用同一个进程，不需要另起社区版、启动器服务、HTTP 服务、向量数据库或模型服务器。
+用于《席德·梅尔的文明 VI》的本地 MCP 服务，版本 **3.0.0**。一个 stdio 入口提供 **169 项工具**，统一标注 `[玩家]` / `[顾问]` / `[全知]` / `[作弊]` 四组标签（原社区工具 77 项、开局与增强/作弊工具 75 项、高内聚实时顾问 16 项、全知地图 1 项）。游戏连接、回合状态、预览票据与顾问共用同一个进程，不需要另起社区版、启动器服务、HTTP 服务、向量数据库或模型服务器。
 
-这是独立修改版，不是 Firaxis 或任何上游项目的官方产品。请另行安装游戏及所需 DLC。完整开局流程以 Windows / Steam / DX12 / Gathering Storm 为目标，其他平台未做完整验证。普通单人游玩、单人测试局和历史回放用途不同。顾问不是自动下令器，是否执行建议由 MCP 客户端中的玩家或智能体决定。
+这是独立修改版，不是 Firaxis 或任何上游项目的官方产品。请另行安装游戏及所需 DLC。完整开局流程以 Windows / Steam / DX12 / Gathering Storm 为目标，其他平台未做完整验证。顾问不是自动下令器，是否执行建议由 MCP 客户端中的玩家或智能体决定。
+
+## 3.0.0 新增与重构
+
+- **四组清晰标签，取消运行时 `perspective` 硬死锁。** 移除 `ai_play_mode` 与运行时视角硬拦截，权限隔离彻底交由客户端工具门控按组按需加载；保留唯一物理开关 `civ6_game_mode`；`lab_*` 解除必须 T1 开 `lab=true` 局的限制，任意本地单人局 `confirm=true` 即可用并自动写 `lab_audit/` 留痕。
+- **顾问系统双轨高内聚重做（16 工具，零手抄必填）。** 5 个碎片离线表合并进 `advisor_city`（奇观/转产/皇家学会）、`advisor_front`（战术微操顺序+攻城算术）与 `advisor_turn`（7 步 Playbook+实地复核）；新增 4 大新手高频实战顾问（`advisor_policies`、`advisor_research`、`advisor_builders`、`advisor_diplomacy`）；`advisor_great_person` 与 `advisor_religion` 补齐专属 Lua 5.1 实时探针（手填永远优先，离线自动降级纯计算）。
+- **事件流一步到位全推 + 527+ 攻略库云端主动联动。** `end_turn` 仅针对引擎回合事件流在 6 秒硬预算内一步到位推送对应顾问建议，非事件态严格留给主动拉取；顾问主动联动走 `cloud` 向量检索，断网直退 `keyword` 绝不自动加载重型本地 ONNX。
 
 ## 2.1.0 新增与改进
 
@@ -186,7 +198,7 @@ uv pip install --python .venv/Scripts/python.exe .
 .venv/Scripts/civ6-plus.exe list
 ```
 
-如用发行 wheel 替代源码，将安装命令末尾的 `.` 换成下载的 `civ6_plus-2.1.0-py3-none-any.whl` 路径。也可用 `python -m venv .venv` 和该环境的 `python -m pip install .`。全新环境默认玩家视角、离线关键词；已有设置会保留。`doctor` 不连接 Tuner、不启动游戏、不修改配置。预期值包括 `community=77, plus=75, tool_count=171, unit_orders=41, actions=59`，三条 routes 为 true，顾问工具 17 项。**从旧版升级**：只在同一环境中更新包，然后在 MCP 客户端重连 `civ6-plus`，不要重新添加旧服务。
+如用发行 wheel 替代源码，将安装命令末尾的 `.` 换成下载的 `civ6_plus-3.0.0-py3-none-any.whl` 路径。也可用 `python -m venv .venv` 和该环境的 `python -m pip install .`。全新环境默认离线关键词；已有设置会保留。`doctor` 不连接 Tuner、不启动游戏、不修改配置。预期值包括 `community=77, plus=75, tool_count=169, unit_orders=41, actions=59`，三条 routes 为 true，顾问工具 16 项。**从旧版升级**：只在同一环境中更新包，然后在 MCP 客户端重连 `civ6-plus`，不要重新添加旧服务。
 
 1. 结束旧服务中的未决操作，并先退出游戏再换服务。先停掉旧控制端的实际进程——只隐藏工具不会释放连接。不要删除旧目录。**不要同时运行两个控制端，也不要另行探测 4318 端口。**
 2. 可选迁移：把 `OLD_DATA` 换为旧启动器的 `data` 目录。先预览，确认符合预期后再加 `--confirm`。逐文件新增，已有目标不覆盖；迁移最后的配置、自定义预设、观察快照和可核验的原始备份，不复制可执行脚本、旧票据或测试局授权。只为开新局不必迁移。旧日记和回放默认继续使用用户归档目录。迁移不是多文件事务，中断后请重新预览。

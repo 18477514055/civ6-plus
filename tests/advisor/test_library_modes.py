@@ -18,7 +18,7 @@ def search(q,**kw):return service.dispatch('advisor_search',dict(query=q,**kw),N
 
 def test_integrity():
     from civ_mcp.server import mcp
-    available={t.name for t in asyncio.run(mcp.list_tools())}
+    available={t.name for t in asyncio.run(mcp.list_tools())} | set(service._LEGACY_DISPATCH)
     assert len(lib.SOURCES)>=326 and len(lib.LIBRARY)==len(lib.LOOKUP)>=527
     for field in ['title','advice']:
         assert not [k for k,n in Counter(c[field] for c in lib.LIBRARY).items() if n>1]

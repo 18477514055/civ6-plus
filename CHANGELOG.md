@@ -2,6 +2,36 @@
 
 本项目遵循 [Keep a Changelog](https://keepachangelog.com/zh-CN/1.1.0/) 的风格，版本号遵循语义化版本。
 
+## 3.0.0 — 2026-12-26
+
+工具权限分组化重构 + 顾问系统交互全面重做（高内聚实时探针 + 双轨事件推送/状态拉取 + 云端攻略主动联动）。开源版共 **169 项工具**（社区 77 + 增强 75 + 高内聚顾问 16 + 全知地图 1）。
+
+### Breaking Changes
+
+* **移除运行时 `perspective` 硬拦截与 `ai_play_mode` 工具**：移除 `settings.perspective` 与 `--perspective` CLI 选项，权限隔离彻底交由宿主/客户端工具门控按 `[玩家]` / `[顾问]` / `[全知]` / `[作弊]` 四组标签按需加载；保留唯一物理开关 `civ6_game_mode`（`AppOptions.txt`）。
+* **顾问工具高内聚合并（5 个碎片离线表单并入对应实时入口）**：
+  * `advisor_wonder` + `advisor_production_switch` + `advisor_royal_society` → 并入 `advisor_city`（传 `wonder`/`switch`/`royal_society` 可选参数）；
+  * `advisor_campaign` → 并入 `advisor_front`（升级战术微操顺序 + 敌城自动攻城算术）；
+  * `advisor_field_review` → 并入 `advisor_turn`（传 `review` 可选参数 + 7 步回合 Playbook）。
+
+### Added
+
+* **四组工具描述标签（`tool_groups.py`）**：全量工具描述统一加 `[玩家]` / `[顾问]` / `[全知]` / `[作弊]` 前缀并在 `civ6_status` 输出分组清单。
+* **4 大面向新手 AI 的高频实时顾问（`advisor/daily.py`）**：
+  * `advisor_policies`：基于全城在造/区域/维护费/商路实时推荐最优政策卡组与 `set_policies` 参数，并权衡免费换卡 vs 花金提前解锁；
+  * `advisor_research`：结合主线与军力压力推 Top-3 科技/市政，并预警 48%–68% 未触发尤里卡/鼓舞的防溢出项；
+  * `advisor_builders`：按「修复 > 新奢侈 > 战略 > 加成/丘陵矿山/沿河农场」排序，自动标记 2 格内可见敌军危险格；
+  * `advisor_diplomacy`：扫描多余奢侈/溢出战略卖金变现机会、代表团修补建议及城邦 1使/3使/夺宗主使者投向。
+* **顾问双轨交互架构（`advisor/coach.py` + `advisor/events.py`）**：
+  * **事件流轨道**：`end_turn` 推进回合后仅针对引擎事件流（市政/科技完工、伟人、使者、敌情、议会/英雄/时代）一步到位全推对应顾问结论（硬超时防线 ≤6s），绝不扫描非事件态；
+  * **状态拉取轨道**：非事件态运营决策由 `advisor_turn` / `get_live_snapshot` 及各专项实时顾问承接；
+  * **527+ 攻略库云端主动联动**：顾问主动走 `cloud` 向量+重排挂出最相关 1–2 条攻略要点（同回合缓存；断网直接降级 `keyword`，严禁自动加载重型本地 ONNX）。
+* **零手抄专属实时探针**：`advisor_great_person`、`advisor_religion`、`advisor_city`、`advisor_front` 全部移除必填手抄 `required`，默认实时读游戏，手填永远优先，游戏离线自动降级为纯离线计算器。
+
+### Changed
+
+* **`lab_*` 解除 T1 `lab=true` 硬死锁**：任意本地单人玩家回合均可经 `confirm=true` 调用 `lab_prepare` / `lab_apply` / `lab_scenario` / `lab_advance`（`run` 参数可选），执行后写入 `lab_audit/` 留痕；多人局依然拦截。
+
 ## 2.1.0 — 2026-12-25
 
 围绕长局实测暴露的语法、回读、弹窗阻塞、耗时与扩展性问题完成系统升级，工具总数增至 **171 项**（社区 77 + 增强 75 + 顾问 17 + 视角 2）。

@@ -466,9 +466,10 @@ def recommend(row, prior='auto', tasks=None):
         add(75,'victory-path-review',f'按标准速折算约 T{int(std_turn)} 科研仅 {sci_rate}/回合，主线节奏滞后',
             '收束非核心基建与无明确收益奇观，优先补齐核心学院/图书馆/大学与工业体系并登记阶段计划。','advisor_victory',4)
     follow_up={'economy-great-people':'advisor_great_person',
-               'cities-production-queue':'advisor_production_switch', 'victory-science':'advisor_field_review',
-               'cities-power-repair':'advisor_field_review', 'cities-citizen-tiles':'advisor_field_review',
-               'opening-policies':'advisor_field_review', 'military-war-and-peace':'advisor_campaign'}
+               'cities-production-queue':'advisor_city', 'victory-science':'advisor_research',
+               'cities-power-repair':'advisor_builders', 'cities-citizen-tiles':'advisor_builders',
+               'opening-policies':'advisor_policies', 'opening-research-civics':'advisor_research',
+               'diplomacy-envoys':'advisor_diplomacy', 'military-war-and-peace':'advisor_front'}
     from ..extensions import get_registry
     for hook in get_registry().strategy_agenda_hooks:
         hook(row, jobs, follow_up)
@@ -477,7 +478,7 @@ def recommend(row, prior='auto', tasks=None):
         if job['card'] in follow_up:
             job['after_read']=follow_up[job['card']]
             if job['card']=='cities-production-queue' and job['tool']=='inspect_city':
-                job['after_read']='advisor_royal_society'
+                job['after_read']='advisor_city'
     checks=[]
     for cadence,tools in [(5,['get_trade_routes','get_builder_tasks','get_great_people']),
                           (10,['get_policies','get_dedications','get_empire_resources','get_diplomacy']),

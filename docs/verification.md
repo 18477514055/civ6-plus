@@ -1,4 +1,4 @@
-# civ6 plus 2.1.0 · 验收与贡献
+# civ6 plus 3.0.0 · 验收与贡献
 
 本发行版面向单人 Windows Steam DX12。开发协议是“一套注册、一个游戏连接、一份回执”。运行时不依赖旧项目或外部回环 HTTP 服务，游戏本身的 FireTuner 除外。推荐从干净的源码包复测。
 
@@ -14,7 +14,7 @@ $env:PYTHONPATH=(Resolve-Path src)
 .venv/Scripts/python.exe -B -m pytest -q -p no:cacheprovider --tb=short tests
 .venv/Scripts/python.exe -B -m hatchling build
 uv venv .verify --python 3.14
-uv pip install --python .verify/Scripts/python.exe dist/civ6_plus-2.1.0-py3-none-any.whl
+uv pip install --python .verify/Scripts/python.exe dist/civ6_plus-3.0.0-py3-none-any.whl
 uv pip check --python .verify/Scripts/python.exe
 .venv/Scripts/python.exe -I -B -X utf8 tests/test_unified.py .verify/Scripts/python.exe
 .verify/Scripts/civ6-plus.exe doctor
@@ -28,7 +28,7 @@ uv pip check --python .verify/Scripts/python.exe
 
 | 测试 | 能证明什么 | 不能证明什么 |
 |---|---|---|
-| `tests/test_unified.py` 的 stdio 子进程 | SDK 完整握手，空目录、独立数据根、禁用 Dashboard；安装测试用 `-I` 仅从 site-packages 引入。拦截 socket 与 asyncio 的外部连接，允许 Windows 自用唤醒管道。核对原 150 个名字和输入结构、41 种单位与原 59 种综合操作参数指纹，另验 17 个顾问与 171 个工具总数；实际调用目录、诊断、预览、检索与计算。 | 并未逐个在真实局执行全部写操作。指纹包含 SDK 生成的 schema，升级 MCP/Pydantic 后应逐字段审查差异，不可直接重算放行。 |
+| `tests/test_unified.py` 的 stdio 子进程 | SDK 完整握手，空目录、独立数据根、禁用 Dashboard；安装测试用 `-I` 仅从 site-packages 引入。拦截 socket 与 asyncio 的外部连接，允许 Windows 自用唤醒管道。核对四组标签前缀、41 种单位与 59 种综合操作参数指纹，另验 16 个高内聚顾问与 169 个工具总数；实际调用目录、诊断、预览、检索与计算。 | 并未逐个在真实局执行全部写操作。指纹包含 SDK 生成的 schema，升级 MCP/Pydantic 后应逐字段审查差异，不可直接重算放行。 |
 | `tests/test_unified.py` 的 Lua 世界 | 一个模拟世界通过内存 ASGI 接到新 MCP；观察、领袖特性、地图 PNG、港口水格、预览改名、只执行一次、跨回合基准和计划。 | 不是原生引擎帧时序或真实战斗。 |
 | `tests/community`、`tests/plus` | 原接口回归、票据、议会、模式、重连与终局；`tests/scripts` 为隔离的上游辅助夹具，不由服务启动。 | 不需要也不应同时运行旧版服务或独立原生测试器。 |
 | `tests/advisor` | 战略优先级、卡片名称和问法、官方 50 个文明 75 个组合、Lua 区域/城市/战线、风险、行动约束、SQLite 分叉、模型模拟与降级。 | 画像不是通关保证，已知读数不足时不能把排序当作胜率。语义接口模拟不代表第三方账号连通。 |

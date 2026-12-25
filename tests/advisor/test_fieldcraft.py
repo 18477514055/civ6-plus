@@ -29,11 +29,12 @@ def review(**kwargs):
 
 def test_export_and_guard():
     assert len(fieldcraft.TOOLS) == 4
+    service_names = {t['name'] for t in service.TOOLS} | set(service._LEGACY_DISPATCH)
     for t in fieldcraft.TOOLS:
-        assert t in service.TOOLS
+        assert t['name'] in service_names
         Draft202012Validator.check_schema(t['inputSchema'])
         for bad in ({}, {'bad': 1}, {'bad': float('nan')}, None):
-            result = service.dispatch(t['name'], bad, Offline())
+            result = fieldcraft.dispatch(t['name'], bad, Offline())
             assert not result['ok'] and result['error']['code'] == 'INVALID_ARGUMENTS'
 
 
@@ -199,7 +200,7 @@ def test_player_turn_routes_actual_project_and_field_advisors():
                notifications={'1': dict(type='GREAT_PERSON')})
     r = strategy.recommend(row)
     assert r['victory']['flight']['eta'] == 11 and 'religion' in r['victory']['unavailable']
-    assert {'advisor_great_person', 'advisor_field_review', 'advisor_royal_society'} <= {
+    assert {'advisor_great_person', 'advisor_research', 'advisor_city'} <= {
         j.get('after_read') for j in r['agenda']}
     assert any('留工' in j['next'] for j in r['agenda'])
     row['phase'] = 'AI_TURN'

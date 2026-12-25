@@ -1,11 +1,10 @@
-"""Operator-selected AI information boundary, independent of AppOptions and lab grants."""
+"""Deprecated runtime perspective gate shim (replaced by tool_groups in v3.0.0)."""
 import json
 import re
 
-from .preferences import VIEW, VIEWS
 from .plus.plus_api import tool
 
-MODE_TOOL = tool('ai_play_mode', '只读查看 AI 视角；与游戏调试开关、测试局授权相互独立。仅本机操作者可用 CLI 切换。')
+VIEWS = ('player', 'omniscient')
 RESTRICTED = frozenset({
     'run_lua', 'resume_test_run', 'get_civilization_performance', 'get_omniscient_map',
     'civ6_log_tail', 'get_grand_campaign_state', 'get_active_mods', 'plan_unlocks',
@@ -13,9 +12,8 @@ RESTRICTED = frozenset({
 
 
 def report():
-    return dict(perspective=VIEW.get(), choices=list(VIEWS), operator_only=True,
-                game_switch='civ6_game_mode', grants_lab_access=False,
-                note='切换视角不改变游戏、存档或测试授权。全知实时地图限已核验的 Plus 单人局。')
+    return dict(perspective='grouped', operator_only=False,
+                note='Runtime perspective lock removed in v3.0.0; manage visibility via host tool groups.')
 
 
 def restricted(name, args):

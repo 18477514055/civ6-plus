@@ -1,5 +1,4 @@
-"""Operator preferences are separate from the game's AppOptions and from labs."""
-from contextvars import ContextVar
+"""Operator preferences (retrieval mode and local extensions)."""
 import json
 import os
 from pathlib import Path
@@ -7,9 +6,7 @@ import sys
 
 from .plus.plus_api import save_json
 
-VIEWS=('player','omniscient')
 SEARCH=('keyword','local','cloud')
-VIEW=ContextVar('civ6plus_view',default='player')
 
 
 def config_path():
@@ -21,8 +18,7 @@ def settings():
         value=json.loads(config_path().read_text(encoding='utf-8-sig'))
         if not isinstance(value,dict):value={}
     except (OSError,ValueError):value={}
-    out={'perspective':value.get('perspective') if value.get('perspective') in VIEWS else 'player',
-         'search':value.get('search') if value.get('search') in SEARCH else 'keyword'}
+    out={'search':value.get('search') if value.get('search') in SEARCH else 'keyword'}
     if isinstance(value.get('extensions'), list):
         exts=[x for x in value['extensions'] if isinstance(x, str) and x.strip()]
         if exts:
@@ -39,7 +35,7 @@ def configure(**updates):
     opts=settings()
     for key,val in updates.items():
         if val is None:continue
-        if key=='perspective' and val in VIEWS or key=='search' and val in SEARCH:
+        if key=='search' and val in SEARCH:
             opts[key]=val
         elif key=='extensions' and isinstance(val, list) and all(isinstance(x, str) for x in val):
             if val:
@@ -51,4 +47,6 @@ def configure(**updates):
     return settings()
 
 
-def player():return VIEW.get()=='player'
+def player():
+    """Deprecated runtime perspective gate (removed in v3.0.0; managed via tool groups)."""
+    return False

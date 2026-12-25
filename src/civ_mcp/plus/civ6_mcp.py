@@ -636,6 +636,9 @@ def status() -> str:
         lines.append('单位指令路由  : '+('已注册' if orders_ready else '未注册'))
         lines.append('城邦征兵路由  : '+('已注册' if getattr(API,'levy_ready',False) else '未注册'))
         lines.append('综合操作路由  : '+('已注册' if getattr(API,'play_ready',False) else '未注册'))
+        from .. import tool_groups
+        grp = tool_groups.summarize_groups(t['name'] for t in TOOLS)
+        lines.append(f"工具分组标签  : [玩家]/{len(grp['player'])} · [全知]/{len(grp['omniscient'])} · [作弊]/{len(grp['cheat'])} (+社区与[顾问]组，交宿主工具门控按需加载)")
     except Exception as exc:
         lines.append(f'内置游戏接口  : 不可用 {exc}')
 
