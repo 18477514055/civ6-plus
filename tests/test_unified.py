@@ -136,7 +136,7 @@ async def probe(root, python, source=False):
     params=StdioServerParameters(command=str(python),args=['-I','-B','-X','utf8','-c',GUARD,*source_args],env=env,cwd=str(root))
     async with stdio_client(params) as streams,ClientSession(*streams) as session:
         info=(await session.initialize()).serverInfo
-        assert info.name=='civ6 plus' and info.version=='2.0.0'
+        assert info.name=='civ6 plus' and info.version=='2.1.0'
         tools=(await session.list_tools()).tools
         names={t.name for t in tools}
         assert len(names)==len(tools)==171
